@@ -59,7 +59,8 @@ async function depotsFor(region) {
 }
 
 async function itemOffers(item, region, depots) {
-  const PAGES = PAGES_OVERRIDE ?? region.marketPages ?? 1;
+  // Some searches bury the fresh product under processed ones ("domates" → paste first), so an item may ask for more pages.
+  const PAGES = PAGES_OVERRIDE ?? Math.max(region.marketPages ?? 1, item.search.pages ?? 1);
   const offers = [];
   for (const [i, point] of region.points.entries()) {
   const depotIds = [...depots].filter(([, d]) => d.point === i).map(([id]) => id);
