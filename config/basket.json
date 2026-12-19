@@ -1,0 +1,1125 @@
+{
+  "_doc": "Monthly basket. qty is per unit of 'basis': ame = adult-male-equivalent (scaled by each member's food factor), person = every member, household = once, infant = members aged 0-2. include/exclude are lowercase (tr locale) substrings or regexes matched against the product title. unit is the unit the price is normalised to.",
+  "items": [
+    {
+      "id": "bread",
+      "group": "grains",
+      "unit": "kg",
+      "qty": 7.5,
+      "basis": "ame",
+      "names": {
+        "en": "Bread",
+        "tr": "Ekmek",
+        "ar": "خبز"
+      },
+      "search": {
+        "keywords": "ekmek",
+        "include": [
+          "ekmek",
+          "ekmeği"
+        ],
+        "exclude": [
+          "galeta",
+          "kızarmış",
+          "tost",
+          "glutensiz",
+          "mix",
+          "un ",
+          "hamburger",
+          "pide",
+          "lavaş",
+          "ekmek arası"
+        ],
+        "pcsWeightKg": 0.2,
+        "pcsTitles": [
+          "ekmek 1 adet"
+        ]
+      },
+      "note": {
+        "en": "Market data covers packaged loaves only; bakery (fırın) bread is usually cheaper. Enter your bakery's price per kg.",
+        "tr": "Market verisi yalnızca paketli ekmekleri kapsar; fırın ekmeği genellikle daha ucuzdur. Fırınınızın kg fiyatını girin.",
+        "ar": "بيانات الأسواق تشمل الخبز المعلّب فقط؛ خبز الفرن عادةً أرخص. أدخل سعر الكيلو في فرنك."
+      }
+    },
+    {
+      "id": "rice",
+      "group": "grains",
+      "unit": "kg",
+      "qty": 1.0,
+      "basis": "ame",
+      "names": {
+        "en": "Rice",
+        "tr": "Pirinç",
+        "ar": "أرز"
+      },
+      "search": {
+        "keywords": "pirinç baldo",
+        "include": [
+          "pirinç",
+          "pirinci"
+        ],
+        "exclude": [
+          "un",
+          "patlak",
+          "sirke",
+          "nişasta"
+        ]
+      }
+    },
+    {
+      "id": "bulgur",
+      "group": "grains",
+      "unit": "kg",
+      "qty": 1.0,
+      "basis": "ame",
+      "names": {
+        "en": "Bulgur",
+        "tr": "Bulgur",
+        "ar": "برغل"
+      },
+      "search": {
+        "keywords": "pilavlık bulgur",
+        "include": [
+          "bulgur"
+        ],
+        "exclude": [
+          "köfte",
+          "salata"
+        ]
+      }
+    },
+    {
+      "id": "pasta",
+      "group": "grains",
+      "unit": "kg",
+      "qty": 1.0,
+      "basis": "ame",
+      "names": {
+        "en": "Pasta",
+        "tr": "Makarna",
+        "ar": "معكرونة"
+      },
+      "search": {
+        "keywords": "makarna 500 g",
+        "include": [
+          "makarna",
+          "makarnası"
+        ],
+        "exclude": [
+          "sos",
+          "hazır",
+          "bardak",
+          "salata",
+          "glutensiz",
+          "tam buğday"
+        ]
+      }
+    },
+    {
+      "id": "flour",
+      "group": "grains",
+      "unit": "kg",
+      "qty": 1.0,
+      "basis": "ame",
+      "names": {
+        "en": "Wheat flour",
+        "tr": "Buğday unu",
+        "ar": "طحين القمح"
+      },
+      "search": {
+        "keywords": "buğday unu",
+        "include": [
+          "un",
+          "unu"
+        ],
+        "exclude": [
+          "mısır",
+          "pirinç",
+          "galeta",
+          "nohut",
+          "glutensiz",
+          "kek",
+          "karışım",
+          "tam buğday"
+        ]
+      }
+    },
+    {
+      "id": "lentils",
+      "group": "legumes",
+      "unit": "kg",
+      "qty": 0.5,
+      "basis": "ame",
+      "names": {
+        "en": "Red lentils",
+        "tr": "Kırmızı mercimek",
+        "ar": "عدس أحمر"
+      },
+      "search": {
+        "keywords": "kırmızı mercimek",
+        "include": [
+          "mercimek"
+        ],
+        "exclude": [
+          "çorba",
+          "cips",
+          "makarna"
+        ]
+      }
+    },
+    {
+      "id": "chickpeas",
+      "group": "legumes",
+      "unit": "kg",
+      "qty": 0.4,
+      "basis": "ame",
+      "names": {
+        "en": "Chickpeas (dry)",
+        "tr": "Nohut",
+        "ar": "حمص"
+      },
+      "search": {
+        "keywords": "nohut",
+        "include": [
+          "nohut"
+        ],
+        "exclude": [
+          "konserve",
+          "haşlanmış",
+          "leblebi",
+          "un",
+          "humus",
+          "cips"
+        ]
+      }
+    },
+    {
+      "id": "beans",
+      "group": "legumes",
+      "unit": "kg",
+      "qty": 0.4,
+      "basis": "ame",
+      "names": {
+        "en": "Dry beans",
+        "tr": "Kuru fasulye",
+        "ar": "فاصوليا جافة"
+      },
+      "search": {
+        "keywords": "kuru fasulye",
+        "include": [
+          "fasulye",
+          "fasulyesi"
+        ],
+        "exclude": [
+          "konserve",
+          "haşlanmış",
+          "taze",
+          "barbunya konserve",
+          "yemeği"
+        ]
+      }
+    },
+    {
+      "id": "milk",
+      "group": "dairy",
+      "unit": "l",
+      "qty": 6,
+      "basis": "ame",
+      "names": {
+        "en": "Milk",
+        "tr": "Süt",
+        "ar": "حليب"
+      },
+      "search": {
+        "keywords": "süt 1 lt",
+        "include": [
+          "süt",
+          "sütü"
+        ],
+        "exclude": [
+          "kakao",
+          "çikolata",
+          "muz",
+          "çilek",
+          "laktozsuz",
+          "barista",
+          "keçi",
+          "badem",
+          "yulaf",
+          "soya",
+          "protein",
+          "bebek",
+          "devam",
+          "sütlaç",
+          "tozu",
+          "kahve",
+          "kefir",
+          "ayran",
+          "hindistan"
+        ]
+      }
+    },
+    {
+      "id": "yogurt",
+      "group": "dairy",
+      "unit": "kg",
+      "qty": 4,
+      "basis": "ame",
+      "names": {
+        "en": "Yoghurt",
+        "tr": "Yoğurt",
+        "ar": "لبن زبادي"
+      },
+      "search": {
+        "keywords": "yoğurt",
+        "include": [
+          "yoğurt",
+          "yoğurdu"
+        ],
+        "exclude": [
+          "meyveli",
+          "içilebilir",
+          "probiyotik",
+          "protein",
+          "süzme",
+          "çilek",
+          "keçi",
+          "drink",
+          "light"
+        ]
+      }
+    },
+    {
+      "id": "white_cheese",
+      "group": "dairy",
+      "unit": "kg",
+      "qty": 1.0,
+      "basis": "ame",
+      "names": {
+        "en": "White cheese (feta-style)",
+        "tr": "Beyaz peynir",
+        "ar": "جبنة بيضاء"
+      },
+      "search": {
+        "keywords": "beyaz peynir",
+        "include": [
+          "beyaz peynir"
+        ],
+        "exclude": [
+          "light",
+          "keçi",
+          "koyun",
+          "dilimli",
+          "labne",
+          "krem"
+        ]
+      }
+    },
+    {
+      "id": "kashar",
+      "group": "dairy",
+      "unit": "kg",
+      "qty": 0.3,
+      "basis": "ame",
+      "names": {
+        "en": "Kashar cheese",
+        "tr": "Kaşar peyniri",
+        "ar": "جبنة قشقوان"
+      },
+      "search": {
+        "keywords": "kaşar peyniri",
+        "include": [
+          "kaşar",
+          "kaşarı"
+        ],
+        "exclude": [
+          "light",
+          "dilim",
+          "rende",
+          "eski",
+          "tost"
+        ]
+      }
+    },
+    {
+      "id": "butter",
+      "group": "dairy",
+      "unit": "kg",
+      "qty": 0.2,
+      "basis": "ame",
+      "names": {
+        "en": "Butter",
+        "tr": "Tereyağı",
+        "ar": "زبدة"
+      },
+      "search": {
+        "keywords": "tereyağı",
+        "include": [
+          "tereyağ*"
+        ],
+        "exclude": [
+          "margarin",
+          "bitkisel",
+          "kruvasan",
+          "kurabiye",
+          "bisküvi"
+        ]
+      }
+    },
+    {
+      "id": "eggs",
+      "group": "protein",
+      "unit": "pcs",
+      "qty": 30,
+      "basis": "ame",
+      "names": {
+        "en": "Eggs",
+        "tr": "Yumurta",
+        "ar": "بيض"
+      },
+      "search": {
+        "keywords": "yumurta",
+        "include": [
+          "yumurta"
+        ],
+        "exclude": [
+          "organik",
+          "makarna",
+          "çikolata",
+          "bıldırcın",
+          "kinder",
+          "sürpriz",
+          "omega",
+          "köy"
+        ]
+      }
+    },
+    {
+      "id": "chicken",
+      "group": "protein",
+      "unit": "kg",
+      "qty": 2.5,
+      "basis": "ame",
+      "names": {
+        "en": "Chicken (whole/breast)",
+        "tr": "Tavuk",
+        "ar": "دجاج"
+      },
+      "search": {
+        "keywords": "piliç",
+        "include": [
+          "piliç",
+          "tavuk"
+        ],
+        "exclude": [
+          "döner",
+          "nugget",
+          "sosis",
+          "salam",
+          "köfte",
+          "şinitzel",
+          "çorba",
+          "bulyon",
+          "marine",
+          "pişmiş",
+          "füme",
+          "kanat",
+          "kalçalı but",
+          "pirzola",
+          "ciğer",
+          "taşlık",
+          "sote",
+          "baget",
+          "burger",
+          "jambon",
+          "kavurma",
+          "konserve",
+          "kebap",
+          "şiş",
+          "dilim",
+          "bonfile",
+          "fileto",
+          "kuşbaşı"
+        ]
+      }
+    },
+    {
+      "id": "beef_mince",
+      "group": "protein",
+      "unit": "kg",
+      "qty": 1.0,
+      "basis": "ame",
+      "names": {
+        "en": "Beef mince",
+        "tr": "Dana kıyma",
+        "ar": "لحم بقري مفروم"
+      },
+      "search": {
+        "keywords": "dana kıyma",
+        "include": [
+          "kıyma",
+          "kıyması"
+        ],
+        "exclude": [
+          "tavuk",
+          "hindi",
+          "köfte",
+          "pişmiş"
+        ]
+      }
+    },
+    {
+      "id": "sunflower_oil",
+      "group": "oils",
+      "unit": "l",
+      "qty": 1.5,
+      "basis": "ame",
+      "names": {
+        "en": "Sunflower oil",
+        "tr": "Ayçiçek yağı",
+        "ar": "زيت دوار الشمس"
+      },
+      "search": {
+        "keywords": "ayçiçek yağı",
+        "include": [
+          "ayçiçe*"
+        ],
+        "exclude": [
+          "çekirdek",
+          "margarin",
+          "mayonez"
+        ]
+      }
+    },
+    {
+      "id": "olive_oil",
+      "group": "oils",
+      "unit": "l",
+      "qty": 0.4,
+      "basis": "ame",
+      "names": {
+        "en": "Olive oil",
+        "tr": "Zeytinyağı",
+        "ar": "زيت الزيتون"
+      },
+      "search": {
+        "keywords": "zeytinyağı",
+        "include": [
+          "zeytinyağ*"
+        ],
+        "exclude": [
+          "sabun",
+          "dolma",
+          "sarma",
+          "yaprak",
+          "fasulye",
+          "enginar"
+        ]
+      }
+    },
+    {
+      "id": "sugar",
+      "group": "other",
+      "unit": "kg",
+      "qty": 1.2,
+      "basis": "ame",
+      "names": {
+        "en": "Sugar",
+        "tr": "Toz şeker",
+        "ar": "سكر"
+      },
+      "search": {
+        "keywords": "toz şeker",
+        "include": [
+          "şeker",
+          "şekeri"
+        ],
+        "exclude": [
+          "pudra",
+          "küp",
+          "esmer",
+          "vanilin",
+          "şekerleme",
+          "sakız",
+          "jelibon",
+          "stick",
+          "hindistan"
+        ]
+      }
+    },
+    {
+      "id": "salt",
+      "group": "other",
+      "unit": "kg",
+      "qty": 0.15,
+      "basis": "ame",
+      "names": {
+        "en": "Salt",
+        "tr": "Tuz",
+        "ar": "ملح"
+      },
+      "search": {
+        "keywords": "sofra tuzu",
+        "include": [
+          "tuz",
+          "tuzu"
+        ],
+        "exclude": [
+          "tuzlu",
+          "kaya",
+          "himalaya",
+          "cips",
+          "çubuk",
+          "kraker",
+          "bulaşık",
+          "tuzsuz",
+          "değirmen",
+          "deniz",
+          "granül",
+          "biberli"
+        ]
+      }
+    },
+    {
+      "id": "tea",
+      "group": "other",
+      "unit": "kg",
+      "qty": 0.3,
+      "basis": "ame",
+      "names": {
+        "en": "Black tea",
+        "tr": "Siyah çay",
+        "ar": "شاي أسود"
+      },
+      "search": {
+        "keywords": "dökme çay",
+        "include": [
+          "çay",
+          "çayı"
+        ],
+        "exclude": [
+          "bardak",
+          "demlik poşet",
+          "yeşil",
+          "bitki",
+          "ıhlamur",
+          "adaçayı",
+          "kupa",
+          "soğuk",
+          "ice",
+          "limon",
+          "papatya"
+        ]
+      }
+    },
+    {
+      "id": "tomato_paste",
+      "group": "other",
+      "unit": "kg",
+      "qty": 0.4,
+      "basis": "ame",
+      "names": {
+        "en": "Tomato paste",
+        "tr": "Domates salçası",
+        "ar": "معجون طماطم"
+      },
+      "search": {
+        "keywords": "domates salçası",
+        "include": [
+          "salça",
+          "salçası"
+        ],
+        "exclude": [
+          "biber",
+          "acı"
+        ]
+      }
+    },
+    {
+      "id": "olives",
+      "group": "other",
+      "unit": "kg",
+      "qty": 0.4,
+      "basis": "ame",
+      "names": {
+        "en": "Black olives",
+        "tr": "Siyah zeytin",
+        "ar": "زيتون أسود"
+      },
+      "search": {
+        "keywords": "siyah zeytin",
+        "include": [
+          "zeytin"
+        ],
+        "exclude": [
+          "yağı",
+          "yeşil",
+          "ezme",
+          "sabun",
+          "dolgulu"
+        ]
+      }
+    },
+    {
+      "id": "tomatoes",
+      "group": "produce",
+      "unit": "kg",
+      "qty": 4,
+      "basis": "ame",
+      "names": {
+        "en": "Tomatoes",
+        "tr": "Domates",
+        "ar": "طماطم"
+      },
+      "search": {
+        "keywords": "domates",
+        "include": [
+          "domates"
+        ],
+        "exclude": [
+          "salça",
+          "kurutulmuş",
+          "konserve",
+          "püre",
+          "sos",
+          "çeri",
+          "kokteyl",
+          "rendesi",
+          "ketçap",
+          "suyu",
+          "cips",
+          "rendelenmiş",
+          "rende",
+          "doğranmış",
+          "soyulmuş"
+        ],
+        "categories": [
+          "sebze",
+          "meyve"
+        ],
+        "excludeCategories": [
+          "dondur",
+          "donuk"
+        ]
+      }
+    },
+    {
+      "id": "potatoes",
+      "group": "produce",
+      "unit": "kg",
+      "qty": 4,
+      "basis": "ame",
+      "names": {
+        "en": "Potatoes",
+        "tr": "Patates",
+        "ar": "بطاطس"
+      },
+      "search": {
+        "keywords": "patates 1 kg",
+        "include": [
+          "patates"
+        ],
+        "exclude": [
+          "cips",
+          "dondurulmuş",
+          "kızartma",
+          "püre",
+          "baharat",
+          "tatlı",
+          "parmak"
+        ],
+        "categories": [
+          "sebze",
+          "meyve"
+        ],
+        "excludeCategories": [
+          "dondur",
+          "donuk"
+        ]
+      }
+    },
+    {
+      "id": "onions",
+      "group": "produce",
+      "unit": "kg",
+      "qty": 2.5,
+      "basis": "ame",
+      "names": {
+        "en": "Onions",
+        "tr": "Kuru soğan",
+        "ar": "بصل"
+      },
+      "search": {
+        "keywords": "kuru soğan",
+        "include": [
+          "soğan"
+        ],
+        "exclude": [
+          "taze",
+          "halka",
+          "toz",
+          "cips",
+          "kırmızı",
+          "arpacık"
+        ],
+        "categories": [
+          "sebze",
+          "meyve"
+        ],
+        "excludeCategories": [
+          "dondur",
+          "donuk"
+        ]
+      }
+    },
+    {
+      "id": "cucumbers",
+      "group": "produce",
+      "unit": "kg",
+      "qty": 2,
+      "basis": "ame",
+      "names": {
+        "en": "Cucumbers",
+        "tr": "Salatalık",
+        "ar": "خيار"
+      },
+      "search": {
+        "keywords": "salatalık",
+        "include": [
+          "salatalık",
+          "hıyar"
+        ],
+        "exclude": [
+          "turşu",
+          "kornişon"
+        ],
+        "categories": [
+          "sebze",
+          "meyve"
+        ],
+        "excludeCategories": [
+          "dondur",
+          "donuk"
+        ]
+      }
+    },
+    {
+      "id": "peppers",
+      "group": "produce",
+      "unit": "kg",
+      "qty": 1.2,
+      "basis": "ame",
+      "names": {
+        "en": "Green peppers",
+        "tr": "Sivri biber",
+        "ar": "فلفل أخضر"
+      },
+      "search": {
+        "keywords": "sivri biber",
+        "include": [
+          "biber"
+        ],
+        "exclude": [
+          "salça",
+          "toz",
+          "pul",
+          "turşu",
+          "kırmızı",
+          "dolma",
+          "közlenmiş",
+          "karabiber",
+          "isot"
+        ],
+        "categories": [
+          "sebze",
+          "meyve"
+        ],
+        "excludeCategories": [
+          "dondur",
+          "donuk"
+        ]
+      }
+    },
+    {
+      "id": "apples",
+      "group": "produce",
+      "unit": "kg",
+      "qty": 3,
+      "basis": "ame",
+      "names": {
+        "en": "Apples",
+        "tr": "Elma",
+        "ar": "تفاح"
+      },
+      "search": {
+        "keywords": "elma",
+        "include": [
+          "elma"
+        ],
+        "exclude": [
+          "aromalı",
+          "cips",
+          "freeze",
+          "içecek",
+          "kuru",
+          "kurusu",
+          "meyveli",
+          "nektar",
+          "püre",
+          "sirke",
+          "suyu",
+          "çay",
+          "şampuan"
+        ],
+        "categories": [
+          "sebze",
+          "meyve"
+        ],
+        "excludeCategories": [
+          "dondur",
+          "donuk"
+        ]
+      }
+    },
+    {
+      "id": "bananas",
+      "group": "produce",
+      "unit": "kg",
+      "qty": 1.5,
+      "basis": "ame",
+      "names": {
+        "en": "Bananas",
+        "tr": "Muz",
+        "ar": "موز"
+      },
+      "search": {
+        "keywords": "muz",
+        "include": [
+          "muz"
+        ],
+        "exclude": [
+          "aromalı",
+          "bebek",
+          "cips",
+          "freeze",
+          "içecek",
+          "kuru",
+          "kurusu",
+          "meyveli",
+          "nektar",
+          "püre",
+          "süt"
+        ],
+        "categories": [
+          "sebze",
+          "meyve"
+        ],
+        "excludeCategories": [
+          "dondur",
+          "donuk"
+        ]
+      }
+    },
+    {
+      "id": "oranges",
+      "group": "produce",
+      "unit": "kg",
+      "qty": 2.5,
+      "basis": "ame",
+      "names": {
+        "en": "Oranges",
+        "tr": "Portakal",
+        "ar": "برتقال"
+      },
+      "search": {
+        "keywords": "portakal",
+        "include": [
+          "portakal"
+        ],
+        "exclude": [
+          "aromalı",
+          "cips",
+          "freeze",
+          "içecek",
+          "kabuğu",
+          "kuru",
+          "meyveli",
+          "nektar",
+          "reçel",
+          "suyu",
+          "çay"
+        ],
+        "categories": [
+          "sebze",
+          "meyve"
+        ],
+        "excludeCategories": [
+          "dondur",
+          "donuk"
+        ]
+      }
+    },
+    {
+      "id": "water",
+      "group": "drinks",
+      "unit": "l",
+      "qty": 30,
+      "basis": "person",
+      "names": {
+        "en": "Drinking water",
+        "tr": "İçme suyu",
+        "ar": "مياه الشرب"
+      },
+      "search": {
+        "keywords": "su 5 lt",
+        "include": [
+          "su",
+          "suyu"
+        ],
+        "exclude": [
+          "maden",
+          "soda",
+          "aromalı",
+          "meyve",
+          "sütü",
+          "suyu",
+          "gazlı",
+          "sabun",
+          "meyve",
+          "maden",
+          "soda",
+          "cam şişe",
+          "330 ml",
+          "500 ml",
+          "1,5"
+        ]
+      }
+    },
+    {
+      "id": "toilet_paper",
+      "group": "hygiene",
+      "unit": "pcs",
+      "qty": 6,
+      "basis": "person",
+      "names": {
+        "en": "Toilet paper (rolls)",
+        "tr": "Tuvalet kağıdı (rulo)",
+        "ar": "ورق تواليت (لفة)"
+      },
+      "search": {
+        "keywords": "tuvalet kağıdı",
+        "include": [
+          "tuvalet kağıdı"
+        ],
+        "exclude": [
+          "ıslak"
+        ]
+      }
+    },
+    {
+      "id": "laundry",
+      "group": "hygiene",
+      "unit": "kg",
+      "qty": 2,
+      "basis": "household",
+      "names": {
+        "en": "Laundry detergent",
+        "tr": "Çamaşır deterjanı",
+        "ar": "مسحوق غسيل"
+      },
+      "search": {
+        "keywords": "toz çamaşır deterjanı",
+        "include": [
+          "deterjan",
+          "deterjanı"
+        ],
+        "exclude": [
+          "bulaşık",
+          "sıvı",
+          "yumuşatıcı",
+          "kapsül",
+          "tablet",
+          "jel"
+        ]
+      }
+    },
+    {
+      "id": "dish_soap",
+      "group": "hygiene",
+      "unit": "l",
+      "qty": 1,
+      "basis": "household",
+      "names": {
+        "en": "Dishwashing liquid",
+        "tr": "Bulaşık deterjanı",
+        "ar": "سائل جلي"
+      },
+      "search": {
+        "keywords": "sıvı bulaşık deterjanı",
+        "include": [
+          "bulaşık"
+        ],
+        "exclude": [
+          "tablet",
+          "kapsül",
+          "makine",
+          "parlatıcı",
+          "tuz",
+          "süngeri",
+          "eldiven"
+        ]
+      }
+    },
+    {
+      "id": "shampoo",
+      "group": "hygiene",
+      "unit": "l",
+      "qty": 0.25,
+      "basis": "person",
+      "names": {
+        "en": "Shampoo",
+        "tr": "Şampuan",
+        "ar": "شامبو"
+      },
+      "search": {
+        "keywords": "şampuan",
+        "include": [
+          "şampuan",
+          "şampuanı"
+        ],
+        "exclude": [
+          "halı",
+          "oto",
+          "araç",
+          "kedi",
+          "köpek",
+          "kuru"
+        ]
+      }
+    },
+    {
+      "id": "diapers",
+      "group": "baby",
+      "unit": "pcs",
+      "qty": 150,
+      "basis": "infant",
+      "names": {
+        "en": "Baby diapers",
+        "tr": "Bebek bezi",
+        "ar": "حفاضات أطفال"
+      },
+      "search": {
+        "keywords": "bebek bezi",
+        "include": [
+          "bebek bezi",
+          "külot bez"
+        ],
+        "exclude": [
+          "ıslak",
+          "mendil",
+          "alt açma"
+        ]
+      }
+    }
+  ]
+}

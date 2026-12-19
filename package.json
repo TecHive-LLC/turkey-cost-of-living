@@ -1,0 +1,30 @@
+{
+  "name": "duzce-cost-of-living",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Household cost-of-living calculator for Düzce and Türkiye: local market prices (BİM, A101, ŞOK, Migros…), rent, furniture, currency conversion, PDF/Excel/JSON export and shareable links.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "fetch:data": "node scripts/fetch/run-all.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
+    "lz-string": "^1.5.0",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@preact/preset-vite": "^2.10.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

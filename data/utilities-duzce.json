@@ -1,0 +1,21 @@
+{
+  "_doc": "Düzce tariffs and default unit costs used by the calculator. Every value is editable in the app. status as in benchmarks.json.",
+  "updated": "2026-12-19",
+  "items": {
+    "electricity_low": { "value": 3.238, "unit": "TRY/kWh", "date": "2026-04-04", "status": "estimate", "source": "EPDK tariff (via Endeks24)", "url": "https://www.endeks24.com/60-kwh-lik-elektrikli-otomobili-evde-sarj-etmek-istasyona-gore-ne-kadar-ucuz", "note": "Residential single-time, taxes incl.; applies up to ~8 kWh/day (≈240 kWh per month)." },
+    "electricity_high": { "value": 4.857, "unit": "TRY/kWh", "date": "2026-04-04", "status": "estimate", "source": "EPDK tariff (via Endeks24)", "url": "https://www.endeks24.com/60-kwh-lik-elektrikli-otomobili-evde-sarj-etmek-istasyona-gore-ne-kadar-ucuz", "note": "Above the low-consumption limit." },
+    "electricity_low_limit_kwh": { "value": 240, "unit": "kWh/month", "date": "2026-04-04", "status": "estimate", "source": "EPDK (via Endeks24)", "url": "https://www.endeks24.com/60-kwh-lik-elektrikli-otomobili-evde-sarj-etmek-istasyona-gore-ne-kadar-ucuz" },
+    "gas_price": { "value": 12.75, "unit": "TRY/m3", "date": "2026-04-04", "status": "estimate", "source": "BOTAŞ wholesale tier 1 (10.625 TL/Sm³) + 20% KDV – lower bound", "url": "https://www.milliyet.com.tr/haber/7715829/", "note": "Retail tariff of Aksa Düzce Ereğli Doğal Gaz not found; real bill is higher (distribution fee, ÖTV). Edit with your bill." },
+    "gas_tier2_limit_dec": { "value": 301.53, "unit": "m3/month", "date": "2026-12", "status": "official", "source": "BOTAŞ monthly limits for Düzce (via press)", "url": "https://www.milliyet.com.tr/haber/7715829/", "note": "Above this monthly use, the whole month is billed at tier 2 (18 TL/Sm³ wholesale)." },
+    "water_price": { "value": 29, "unit": "TRY/m3", "date": "2026-01-21", "status": "official", "source": "Düzce Belediyesi statement (23 water + 6 wastewater), via Gazete Vatan", "url": "https://www.gazetevatan.com/ekonomi/suya-zam-metrekup-fiyati-yuzde-27-artti-2344436" },
+    "fuel_gasoline": { "value": 75.78, "unit": "TRY/l", "date": "2026-12-19", "status": "estimate", "source": "isinolsa.com – Düzce", "url": "https://www.isinolsa.com/akaryakit-fiyatlari/duzce/" },
+    "transit_pass": { "value": 2000, "unit": "TRY/month", "date": "2026-12-18", "status": "estimate", "source": "Numbeo Turkey monthly pass (Düzce fare not published)", "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Turkey", "note": "Düzce council changed fares in May 2026 but amounts were not published." },
+    "internet_home": { "value": 837.19, "unit": "TRY/month", "date": "2026-10-02", "status": "estimate", "source": "Numbeo Düzce (TT 100 Mbps from 549, Superonline ~950)", "url": "https://www.numbeo.com/cost-of-living/in/Duzce-Turkey" },
+    "mobile_plan": { "value": 450, "unit": "TRY/month", "date": "2026", "status": "estimate", "source": "Turkcell postpaid list (430–500 TL)", "url": "https://www.tamindir.com/blog/turkcell-tarifeleri_79968/" },
+    "kres_private": { "value": 30000, "unit": "TRY/month", "date": "2026-10-02", "status": "estimate", "source": "Numbeo Düzce preschool (range 25,000–40,000)", "url": "https://www.numbeo.com/cost-of-living/in/Duzce-Turkey" },
+    "private_school_year": { "value": 550000, "unit": "TRY/year", "date": "2026-10-02", "status": "estimate", "source": "Numbeo Düzce international primary school", "url": "https://www.numbeo.com/cost-of-living/in/Duzce-Turkey" },
+    "aidat": { "value": 750, "unit": "TRY/month", "date": "2026", "status": "not_found", "source": "No current Düzce figure (Apsiyon 2022: 309 TL). Default is a placeholder – edit it.", "url": "" },
+    "deposit_rule": { "value": 3, "unit": "months max", "date": "2026", "status": "estimate", "source": "Turkish Code of Obligations (TBK) – deposit capped at 3 months", "url": "https://www.harbiyehukuk.com/ev-kiralarken-emlakci-ne-kadar-komisyon-alir-yasal-tavan/" },
+    "agent_fee_rule": { "value": 1, "unit": "month + 20% KDV", "date": "2026", "status": "estimate", "source": "Real-estate brokerage regulation (via Harbiye Hukuk)", "url": "https://www.harbiyehukuk.com/emlakci-komisyonu-ve-tavan-ucreti/" }
+  }
+}

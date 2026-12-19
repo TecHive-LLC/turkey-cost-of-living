@@ -1,0 +1,135 @@
+{
+  "_doc": "Hand-curated reference figures. status: official = from the publishing body (often via press), estimate = secondary/proxy source, not_found = no source; the app falls back to an editable default. Update by hand; see README.",
+  "updated": "2026-12-19",
+  "items": {
+    "turkis_hunger_line": {
+      "value": 39507.96,
+      "unit": "TRY/month",
+      "household": 4,
+      "date": "2026-11",
+      "status": "official",
+      "source": "TÜRK-İŞ (via YatırımX)",
+      "url": "https://www.yatirimx.com.tr/ekonomi/turk-is-kasim-2026-aclik-ve-yoksulluk-siniri-aciklandi-aclik-siniri-39507-oldu-tl/28958"
+    },
+    "turkis_poverty_line": {
+      "value": 128690.42,
+      "unit": "TRY/month",
+      "household": 4,
+      "date": "2026-11",
+      "status": "official",
+      "source": "TÜRK-İŞ (via YatırımX)",
+      "url": "https://www.yatirimx.com.tr/ekonomi/turk-is-kasim-2026-aclik-ve-yoksulluk-siniri-aciklandi-aclik-siniri-39507-oldu-tl/28958"
+    },
+    "min_wage_net": {
+      "value": 28075.5,
+      "unit": "TRY/month",
+      "date": "2026",
+      "status": "official",
+      "source": "ÇSGB",
+      "url": "https://csgb.gov.tr/cgm/haberler/23122025/",
+      "note": "2027 minimum wage not yet announced (as of 2026-12-19)."
+    },
+    "cpi_annual": {
+      "value": 30.08,
+      "unit": "%",
+      "date": "2026-11",
+      "status": "official",
+      "source": "TÜİK (via Borsagündem)",
+      "url": "https://www.borsagundem.com.tr/kasim-ayi-enflasyon-verileri-aciklandi"
+    },
+    "cpi_food_annual": {
+      "value": 31.5,
+      "unit": "%",
+      "date": "2026-11",
+      "status": "official",
+      "source": "TÜİK (via Alomaliye)",
+      "url": "https://www.alomaliye.com/2026/12/03/enflasyon-rakamlari-tufe-kasim-2026/"
+    },
+    "numbeo_turkey_family4_excl_rent": {
+      "value": 125258.1,
+      "unit": "TRY/month",
+      "household": 4,
+      "date": "2026-12-18",
+      "status": "estimate",
+      "source": "Numbeo – Turkey (crowd-sourced)",
+      "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Turkey"
+    },
+    "numbeo_turkey_single_excl_rent": {
+      "value": 33897.5,
+      "unit": "TRY/month",
+      "household": 1,
+      "date": "2026-12-18",
+      "status": "estimate",
+      "source": "Numbeo – Turkey (crowd-sourced)",
+      "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Turkey"
+    }
+  },
+  "numbeo_items": {
+    "date_turkey": "2026-12-18",
+    "date_duzce": "2026-10-02",
+    "url_turkey": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Turkey",
+    "url_duzce": "https://www.numbeo.com/cost-of-living/in/Duzce-Turkey",
+    "note_duzce": "Düzce page has only 6 contributors in 12 months; some values estimated by Numbeo.",
+    "rows": [
+      {
+        "key": "meal_inexpensive",
+        "turkey": 500,
+        "duzce": 200
+      },
+      {
+        "key": "cappuccino",
+        "turkey": 188.69,
+        "duzce": 160
+      },
+      {
+        "key": "transport_pass",
+        "turkey": 2000,
+        "duzce": null
+      },
+      {
+        "key": "utilities_85m2",
+        "turkey": 4047.15,
+        "duzce": 3729.69
+      },
+      {
+        "key": "internet",
+        "turkey": 905.67,
+        "duzce": 837.19
+      },
+      {
+        "key": "preschool_month",
+        "turkey": 34882.39,
+        "duzce": 30000
+      },
+      {
+        "key": "intl_primary_year",
+        "turkey": 1221365.28,
+        "duzce": 550000
+      }
+    ]
+  },
+  "shares": {
+    "year": "2025",
+    "status": "official_via_press",
+    "source": "TÜİK Hanehalkı Bütçe Araştırması 2025 (via Alomaliye; TÜİK tables not opened)",
+    "url": "https://www.alomaliye.com/2026/06/02/hanehalki-tuketim-harcamasi-2025-en-buyuk-pay-konut-ve-kiraya-ayrildi/",
+    "groups": {
+      "housing": 29.3,
+      "transport": 20.5,
+      "food": 17.3,
+      "health": 2.2,
+      "education": 1.8,
+      "insurance_financial": 0.8
+    },
+    "not_found": [
+      "clothing",
+      "recreation",
+      "restaurants",
+      "personal_care",
+      "alcohol_tobacco",
+      "furnishings",
+      "communication"
+    ],
+    "note": "Only 6 of 13 COICOP groups found. No TR42 (Düzce subregion) breakdown published in the sources reached."
+  }
+}

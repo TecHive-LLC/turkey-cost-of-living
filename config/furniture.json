@@ -1,0 +1,403 @@
+{
+  "_doc": "Starter-home setup list. qty rule: one | double_beds | single_beds | infants | bedrooms | persons | school_kids | living_extra (1 extra if 5+ people). Prices are fetched from Akakçe category lists (Turkish price-comparison site covering many retailers); budget = p25, mid = median, premium = p85 of the fetched list. include/exclude filter product names (lowercase, tr).",
+  "items": [
+    {
+      "id": "double_bed",
+      "group": "bedroom",
+      "qty": "double_beds",
+      "names": {
+        "en": "Double bed frame",
+        "tr": "Çift kişilik karyola",
+        "ar": "هيكل سرير مزدوج"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "karyola.html",
+        "include": [
+          "160x200",
+          "150x200",
+          "180x200",
+          "çift kişilik"
+        ]
+      }
+    },
+    {
+      "id": "double_mattress",
+      "group": "bedroom",
+      "qty": "double_beds",
+      "names": {
+        "en": "Double mattress",
+        "tr": "Çift kişilik yatak",
+        "ar": "مرتبة مزدوجة"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "yatak.html",
+        "include": [
+          "160x200",
+          "150x200",
+          "180x200",
+          "çift kişilik"
+        ]
+      }
+    },
+    {
+      "id": "single_bed",
+      "group": "bedroom",
+      "qty": "single_beds",
+      "names": {
+        "en": "Single bed frame",
+        "tr": "Tek kişilik karyola",
+        "ar": "هيكل سرير مفرد"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "karyola.html",
+        "include": [
+          "90x190",
+          "90x200",
+          "100x200",
+          "tek kişilik"
+        ]
+      }
+    },
+    {
+      "id": "single_mattress",
+      "group": "bedroom",
+      "qty": "single_beds",
+      "names": {
+        "en": "Single mattress",
+        "tr": "Tek kişilik yatak",
+        "ar": "مرتبة مفردة"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "yatak.html",
+        "include": [
+          "90x190",
+          "90x200",
+          "100x200",
+          "tek kişilik"
+        ]
+      }
+    },
+    {
+      "id": "crib",
+      "group": "bedroom",
+      "qty": "infants",
+      "names": {
+        "en": "Baby cot",
+        "tr": "Bebek karyolası",
+        "ar": "سرير أطفال"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "besik.html"
+      }
+    },
+    {
+      "id": "wardrobe",
+      "group": "bedroom",
+      "qty": "bedrooms",
+      "names": {
+        "en": "Wardrobe",
+        "tr": "Gardırop",
+        "ar": "خزانة ملابس"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "gardirop.html"
+      }
+    },
+    {
+      "id": "nightstand",
+      "group": "bedroom",
+      "qty": "bedrooms",
+      "names": {
+        "en": "Bedside table",
+        "tr": "Komodin",
+        "ar": "طاولة سرير"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "komodin.html"
+      }
+    },
+    {
+      "id": "sofa",
+      "group": "living",
+      "qty": "one",
+      "names": {
+        "en": "Sofa",
+        "tr": "Kanepe",
+        "ar": "أريكة"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "kanepe.html"
+      }
+    },
+    {
+      "id": "sofa_bed",
+      "group": "living",
+      "qty": "living_extra",
+      "names": {
+        "en": "Sofa bed (large household)",
+        "tr": "Yataklı kanepe (kalabalık hane)",
+        "ar": "أريكة سرير (أسرة كبيرة)"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "kanepe.html",
+        "include": [
+          "yataklı"
+        ]
+      }
+    },
+    {
+      "id": "coffee_table",
+      "group": "living",
+      "qty": "one",
+      "names": {
+        "en": "Coffee table",
+        "tr": "Orta sehpa",
+        "ar": "طاولة قهوة"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "orta-sehpa.html"
+      }
+    },
+    {
+      "id": "tv_unit",
+      "group": "living",
+      "qty": "one",
+      "names": {
+        "en": "TV unit",
+        "tr": "TV ünitesi",
+        "ar": "وحدة تلفاز"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "tv-unitesi.html"
+      }
+    },
+    {
+      "id": "dining_table",
+      "group": "dining",
+      "qty": "one",
+      "names": {
+        "en": "Dining table",
+        "tr": "Yemek masası",
+        "ar": "طاولة طعام"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "yemek-masasi.html"
+      }
+    },
+    {
+      "id": "chair",
+      "group": "dining",
+      "qty": "persons",
+      "names": {
+        "en": "Dining chair",
+        "tr": "Sandalye",
+        "ar": "كرسي طعام"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "sandalye.html",
+        "exclude": [
+          "ofis",
+          "oyuncu",
+          "gaming",
+          "bahçe",
+          "takım",
+          "set",
+          "2'li",
+          "4'lü",
+          "6'lı",
+          "2 adet",
+          "4 adet"
+        ]
+      }
+    },
+    {
+      "id": "desk",
+      "group": "kids",
+      "qty": "school_kids",
+      "names": {
+        "en": "Study desk",
+        "tr": "Çalışma masası",
+        "ar": "مكتب دراسة"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "calisma-masasi.html",
+        "exclude": [
+          "oyuncu",
+          "gaming",
+          "warrior",
+          "rgb"
+        ]
+      }
+    },
+    {
+      "id": "fridge",
+      "group": "appliances",
+      "qty": "one",
+      "names": {
+        "en": "Refrigerator",
+        "tr": "Buzdolabı",
+        "ar": "ثلاجة"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "buzdolabi.html"
+      }
+    },
+    {
+      "id": "washer",
+      "group": "appliances",
+      "qty": "one",
+      "names": {
+        "en": "Washing machine",
+        "tr": "Çamaşır makinesi",
+        "ar": "غسالة ملابس"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "camasir-makinesi.html"
+      }
+    },
+    {
+      "id": "dishwasher",
+      "group": "appliances",
+      "qty": "one",
+      "optional": true,
+      "names": {
+        "en": "Dishwasher",
+        "tr": "Bulaşık makinesi",
+        "ar": "غسالة صحون"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "bulasik-makinesi.html"
+      }
+    },
+    {
+      "id": "oven",
+      "group": "appliances",
+      "qty": "one",
+      "names": {
+        "en": "Oven / cooker",
+        "tr": "Fırın",
+        "ar": "فرن"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "firin.html",
+        "exclude": [
+          "airfryer",
+          "air fryer",
+          "fritöz",
+          "mini",
+          "tost"
+        ]
+      }
+    },
+    {
+      "id": "hob",
+      "group": "appliances",
+      "qty": "one",
+      "names": {
+        "en": "Hob",
+        "tr": "Ocak",
+        "ar": "موقد طبخ"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "ocak.html",
+        "exclude": [
+          "tekli",
+          "kamp",
+          "portatif"
+        ]
+      }
+    },
+    {
+      "id": "microwave",
+      "group": "appliances",
+      "qty": "one",
+      "optional": true,
+      "names": {
+        "en": "Microwave",
+        "tr": "Mikrodalga fırın",
+        "ar": "ميكروويف"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "mikrodalga-firin.html"
+      }
+    },
+    {
+      "id": "tv",
+      "group": "appliances",
+      "qty": "one",
+      "optional": true,
+      "names": {
+        "en": "Television",
+        "tr": "Televizyon",
+        "ar": "تلفاز"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "televizyon.html"
+      }
+    },
+    {
+      "id": "boiler",
+      "group": "appliances",
+      "qty": "one",
+      "optional": true,
+      "names": {
+        "en": "Combi boiler (if not included)",
+        "tr": "Kombi (evde yoksa)",
+        "ar": "غلاية تدفئة (إن لم تتوفر)"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "kombi.html"
+      }
+    },
+    {
+      "id": "dinnerware",
+      "group": "kitchen",
+      "qty": "one",
+      "names": {
+        "en": "Dinnerware set",
+        "tr": "Yemek takımı",
+        "ar": "طقم أطباق"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "yemek-takimi.html"
+      }
+    },
+    {
+      "id": "cookware",
+      "group": "kitchen",
+      "qty": "one",
+      "names": {
+        "en": "Cookware set",
+        "tr": "Tencere seti",
+        "ar": "طقم أواني طبخ"
+      },
+      "source": {
+        "site": "akakce",
+        "path": "tencere-seti.html"
+      }
+    }
+  ]
+}

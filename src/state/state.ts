@@ -1,0 +1,168 @@
+import { compressToEncodedURIComponent, decompressFromEncodedURIComponent } from 'lz-string';
+import type { AppState, Lang, Member } from '../engine/types';
+
+export const APP_ID = 'duzce-cost-of-living';
+export const MAX_LINK = 6000; // above this, suggest a JSON file instead of a link
+
+let seq = 0;
+export const newId = () => `m${Date.now().toString(36)}${(seq++).toString(36)}`;
+
+export function newMember(age: number, sex: 'm' | 'f', name = ''): Member {
+  return { id: newId(), name, age, sex, school: 'state', childcare: 'none', commute: age >= 19 && age <= 64 };
+}
+
+export function defaultState(lang: Lang = 'en'): AppState {
+  return {
+    v: 1,
+    title: '',
+    lang,
+    currency: 'TRY',
+    members: [newMember(35, 'm'), newMember(33, 'f'), newMember(8, 'm'), newMember(4, 'f')],
+    food: { region: 'duzce', chain: 'all', overrides: {} },
+    housing: { mode: 'rent', district: 'Merkez', rooms: 'auto', manualRent: null, aidat: null, depositMonths: 2, agentFee: true, increasePct: null },
+    utilities: { heating: 'gas', overrides: {} },
+    transport: { car: false, kmPerMonth: 800, litresPer100km: 7, carFixedMonthly: 3000, passPrice: null },
+    education: { stateSchoolMonthly: 0, privateSchoolYearly: null, kresMonthly: null },
+    other: {},
+    furniture: { enabled: true, tier: 'mid', spreadMonths: 24, optional: {}, overrides: {} },
+    notes: '',
+  };
+}
+
+const isObj = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x);
+/** Money and quantities: finite, non-negative and below a sane ceiling (a crafted link must not produce NaN/∞ totals). */
+const MAX_NUM = 1e9;
+const okNum = (x: unknown): x is number => typeof x === 'number' && Number.isFinite(x) && x >= 0 && x <= MAX_NUM;
+const num = (x: unknown, d: number) => (okNum(x) ? x : d);
+const numOrNull = (x: unknown) => (okNum(x) ? x : null);
+const str = <T extends string>(x: unknown, allowed: readonly T[], d: T): T => (allowed.includes(x as T) ? (x as T) : d);
+const numRecord = (x: unknown): Record<string, number> =>
+  isObj(x) ? Object.fromEntries(Object.entries(x).filter(([, v]) => okNum(v))) as Record<string, number> : {};
+
+/**
+ * Validate an untrusted state (from a link or an imported file) against the schema, filling defaults.
+ * Unknown keys are dropped; wrong types fall back to defaults. Throws only if it is not a state at all.
+ */
+export function sanitize(input: unknown): AppState {
+  if (!isObj(input) || input.v !== 1) throw new Error('not-a-state');
+  const d = defaultState();
+  const s = input;
+  const members = Array.isArray(s.members)
+    ? s.members.slice(0, 20).filter(isObj).map((m) => ({
+        id: typeof m.id === 'string' ? m.id.slice(0, 40) : newId(),
+        name: typeof m.name === 'string' ? m.name.slice(0, 60) : '',
+        age: Math.min(110, Math.max(0, Math.round(typeof m.age === 'number' && Number.isFinite(m.age) ? m.age : 30))),
+        sex: str(m.sex, ['m', 'f'] as const, 'm'),
+        pregnant: m.pregnant === true,
+        school: str(m.school, ['none', 'state', 'private'] as const, 'state'),
+        childcare: str(m.childcare, ['none', 'kres'] as const, 'none'),
+        commute: m.commute === true,
+      }))
+    : d.members;
+  const f = isObj(s.food) ? s.food : {};
+  const h = isObj(s.housing) ? s.housing : {};
+  const u = isObj(s.utilities) ? s.utilities : {};
+  const t = isObj(s.transport) ? s.transport : {};
+  const e = isObj(s.education) ? s.education : {};
+  const fu = isObj(s.furniture) ? s.furniture : {};
+  return {
+    v: 1,
+    title: typeof s.title === 'string' ? s.title.slice(0, 120) : '',
+    lang: str(s.lang, ['en', 'tr', 'ar'] as const, 'en'),
+    currency: typeof s.currency === 'string' && /^[A-Z]{3}$/.test(s.currency) ? s.currency : 'TRY',
+    members,
+    food: {
+      region: str(f.region, ['duzce', 'national'] as const, 'duzce'),
+      chain: typeof f.chain === 'string' && /^[a-z_0-9]{1,20}$/.test(f.chain) ? f.chain : 'all',
+      overrides: numRecord(f.overrides),
+    },
+    housing: {
+      mode: str(h.mode, ['rent', 'own'] as const, 'rent'),
+      district: typeof h.district === 'string' ? h.district.slice(0, 40) : d.housing.district,
+      rooms: str(h.rooms, ['auto', '1+0', '1+1', '2+1', '3+1', '4+1+'] as const, 'auto'),
+      manualRent: numOrNull(h.manualRent),
+      aidat: numOrNull(h.aidat),
+      depositMonths: Math.min(3, Math.max(0, num(h.depositMonths, 2))),
+      agentFee: h.agentFee !== false,
+      increasePct: numOrNull(h.increasePct),
+    },
+    utilities: {
+      heating: str(u.heating, ['gas', 'none'] as const, 'gas'),
+      overrides: numRecord(u.overrides),
+    },
+    transport: {
+      car: t.car === true,
+      kmPerMonth: num(t.kmPerMonth, d.transport.kmPerMonth),
+      litresPer100km: num(t.litresPer100km, d.transport.litresPer100km),
+      carFixedMonthly: num(t.carFixedMonthly, d.transport.carFixedMonthly),
+      passPrice: numOrNull(t.passPrice),
+    },
+    education: {
+      stateSchoolMonthly: num(e.stateSchoolMonthly, 0),
+      privateSchoolYearly: numOrNull(e.privateSchoolYearly),
+      kresMonthly: numOrNull(e.kresMonthly),
+    },
+    other: numRecord(s.other),
+    furniture: {
+      enabled: fu.enabled !== false,
+      tier: str(fu.tier, ['budget', 'mid', 'premium'] as const, 'mid'),
+      spreadMonths: Math.min(120, Math.max(0, Math.round(num(fu.spreadMonths, 24)))),
+      optional: isObj(fu.optional) ? Object.fromEntries(Object.entries(fu.optional).filter(([, v]) => typeof v === 'boolean')) as Record<string, boolean> : {},
+      overrides: numRecord(fu.overrides),
+    },
+    notes: typeof s.notes === 'string' ? s.notes.slice(0, 4000) : '',
+  };
+}
+
+/* ---------- share link ---------- */
+
+export function encodeState(state: AppState): string {
+  return compressToEncodedURIComponent(JSON.stringify(state));
+}
+
+/** Caps against decompression bombs: real links are a few KB (the app warns above MAX_LINK). */
+const MAX_ENCODED = 20_000;
+const MAX_JSON = 200_000;
+
+export function decodeState(encoded: string): AppState {
+  if (encoded.length > MAX_ENCODED) throw new Error('bad-link');
+  const json = decompressFromEncodedURIComponent(encoded);
+  if (!json || json.length > MAX_JSON) throw new Error('bad-link');
+  return sanitize(JSON.parse(json));
+}
+
+export function shareUrl(state: AppState, base: string): string {
+  return `${base.split('#')[0]}#s=${encodeState(state)}`;
+}
+
+export function stateFromHash(hash: string): AppState | null {
+  const m = /[#&]s=([^&]+)/.exec(hash);
+  if (!m) return null;
+  return decodeState(m[1]);
+}
+
+/* ---------- JSON file ---------- */
+
+export interface ExportFile {
+  app: typeof APP_ID;
+  version: 1;
+  exportedAt: string;
+  dataDates: Record<string, string>;
+  state: AppState;
+}
+
+export function toExportFile(state: AppState, dataDates: Record<string, string>): ExportFile {
+  return { app: APP_ID, version: 1, exportedAt: new Date().toISOString(), dataDates, state };
+}
+
+export function fromExportText(text: string): AppState {
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(text);
+  } catch {
+    throw new Error('bad-json');
+  }
+  if (isObj(parsed) && parsed.app === APP_ID && isObj(parsed.state)) return sanitize(parsed.state);
+  // also accept a bare state object
+  return sanitize(parsed);
+}

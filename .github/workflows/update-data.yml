@@ -1,0 +1,49 @@
+name: Update price data
+
+on:
+  schedule:
+    - cron: '30 4 * * *' # daily 07:30 Türkiye time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch sources
+        run: node scripts/fetch/run-all.mjs
+      - name: Commit data if changed
+        id: commit
+        run: |
+          git config user.name "price-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          # Only timestamps changed? Then skip the commit and the deploy.
+          if ! git diff --cached -U0 | grep -E '^[+-][^+-]' | grep -qvE '"(fetched_at|last_attempt|last_success|date|time)"'; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "data: daily price update $(date -u +%Y-%m-%d)"
+          git pull --rebase origin main
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+  # Pushes made with GITHUB_TOKEN do not trigger other workflows, so deploy explicitly.
+  deploy:
+    needs: fetch
+    if: needs.fetch.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
