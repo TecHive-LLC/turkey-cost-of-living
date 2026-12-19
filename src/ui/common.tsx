@@ -1,10 +1,10 @@
 import { createContext } from 'preact';
 import { useContext, useEffect, useState } from 'preact/hooks';
 import type { AppState, Lang, Range } from '../engine/types';
-import type { Dict } from '../i18n/strings';
+import { fmt, type Dict } from '../i18n/strings';
 import { convert, formatMoney, fromErApi, type Rates } from '../engine/fx';
-import { DATA } from '../data';
 import type { BudgetResult } from '../engine/budget';
+import type { AppData, FxData } from '../engine/data-types';
 
 export interface Ctx {
   state: AppState;
@@ -14,6 +14,7 @@ export interface Ctx {
   rates: Rates;
   rateInfo: { live: boolean; date: string; source: string };
   budget: BudgetResult;
+  data: AppData;
   /** Format an amount given in TRY in the display currency. */
   money: (tryAmount: number) => string;
 }
@@ -29,12 +30,12 @@ export const rangeText = (r: Range, money: (n: number) => string) =>
   Math.round(r.low) === Math.round(r.high) ? money(r.mid) : `${money(r.low)} – ${money(r.high)}`;
 
 /** Live exchange rates (open.er-api.com, CORS-enabled) with the bundled TCMB file as fallback. */
-export function useRates() {
+export function useRates(fx: FxData | null) {
   const fallback = {
-    rates: DATA.fx.rates,
-    info: { live: false, date: (DATA.fx.sources[0]?.date ?? DATA.fx.fetched_at).toString(), source: 'TCMB' },
+    rates: fx?.rates ?? { TRY: 1 },
+    info: { live: false, date: String(fx?.sources[0]?.date ?? fx?.fetched_at ?? ''), source: 'TCMB' },
   };
-  const [r, setR] = useState(fallback);
+  const [live, setLive] = useState<{ rates: Rates; info: typeof fallback.info } | null>(null);
   useEffect(() => {
     const ctrl = new AbortController();
     fetch('https://open.er-api.com/v6/latest/TRY', { signal: ctrl.signal })
@@ -42,12 +43,12 @@ export function useRates() {
       .then((j) => {
         const live = fromErApi(j);
         // Live rates are newer than the daily TCMB file, so they replace it; TCMB stays the offline fallback.
-        if (Object.keys(live).length > 10) setR({ rates: { ...DATA.fx.rates, ...live }, info: { live: true, date: String(j.time_last_update_utc ?? '').slice(5, 16), source: 'ExchangeRate-API' } });
+        if (Object.keys(live).length > 10) setLive({ rates: live, info: { live: true, date: String(j.time_last_update_utc ?? '').slice(5, 16), source: 'ExchangeRate-API' } });
       })
       .catch(() => {});
     return () => ctrl.abort();
   }, []);
-  return r;
+  return live ? { rates: { ...fallback.rates, ...live.rates }, info: live.info } : fallback;
 }
 
 interface NumProps {
@@ -65,8 +66,13 @@ interface NumProps {
 }
 
 /** Number input that allows an empty value (null = use default). */
+let numSeq = 0;
+/** Number input that allows an empty value (null = use default). Says why a value is not accepted. */
 export function Num({ value, onChange, placeholder, min = 0, max, step = 1, label, hideLabel, suffix, id, className }: NumProps) {
+  const { t } = useApp() ?? {};
   const [text, setText] = useState(value == null ? '' : String(value));
+  const [err, setErr] = useState('');
+  const [errId] = useState(() => `num-err-${numSeq++}`);
   useEffect(() => {
     const parsed = text.trim() === '' ? null : Number(text.replace(',', '.'));
     if (parsed !== value) setText(value == null ? '' : String(value));
@@ -85,31 +91,42 @@ export function Num({ value, onChange, placeholder, min = 0, max, step = 1, labe
           onInput={(e) => {
             const raw = (e.target as HTMLInputElement).value;
             setText(raw);
-            if (raw.trim() === '') return onChange(null);
-            const n = Number(raw.replace(',', '.'));
-            if (Number.isFinite(n) && n >= min && (max == null || n <= max)) onChange(n);
+            if (raw.trim() === '') {
+              setErr('');
+              return onChange(null);
+            }
+            const n = Number(raw.replace(/\s/g, '').replace(',', '.'));
+            if (Number.isFinite(n) && n >= min && (max == null || n <= max)) {
+              setErr('');
+              onChange(n);
+            } else if (t) setErr(fmt(max == null ? t.numInvalid : t.numRange, { min, max: max ?? '' }));
           }}
           aria-label={hideLabel ? label : undefined}
+          aria-invalid={err ? true : undefined}
+          aria-describedby={err ? errId : undefined}
           data-step={step}
         />
         {suffix && <span class="num-suffix">{suffix}</span>}
       </span>
+      {err && <span class="num-err" id={errId}>{err}</span>}
     </label>
   );
 }
 
+let selSeq = 0;
 export function Select<T extends string>({ value, options, onChange, label, hideLabel }: { value: T; options: { value: T; label: string }[]; onChange: (v: T) => void; label: string; hideLabel?: boolean }) {
+  const [id] = useState(() => `sel-${selSeq++}`);
   return (
-    <label class="select">
-      <span class={hideLabel ? 'sr-only' : 'num-label'}>{label}</span>
-      <select value={value} onChange={(e) => onChange((e.target as HTMLSelectElement).value as T)}>
+    <div class="select">
+      <label for={id} class={hideLabel ? 'sr-only' : 'num-label'}>{label}</label>
+      <select id={id} value={value} onChange={(e) => onChange((e.target as HTMLSelectElement).value as T)}>
         {options.map((o) => (
           <option value={o.value} key={o.value}>
             {o.label}
           </option>
         ))}
       </select>
-    </label>
+    </div>
   );
 }
 
@@ -124,7 +141,7 @@ export function Toggle({ checked, onChange, label }: { checked: boolean; onChang
 
 export function Step({ n, title, id, children, lead }: { n: number; title: string; id: string; lead?: string; children: preact.ComponentChildren }) {
   return (
-    <section class="step" id={id} aria-labelledby={`${id}-h`}>
+    <section class="step" id={id} aria-labelledby={`${id}-h`} tabIndex={-1}>
       <h2 id={`${id}-h`}>
         <span class="step-n" aria-hidden="true">{n}</span>
         {title}

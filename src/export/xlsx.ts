@@ -1,8 +1,7 @@
 import ExcelJS from 'exceljs';
 import type { Ctx } from '../ui/common';
-import { DATA } from '../data';
 import { fmt } from '../i18n/strings';
-import { chainName } from '../ui/sections';
+import { chainName } from '../ui/names';
 
 const INPUT = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFE3EEF3' } } as const;
 const HEAD = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FF1F4733' } } as const;
@@ -19,7 +18,8 @@ function header(ws: ExcelJS.Worksheet, cols: { header: string; width: number }[]
 }
 
 export async function buildXlsx(ctx: Ctx): Promise<Blob> {
-  const { t, state, budget: b, lang, rates } = ctx;
+  const { t, state, budget: b, lang, rates, data: DATA } = ctx;
+  const city = DATA.city.names[lang];
   const wb = new ExcelJS.Workbook();
   wb.creator = 'Düzce cost of living';
   wb.created = new Date();
@@ -97,11 +97,13 @@ export async function buildXlsx(ctx: Ctx): Promise<Blob> {
   housing.getCell('B10').numFmt = '0.0%';
 
   /* Furniture */
-  header(furn, [{ header: t.item, width: 30 }, { header: t.qty, width: 7 }, { header: t.tierBudget, width: 13 }, { header: t.tierMid, width: 13 }, { header: t.tierPremium, width: 13 }, { header: `${t.cost} (${t.tierBudget})`, width: 15 }, { header: `${t.cost} (${t.tierMid})`, width: 15 }, { header: `${t.cost} (${t.tierPremium})`, width: 15 }]);
+  header(furn, [{ header: t.item, width: 30 }, { header: t.qty, width: 7 }, { header: t.tierBudget, width: 13 }, { header: t.tierMid, width: 13 }, { header: t.tierPremium, width: 13 }, { header: `${t.cost} (${t.tierBudget})`, width: 15 }, { header: `${t.cost} (${t.tierMid})`, width: 15 }, { header: `${t.cost} (${t.tierPremium})`, width: 15 }, { header: `${t.cost} (${t.tierUsed})`, width: 15 }]);
   const fnames = Object.fromEntries(DATA.furnitureItems.map((i) => [i.id, i.names[lang]]));
   const furnRows: number[] = [];
+  const overridden = new Map<number, boolean>();
   b.furniture.lines.filter((l) => l.qty > 0).forEach((l) => {
     const row = furn.addRow([fnames[l.id], l.included ? l.qty : 0, l.unitPrice.low, l.unitPrice.mid, l.unitPrice.high]);
+    overridden.set(row.number, l.source === 'override');
     const n = row.number;
     row.getCell(6).value = { formula: `B${n}*C${n}` };
     row.getCell(7).value = { formula: `B${n}*D${n}` };
@@ -112,12 +114,20 @@ export async function buildXlsx(ctx: Ctx): Promise<Blob> {
   });
   const last = furnRows.length ? furnRows[furnRows.length - 1] : 1;
   const furnSum = (col: string) => (furnRows.length ? { formula: `SUM(${col}2:${col}${last})` } : 0);
-  const totRow = furn.addRow([t.upFurniture, '', '', '', '', furnSum('F'), furnSum('G'), furnSum('H')]);
-  const tierCol = state.furniture.tier === 'budget' ? 'F' : state.furniture.tier === 'premium' ? 'H' : 'G';
+  const totRow = furn.addRow([t.upFurniture, '', '', '', '', furnSum('F'), furnSum('G'), furnSum('H'), furnSum('I')]);
+  const tierCol = ({ budget: 'F', mid: 'G', premium: 'H', used: 'I' } as const)[state.furniture.tier];
   totRow.font = { bold: true };
-  for (const c of [6, 7, 8]) totRow.getCell(c).numFmt = TRY_FMT;
+  for (const c of [6, 7, 8, 9]) totRow.getCell(c).numFmt = TRY_FMT;
   const spread = furn.addRow([t.spread, state.furniture.enabled ? state.furniture.spreadMonths : 0]);
   spread.getCell(2).fill = INPUT;
+  // Second-hand = a share of standard (an assumption the user can change here); typed prices are kept as they are.
+  const used = furn.addRow([t.usedPct, state.furniture.usedPct / 100]);
+  used.getCell(2).fill = INPUT;
+  used.getCell(2).numFmt = '0%';
+  for (const n of furnRows) {
+    furn.getRow(n).getCell(9).value = { formula: overridden.get(n) ? `G${n}` : `G${n}*$B$${used.number}` };
+    furn.getRow(n).getCell(9).numFmt = TRY_FMT;
+  }
   const FT = totRow.number;
   const SP = spread.number;
   const furnMonthly = (col: string) => `IF('${furn.name}'!B${SP}>0,'${furn.name}'!${col}${FT}/'${furn.name}'!B${SP},0)`;
@@ -174,11 +184,11 @@ export async function buildXlsx(ctx: Ctx): Promise<Blob> {
 
   /* Sources */
   header(sources, [{ header: t.source, width: 60 }, { header: t.value, width: 24 }, { header: t.date, width: 22 }, { header: t.status, width: 14 }, { header: 'URL', width: 60 }]);
-  sources.addRow([DATA.food.source.name, '', DATA.food.fetched_at, 'live', DATA.food.source.url]);
-  sources.addRow([DATA.rent.source.name, `${DATA.rent.listings} listings`, DATA.rent.fetched_at, 'live', DATA.rent.source.url]);
-  sources.addRow(['Akakçe', '', DATA.furniture.fetched_at, 'live', 'https://www.akakce.com/']);
+  sources.addRow([`${DATA.food.city.source.name}, ${city}`, DATA.food.city.label, DATA.food.city.fetched_at, 'live', DATA.food.city.source.url]);
+  sources.addRow([`${DATA.rent.source.name}, ${city}`, `${DATA.rent.listings} listings`, DATA.rent.fetched_at, 'live', DATA.rent.source.url]);
+  for (const s of Object.values(DATA.furniture.sellers ?? {})) sources.addRow([s.name, t.sheetFurniture, DATA.furniture.fetched_at, 'live', s.url]);
   for (const s of DATA.fx.sources) sources.addRow([s.name, '', s.date ?? '', 'live', s.url]);
-  for (const [k, v] of [...Object.entries(DATA.utilities.items), ...Object.entries(DATA.benchmarks.items)]) sources.addRow([`${k}: ${v.source}`, `${v.value} ${v.unit}`, v.date, v.status, v.url]);
+  for (const [k, v] of [...Object.entries(DATA.utilities.items), ...Object.entries(DATA.benchmarks.items)]) sources.addRow([`${k}: ${v.source ?? '—'}`, v.value == null ? '—' : `${v.value} ${v.unit}`, v.date ?? '', v.fallback ? 'national fallback' : v.status, v.url ?? '']);
   const sh = DATA.benchmarks.shares;
   if (sh) sources.addRow([sh.source, Object.entries(sh.groups).map(([g, v]) => `${g} ${v}%`).join(', '), sh.year, sh.status, sh.url]);
   sources.addRow([]);

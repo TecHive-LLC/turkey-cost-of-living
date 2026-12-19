@@ -1,10 +1,10 @@
 import { jsPDF } from 'jspdf';
 import { autoTable } from 'jspdf-autotable';
 import type { Ctx } from '../ui/common';
-import { DATA } from '../data';
+import { chosenCost } from '../engine/furniture';
 import { fmt } from '../i18n/strings';
 import { fmtDate } from '../ui/common';
-import { chainName } from '../ui/sections';
+import { chainName } from '../ui/names';
 import { disableJsPdfTextHooks, visual } from './rtl';
 
 async function fontB64(file: string): Promise<string> {
@@ -34,7 +34,8 @@ const HAZEL: [number, number, number] = [139, 90, 43];
 const INK2: [number, number, number] = [74, 86, 79];
 
 export async function buildPdf(ctx: Ctx): Promise<Blob> {
-  const { t, state, budget: b, money, lang } = ctx;
+  const { t, state, budget: b, money, lang, data: DATA } = ctx;
+  const city = DATA.city.names[lang];
   const rtl = lang === 'ar';
   disableJsPdfTextHooks();
   const doc = new jsPDF({ unit: 'pt', format: 'a4' });
@@ -66,7 +67,7 @@ export async function buildPdf(ctx: Ctx): Promise<Blob> {
   text(state.title || t.reportTitle, x0, 44);
   doc.setFont(family, 'normal');
   doc.setFontSize(10);
-  text(`${t.appTitle} · ${fmt(t.householdOf, { n: state.members.length })} · ${fmt(t.generated, { date: fmtDate(new Date().toISOString(), lang) })}`, x0, 66);
+  text(`${t.appTitle} · ${city} · ${fmt(t.householdOf, { n: state.members.length })} · ${fmt(t.generated, { date: fmtDate(new Date().toISOString(), lang) })}`, x0, 66);
   y = 118;
 
   // Big total
@@ -138,10 +139,10 @@ export async function buildPdf(ctx: Ctx): Promise<Blob> {
     ...tableStyles,
     head: [cols([t.compare, t.amount, t.date])],
     body: [
-      cols([t.hungerLine, money(bm.turkis_hunger_line.value), bm.turkis_hunger_line.date]),
-      cols([t.povertyLine, money(bm.turkis_poverty_line.value), bm.turkis_poverty_line.date]),
-      cols([t.numbeoFamily, money(bm.numbeo_turkey_family4_excl_rent.value), bm.numbeo_turkey_family4_excl_rent.date]),
-      cols([t.minWage, money(bm.min_wage_net.value), bm.min_wage_net.date]),
+      cols([t.hungerLine, money(bm.turkis_hunger_line.value ?? 0), bm.turkis_hunger_line.date]),
+      cols([t.povertyLine, money(bm.turkis_poverty_line.value ?? 0), bm.turkis_poverty_line.date]),
+      cols([t.numbeoFamily, money(bm.numbeo_turkey_family4_excl_rent.value ?? 0), bm.numbeo_turkey_family4_excl_rent.date]),
+      cols([t.minWage, money(bm.min_wage_net.value ?? 0), bm.min_wage_net.date]),
       cols([t.yourFood, money(b.categories.find((c) => c.key === 'food')!.range.mid), '']),
     ],
   });
@@ -193,21 +194,24 @@ export async function buildPdf(ctx: Ctx): Promise<Blob> {
   // Furniture
   if (state.furniture.enabled) {
     const fnames = Object.fromEntries(DATA.furnitureItems.map((i) => [i.id, i.names[lang]]));
-    const key = state.furniture.tier === 'budget' ? 'low' : state.furniture.tier === 'premium' ? 'high' : 'mid';
+    const f = state.furniture;
+    const tierName = ({ budget: t.tierBudget, mid: t.tierMid, premium: t.tierPremium, used: `${t.tierUsed} ${f.usedPct}%` })[f.tier];
     autoTable(doc, {
       ...tableStyles,
-      head: [cols([`${t.sheetFurniture} (${({ budget: t.tierBudget, mid: t.tierMid, premium: t.tierPremium })[state.furniture.tier]})`, t.qty, t.unitPrice, t.cost])],
-      body: b.furniture.lines.filter((l) => l.included && l.qty > 0).map((l) => cols([fnames[l.id], String(l.qty), money(l.unitPrice[key]), money(l.cost[key])])),
+      head: [cols([`${t.sheetFurniture} (${tierName})`, t.qty, t.unitPrice, t.cost])],
+      body: b.furniture.lines
+        .filter((l) => l.included && l.qty > 0)
+        .map((l) => cols([fnames[l.id], String(l.qty), money(chosenCost({ cost: l.unitPrice, source: l.source }, f.tier, f.usedPct)), money(chosenCost(l, f.tier, f.usedPct))])),
     });
   }
 
   // Notes, sources, assumptions
   const src = [
-    `${DATA.food.source.name} — ${fmtDate(DATA.food.fetched_at, lang)}`,
-    `${DATA.rent.source.name} — ${fmtDate(DATA.rent.fetched_at, lang)}`,
-    `Akakçe — ${fmtDate(DATA.furniture.fetched_at, lang)}`,
+    `${DATA.food.city.source.name}, ${city} — ${fmtDate(DATA.food.city.fetched_at, lang)}`,
+    `${DATA.rent.source.name}, ${city} — ${fmtDate(DATA.rent.fetched_at, lang)}`,
+    `${Object.values(DATA.furniture.sellers ?? {}).map((s) => s.name).join(', ')} — ${fmtDate(DATA.furniture.fetched_at, lang)}`,
     ...DATA.fx.sources.map((s) => `${s.name} — ${s.date ?? ''}`),
-    ...Object.values(DATA.utilities.items).map((v) => `${v.source} (${v.date})`),
+    ...Object.values(DATA.utilities.items).filter((v) => v.value != null && v.source).map((v) => `${v.source} (${v.date ?? ''})`),
     ...Object.values(DATA.benchmarks.items).map((v) => `${v.source} (${v.date})`),
   ];
   autoTable(doc, {

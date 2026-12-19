@@ -1,4 +1,4 @@
-// Shapes of the JSON files in /data and /config (as written by scripts/fetch/*).
+// Shapes of the JSON files in public/data and config (as written by scripts/fetch/*).
 export interface Stats {
   min: number;
   p25: number;
@@ -31,11 +31,25 @@ export interface RegionPrices {
   stale?: boolean;
 }
 
-export interface FoodPrices {
+/** public/data/food/<city>.json and food/national.json */
+export interface FoodFile {
   source: { name: string; url: string };
+  city: string;
+  label: string;
   fetched_at: string;
-  regions: Record<string, { label: string; stores?: Record<string, number>; stale?: boolean }>;
-  items: Record<string, { unit: string; duzce?: RegionPrices; national?: RegionPrices }>;
+  stores?: Record<string, number>;
+  items: Record<string, RegionPrices & { unit: string }>;
+}
+
+export interface City {
+  id: string;
+  names: Names;
+  points: { lat: number; lon: number; km: number }[];
+  emlakjet: string;
+  rentPages: number;
+  marketPages: number;
+  numbeo: string;
+  plate: number;
 }
 
 export interface RentGroup {
@@ -47,6 +61,7 @@ export interface RentGroup {
 
 export interface RentData {
   source: { name: string; url: string };
+  city?: string;
   fetched_at: string;
   listings: number;
   headline_m2: Record<string, number>;
@@ -55,18 +70,20 @@ export interface RentData {
 }
 
 export interface CitedValue {
-  value: number;
+  value: number | null;
   unit: string;
-  date: string;
+  date: string | null;
   status: 'official' | 'estimate' | 'not_found';
-  source: string;
-  url: string;
+  source: string | null;
+  url: string | null;
+  /** true when the city had no own figure and a national fallback was used */
+  fallback?: boolean;
   note?: string;
   household?: number;
 }
 
 export interface UtilitiesData {
-  updated: string;
+  updated?: string;
   items: Record<string, CitedValue>;
 }
 
@@ -90,7 +107,28 @@ export interface FurnitureItem {
   qty: 'one' | 'double_beds' | 'single_beds' | 'infants' | 'bedrooms' | 'persons' | 'school_kids' | 'living_extra';
   optional?: boolean;
   names: Names;
-  source: { site: string; path: string };
+  /** Turkish search phrase for seller and second-hand search links */
+  query: string;
+  /** furniture (has a second-hand market) or appliance/kitchen */
+  used?: boolean;
+  sources: Record<string, unknown>;
+}
+
+export interface ProductRef {
+  name: string;
+  url: string;
+  price: number;
+}
+
+export interface SellerTier {
+  budget: number;
+  mid: number;
+  premium: number;
+  n: number;
+  url: string;
+  examples: ProductRef[];
+  unfiltered?: boolean;
+  stale?: boolean;
 }
 
 export interface FurniturePrice {
@@ -98,17 +136,14 @@ export interface FurniturePrice {
   mid: number;
   premium: number;
   n: number;
-  unfiltered?: boolean;
+  sellers: Record<string, SellerTier>;
   stale?: boolean;
-  source: string;
-  url: string;
   fetched_at: string;
-  examples?: Record<string, { name: string; url: string; price: number }>;
 }
 
 export interface FurniturePrices {
   fetched_at: string;
-  sources: { name: string; url: string }[];
+  sellers: Record<string, { name: string; url: string }>;
   items: Record<string, FurniturePrice>;
 }
 
@@ -120,8 +155,10 @@ export interface FxData {
 }
 
 export interface AppData {
+  cities: City[];
+  city: City;
   basket: BasketItem[];
-  food: FoodPrices;
+  food: { city: FoodFile; national: FoodFile };
   rent: RentData;
   utilities: UtilitiesData;
   benchmarks: BenchmarksData;

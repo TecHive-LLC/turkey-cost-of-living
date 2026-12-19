@@ -1,9 +1,9 @@
-// Düzce rental listings from emlakjet.com (schema.org RealEstateListing JSON-LD in the listing pages).
-// Builds per-district, per-room-type rent statistics. Writes data/rent-duzce.json.
-import { http, sleep, stats, readJson, writeJson, dataPath, log, nowIso, round2, parseTrNumber } from './lib.mjs';
+// Rental listings per city from emlakjet.com (schema.org RealEstateListing JSON-LD in the listing pages).
+// Builds per-district, per-room-type rent statistics. Writes public/data/rent/<city>.json.
+import { http, sleep, stats, readJson, writeJson, dataPath, configPath, log, nowIso, round2, parseTrNumber } from './lib.mjs';
 
-const BASE = 'https://www.emlakjet.com/kiralik-daire/duzce';
-const MAX_PAGES = 15;
+const BASE = 'https://www.emlakjet.com/kiralik-daire/';
+const ONLY = process.env.EJ_CITIES ? process.env.EJ_CITIES.split(',') : null;
 
 /** Extract all RealEstateListing objects from the ld+json blocks of a page. */
 export function extractListings(html) {
@@ -43,7 +43,9 @@ export function normalise(node) {
   if (!Number.isFinite(price) || price <= 0) return null;
   if (node.offers?.priceCurrency && node.offers.priceCurrency !== 'TRY') return null;
   const loc = String(prop(node, 'Konum') || '');
-  const district = loc.split(',')[1]?.trim() || null;
+  // "Düzce, Merkez" or "Bahçecik Mahallesi, Ortahisar": the district is the last part.
+  const parts = loc.split(',').map((x) => x.trim()).filter(Boolean);
+  const district = parts.length > 1 ? parts[parts.length - 1] : null;
   const rooms = String(prop(node, 'Oda Sayısı') || '').trim() || null;
   const m2 = parseTrNumber(String(prop(node, 'Metrekare') || '').replace(/[^\d.,]/g, '')) || null;
   return { url: node.url, price, district, rooms, m2, date: node.datePosted || null };
@@ -85,49 +87,60 @@ export function aggregate(listings) {
 }
 
 /** Emlakjet's own headline "ortalama m² fiyatları" per district on the first page. */
-export function extractHeadlines(html) {
+export function extractHeadlines(html, cityName = 'Düzce') {
   const text = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
   const out = {};
-  const re = /Düzce ([A-ZÇĞİÖŞÜ][a-zçğıöşü]+) Kiralık Daire ₺ ([\d.,]+)\/m²/g;
+  const re = new RegExp(`${cityName} ([A-ZÇĞİÖŞÜ][a-zçğıöşü]+) Kiralık Daire ₺ ([\\d.,]+)\\/m²`, 'g');
   let m;
   while ((m = re.exec(text))) out[m[1]] = parseTrNumber(m[2]);
   return out;
 }
 
-export async function run() {
-  const out = dataPath('rent-duzce.json');
+async function runCity(city) {
+  const base = BASE + city.emlakjet;
+  const cityName = city.names.tr.split(' (')[0];
   const listings = new Map();
   let headlines = {};
-  for (let page = 1; page <= MAX_PAGES; page++) {
-    const url = page === 1 ? BASE : `${BASE}?sayfa=${page}`;
+  for (let page = 1; page <= city.rentPages; page++) {
+    const url = page === 1 ? base : `${base}?sayfa=${page}`;
     let html;
     try {
       html = await (await http(url)).text();
     } catch (e) {
-      log(`emlakjet page ${page}: ${e.message}`);
+      log(`emlakjet ${city.id} page ${page}: ${e.message}`);
       break;
     }
-    if (page === 1) headlines = extractHeadlines(html);
+    if (page === 1) headlines = extractHeadlines(html, cityName);
     const found = extractListings(html);
     const before = listings.size;
     for (const l of found) listings.set(l.url, l);
-    log(`emlakjet page ${page}: ${found.length} listings (${listings.size} unique)`);
     if (!found.length || listings.size === before) break;
     await sleep(1200);
   }
+  log(`emlakjet ${city.id}: ${listings.size} listings`);
   if (listings.size < 20) {
-    log('emlakjet: too few listings; keeping previous data');
-    return { ok: false };
+    log(`emlakjet ${city.id}: too few listings; keeping previous data`);
+    return false;
   }
-  const agg = aggregate([...listings.values()]);
-  await writeJson(out, {
-    source: { name: 'emlakjet.com – kiralık daire, Düzce', url: BASE },
+  await writeJson(dataPath(`rent/${city.id}.json`), {
+    source: { name: `emlakjet.com – kiralık daire, ${cityName}`, url: base },
+    city: city.id,
     fetched_at: nowIso(),
     listings: listings.size,
     headline_m2: headlines,
-    ...agg,
+    ...aggregate([...listings.values()]),
   });
-  return { ok: true, n: listings.size };
+  return true;
+}
+
+export async function run() {
+  const { cities } = await readJson(configPath('cities.json'));
+  let ok = 0;
+  for (const city of cities) {
+    if (ONLY && !ONLY.includes(city.id)) continue;
+    if (await runCity(city)) ok++;
+  }
+  return { ok: ok > 0, cities: ok };
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

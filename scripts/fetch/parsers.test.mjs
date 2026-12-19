@@ -3,7 +3,10 @@ import { parseUnitPrice, parseTrNumber, titleMatches, stats } from './lib.mjs';
 import { parseQuantity, offerUnitPrice, summarise } from './marketfiyati.mjs';
 import { extractListings, roomBucket, aggregate, extractHeadlines } from './emlakjet.mjs';
 import { parseTcmb } from './tcmb.mjs';
-import { parseAkakce, filterProducts, tiers } from './furniture.mjs';
+import { parseAkakce, parseLdProducts, parseIstikbal, parseDogtas, filterProducts, tiers, capSample, abs } from './furniture.mjs';
+import { readFileSync } from 'node:fs';
+
+const fixture = (f) => readFileSync(new URL(`./fixtures/${f}`, import.meta.url), 'utf8');
 
 describe('lib', () => {
   it('parses Turkish numbers', () => {
@@ -110,5 +113,53 @@ describe('akakce', () => {
     const kept = filterProducts(products, { exclude: ['oyuncu'] });
     expect(kept).toHaveLength(4);
     expect(tiers(kept)).toMatchObject({ mid: 25000, n: 4 });
+  });
+});
+
+describe('furniture brands (saved pages)', () => {
+  const sane = (ps) => ps.every((p) => p.name && /^https:\/\//.test(p.url) && p.price > 100 && p.price < 1e6);
+  it('İstikbal cards', () => {
+    const ps = parseIstikbal(fixture('istikbal.html'));
+    expect(ps.length).toBeGreaterThanOrEqual(3);
+    expect(sane(ps)).toBe(true);
+    expect(ps[0].url).toMatch(/^https:\/\/www\.istikbal\.com\.tr\//);
+  });
+  it('Doğtaş cards, ignoring the hidden duplicate price', () => {
+    const ps = parseDogtas(fixture('dogtas.html'));
+    expect(ps.length).toBeGreaterThanOrEqual(3);
+    expect(sane(ps)).toBe(true);
+    expect(new Set(ps.map((p) => p.url)).size).toBe(ps.length);
+  });
+  it('Bellona CollectionPage JSON-LD with relative URLs and long decimals', () => {
+    const ps = parseLdProducts(fixture('bellona.html'), 'https://www.bellona.com.tr/');
+    expect(ps.length).toBeGreaterThan(10);
+    expect(sane(ps)).toBe(true);
+    expect(ps.every((p) => Math.round(p.price * 100) === p.price * 100)).toBe(true);
+  });
+  it('IKEA product page JSON-LD', () => {
+    const [p] = parseLdProducts(fixture('ikea-product.html'), 'https://www.ikea.com.tr/', 'https://www.ikea.com.tr/urun/x');
+    expect(p.price).toBe(13999);
+    expect(p.url).toMatch(/^https:\/\/www\.ikea\.com\.tr\//);
+  });
+  it('tiers fall back to min / median / max for 1–2 products and keep up to 3 examples', () => {
+    const t = tiers([{ name: 'a', url: 'https://x/a', price: 100 }, { name: 'b', url: 'https://x/b', price: 300 }]);
+    expect(t).toMatchObject({ budget: 100, mid: 200, premium: 300, n: 2 });
+    expect(t.examples.length).toBe(2);
+  });
+  it('capSample keeps the price range of a long list', () => {
+    const ps = Array.from({ length: 100 }, (_, i) => ({ name: `p${i}`, url: `u${i}`, price: i + 1 }));
+    const c = capSample(ps, 12);
+    expect(c.length).toBe(12);
+    expect(c[0].price).toBe(1);
+    expect(c[11].price).toBe(100);
+  });
+});
+
+describe('scraped links', () => {
+  it('keeps https links only', () => {
+    expect(abs('https://www.bellona.com.tr/', '/urun/x')).toBe('https://www.bellona.com.tr/urun/x');
+    expect(abs('https://www.bellona.com.tr/', 'javascript:alert(1)')).toBeNull();
+    expect(abs('https://www.bellona.com.tr/', 'http://evil.example/')).toBeNull();
+    expect(filterProducts([{ name: 'a', url: null, price: 5 }, { name: 'b', url: 'https://x/b', price: 6 }])).toHaveLength(1);
   });
 });

@@ -9,7 +9,7 @@ export interface FurnitureLine {
   unitPrice: Range; // budget / mid / premium mapped to low / mid / high
   cost: Range;
   included: boolean;
-  source: 'market' | 'override' | 'missing';
+  source: 'market' | 'seller' | 'override' | 'missing';
   stale: boolean;
 }
 
@@ -44,6 +44,17 @@ export function furnitureQty(item: FurnitureItem, state: AppState, rooms: RoomBu
   }
 }
 
+/**
+ * A line's cost at the chosen tier. 'used': second-hand prices cannot be collected (the sites block bots),
+ * so they are a share of the new standard price. A price the user typed is taken as it is.
+ */
+export function chosenCost(l: Pick<FurnitureLine, 'cost' | 'source'>, tier: AppState['furniture']['tier'], usedPct: number): number {
+  if (tier === 'budget') return l.cost.low;
+  if (tier === 'premium') return l.cost.high;
+  if (tier === 'used' && l.source !== 'override') return (l.cost.mid * usedPct) / 100;
+  return l.cost.mid;
+}
+
 export function computeFurniture(state: AppState, data: AppData, rooms: RoomBucket): FurnitureResult {
   const f = state.furniture;
   const lines = data.furnitureItems.map((item) => {
@@ -56,8 +67,11 @@ export function computeFurniture(state: AppState, data: AppData, rooms: RoomBuck
       unitPrice = { low: v, mid: v, high: v };
       source = 'override';
     } else if (p) {
-      unitPrice = { low: p.budget, mid: p.mid, high: p.premium };
-      source = 'market';
+      // One seller chosen and it sells this item: its own tiers; otherwise all sellers pooled.
+      const s = f.seller !== 'all' && p.sellers && Object.hasOwn(p.sellers, f.seller) ? p.sellers[f.seller] : null;
+      const t = s ?? p;
+      unitPrice = { low: t.budget, mid: t.mid, high: t.premium };
+      source = s ? 'seller' : 'market';
     }
     const included = !item.optional || !!f.optional[item.id];
     const k = included ? qty : 0;
@@ -69,10 +83,10 @@ export function computeFurniture(state: AppState, data: AppData, rooms: RoomBuck
       cost: { low: unitPrice.low * k, mid: unitPrice.mid * k, high: unitPrice.high * k },
       included,
       source,
-      stale: !!p?.stale,
+      stale: source === 'seller' ? !!p?.sellers?.[f.seller]?.stale : !!p?.stale,
     };
   });
   const total = lines.reduce((a, l) => ({ low: a.low + l.cost.low, mid: a.mid + l.cost.mid, high: a.high + l.cost.high }), { low: 0, mid: 0, high: 0 });
-  const chosen = f.tier === 'budget' ? total.low : f.tier === 'premium' ? total.high : total.mid;
+  const chosen = lines.reduce((sum, l) => sum + chosenCost(l, f.tier, f.usedPct), 0);
   return { lines, total, chosen };
 }

@@ -2,7 +2,7 @@ name: Update price data
 
 on:
   schedule:
-    - cron: '30 4 * * *' # daily 07:30 Türkiye time
+    - cron: '0 2 * * *' # daily 05:00 Türkiye time; the market fetch for 20 cities takes about 90 minutes
   workflow_dispatch:
 
 permissions:
@@ -17,7 +17,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 180 # 20 cities × ~4–5 min of gently paced market requests
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "price-data-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
+          git add public/data/
           # Only timestamps changed? Then skip the commit and the deploy.
           if ! git diff --cached -U0 | grep -E '^[+-][^+-]' | grep -qvE '"(fetched_at|last_attempt|last_success|date|time)"'; then
             echo "changed=false" >> "$GITHUB_OUTPUT"

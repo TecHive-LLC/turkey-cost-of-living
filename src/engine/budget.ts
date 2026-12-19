@@ -22,20 +22,24 @@ export interface UtilityBreakdown {
   waterM3: number;
 }
 
+/** A curated value, or 0 when the source has none (the UI flags those). */
+export const val = (data: AppData, key: string): number => data.utilities.items[key]?.value ?? 0;
+
 export function computeUtilities(state: AppState, data: AppData, m2: number): UtilityBreakdown {
   const u = data.utilities.items;
+  const v = (k: string) => val(data, k);
   const o = state.utilities.overrides;
   const persons = state.members.length;
   // Model assumptions (documented in README): 60 kWh base + 45 kWh/person; gas ≈ 10 m³ per m² per year
   // for apartment heating + hot water + cooking; water ≈ 4 m³ per person per month.
   const kwh = persons ? 60 + 45 * persons : 0;
   const lim = u.electricity_low_limit_kwh?.value ?? 240;
-  const elecCost = (k: number) => Math.min(k, lim) * u.electricity_low.value + Math.max(0, k - lim) * u.electricity_high.value;
+  const elecCost = (k: number) => Math.min(k, lim) * v('electricity_low') + Math.max(0, k - lim) * v('electricity_high');
   const electricity = o.electricity != null ? flat(o.electricity) : { low: elecCost(kwh * USE.low), mid: elecCost(kwh), high: elecCost(kwh * USE.high) };
   const gasM3 = state.utilities.heating === 'gas' && persons ? (m2 * 10) / 12 : 0;
-  const gas = o.gas != null ? flat(o.gas) : scale(flat(gasM3 * u.gas_price.value), USE);
+  const gas = o.gas != null ? flat(o.gas) : scale(flat(gasM3 * v('gas_price')), USE);
   const waterM3 = 4 * persons;
-  const water = o.water != null ? flat(o.water) : scale(flat(waterM3 * u.water_price.value), USE);
+  const water = o.water != null ? flat(o.water) : scale(flat(waterM3 * v('water_price')), USE);
   return { electricity, gas, water, kwh, gasM3: Math.round(gasM3), waterM3 };
 }
 
@@ -50,7 +54,7 @@ export interface BudgetResult {
   rent: RentResult;
   utilities: UtilityBreakdown;
   furniture: FurnitureResult;
-  missing: OtherKey[]; // unsourced categories the user has not filled in
+  missing: Category['key'][]; // categories counted as 0 because no source and no figure from the user
 }
 
 export function computeBudget(state: AppState, data: AppData): BudgetResult {
@@ -65,29 +69,29 @@ export function computeBudget(state: AppState, data: AppData): BudgetResult {
   const util = computeUtilities(state, data, rent.m2);
   const utilities = sumRanges([util.electricity, util.gas, util.water]);
 
-  const u = data.utilities.items;
+  const v = (k: string) => val(data, k);
   const o = state.utilities.overrides;
   const phones = countIf(m, (x) => x.age >= 12);
-  const internet = m.length ? (o.internet ?? u.internet_home.value) : 0;
-  const mobile = o.mobile ?? phones * u.mobile_plan.value;
+  const internet = m.length ? (o.internet ?? v('internet_home')) : 0;
+  const mobile = o.mobile ?? phones * v('mobile_plan');
   const communication = flat(internet + mobile);
 
   const t = state.transport;
-  const pass = t.passPrice ?? u.transit_pass.value;
+  const pass = t.passPrice ?? v('transit_pass');
   // Students (6–18) commuting pay roughly half fare – model assumption.
   const passes = m.reduce((s, x) => s + (x.commute ? (x.age >= 6 && x.age <= 18 ? 0.5 : x.age >= 19 ? 1 : 0) : 0), 0);
-  const car = t.car ? (t.kmPerMonth * t.litresPer100km * u.fuel_gasoline.value) / 100 + t.carFixedMonthly : 0;
+  const car = t.car ? (t.kmPerMonth * t.litresPer100km * v('fuel_gasoline')) / 100 + t.carFixedMonthly : 0;
   const transport = flat(passes * pass + car);
 
   const e = state.education;
-  const privateYearly = e.privateSchoolYearly ?? u.private_school_year.value;
+  const privateYearly = e.privateSchoolYearly ?? v('private_school_year');
   const schoolCost = m.reduce((s, x) => {
     if (x.age < 6 || x.age > 18) return s;
     const sc = x.school ?? 'state';
     return s + (sc === 'private' ? privateYearly / 12 : sc === 'state' ? e.stateSchoolMonthly : 0);
   }, 0);
   const education = flat(schoolCost);
-  const kres = e.kresMonthly ?? u.kres_private.value;
+  const kres = e.kresMonthly ?? v('kres_private');
   const childcare = flat(m.reduce((s, x) => s + (x.age <= 5 && x.childcare === 'kres' ? kres : 0), 0));
 
   // Health: TÜİK 2025 share health/food = 2.2/17.3, applied to this household's food bill (cited ratio).
@@ -131,7 +135,14 @@ export function computeBudget(state: AppState, data: AppData): BudgetResult {
     rent,
     utilities: util,
     furniture,
-    missing: UNSOURCED.filter((k) => other[k] == null),
+    missing: [
+      ...UNSOURCED.filter((k) => other[k] == null),
+      // Used by the household, no figure for this city, nothing typed in: counted as 0, so say so.
+      ...(m.some((x) => x.age >= 6 && x.age <= 18 && x.school === 'private') && e.privateSchoolYearly == null && data.utilities.items.private_school_year?.value == null ? (['education'] as const) : []),
+      ...(m.some((x) => x.age <= 5 && x.childcare === 'kres') && e.kresMonthly == null && data.utilities.items.kres_private?.value == null ? (['childcare'] as const) : []),
+      ...(passes > 0 && t.passPrice == null && data.utilities.items.transit_pass?.value == null ? (['transport'] as const) : []),
+      ...(m.length && o.internet == null && data.utilities.items.internet_home?.value == null ? (['communication'] as const) : []),
+    ],
   };
 }
 

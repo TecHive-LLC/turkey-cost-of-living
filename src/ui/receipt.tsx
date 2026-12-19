@@ -1,22 +1,30 @@
 import { useRef, useState } from 'preact/hooks';
-import { DATA, DATA_DATES } from '../data';
+import type { AppData } from '../engine/data-types';
 import { fmt } from '../i18n/strings';
 import { MAX_LINK, defaultState, fromExportText, shareUrl, toExportFile } from '../state/state';
 import { fmtDate, useApp } from './common';
+import { cityName } from './names';
+
+export const dataDates = (d: AppData): Record<string, string> => ({
+  food: d.food.city.fetched_at,
+  rent: d.rent.fetched_at,
+  furniture: d.furniture.fetched_at,
+  fx: d.fx.fetched_at,
+});
 
 export function Receipt() {
-  const { t, money, budget, state, lang } = useApp();
+  const { t, money, budget, state, lang, data } = useApp();
   const b = budget;
   const shown = b.categories.filter((c) => c.range.mid > 0.5);
   const max = Math.max(1, ...shown.map((c) => c.range.mid));
-  const bm = DATA.benchmarks.items;
+  const bm = data.benchmarks.items;
   const food = b.categories.find((c) => c.key === 'food')!.range.mid;
   const n = state.members.length;
   return (
-    <aside class="receipt" aria-labelledby="receipt-h">
+    <aside class="receipt" id="receipt" aria-labelledby="receipt-h" tabIndex={-1}>
       <div class="receipt-paper">
         <p class="receipt-head" id="receipt-h">{t.receiptTitle}</p>
-        <p class="receipt-place">{state.title || t.untitled} · {fmt(t.persons, { n })}</p>
+        <p class="receipt-place">{state.title || t.untitled}<br />{cityName(data.city, lang)}, {fmt(t.persons, { n })}</p>
         <p class="total" aria-live="polite">{money(b.monthly.mid)}</p>
         <dl class="range3">
           <div><dt>{t.low}</dt><dd>{money(b.monthly.low)}</dd></div>
@@ -49,12 +57,12 @@ export function Receipt() {
         <div class="cut" aria-hidden="true" />
         <p class="receipt-head small">{t.compare}</p>
         <ul class="compare">
-          <li><span>{t.hungerLine}</span><strong>{money(bm.turkis_hunger_line.value)}</strong><span class="hint">{t.yourFood}: {money(food)} · {bm.turkis_hunger_line.date}</span></li>
-          <li><span>{t.povertyLine}</span><strong>{money(bm.turkis_poverty_line.value)}</strong><span class="hint">{t.yourTotal}: {money(b.monthly.mid)}</span></li>
-          <li><span>{t.numbeoFamily}</span><strong>{money(bm.numbeo_turkey_family4_excl_rent.value)}</strong><span class="hint">{bm.numbeo_turkey_family4_excl_rent.date}</span></li>
-          <li><span>{t.minWage}</span><strong>{money(bm.min_wage_net.value)}</strong><span class="hint">{bm.min_wage_net.date}</span></li>
+          <li><span>{t.hungerLine}</span><strong>{money(bm.turkis_hunger_line.value ?? 0)}</strong><span class="hint">{t.yourFood}: {money(food)} · {bm.turkis_hunger_line.date}</span></li>
+          <li><span>{t.povertyLine}</span><strong>{money(bm.turkis_poverty_line.value ?? 0)}</strong><span class="hint">{t.yourTotal}: {money(b.monthly.mid)}</span></li>
+          <li><span>{t.numbeoFamily}</span><strong>{money(bm.numbeo_turkey_family4_excl_rent.value ?? 0)}</strong><span class="hint">{bm.numbeo_turkey_family4_excl_rent.date}</span></li>
+          <li><span>{t.minWage}</span><strong>{money(bm.min_wage_net.value ?? 0)}</strong><span class="hint">{bm.min_wage_net.date}</span></li>
         </ul>
-        <p class="receipt-foot">{fmt(t.fetched, { date: fmtDate(DATA.food.fetched_at, lang) })}</p>
+        <p class="receipt-foot">{fmt(t.updatedOn, { date: fmtDate(data.food.city.fetched_at, lang) })}</p>
       </div>
       <Actions />
     </aside>
@@ -72,11 +80,11 @@ function download(name: string, blob: Blob) {
 }
 
 const fileBase = (title: string) =>
-  `duzce-cost-of-living-${(title || 'calculation').toLocaleLowerCase('tr').replace(/[^a-z0-9çğıöşü]+/gi, '-').replace(/^-|-$/g, '').slice(0, 40)}-${new Date().toISOString().slice(0, 10)}`;
+  `turkey-cost-of-living-${(title || 'calculation').toLocaleLowerCase('tr').replace(/[^a-z0-9çğıöşü]+/gi, '-').replace(/^-|-$/g, '').slice(0, 40)}-${new Date().toISOString().slice(0, 10)}`;
 
 function Actions() {
   const app = useApp();
-  const { t, state, update } = app;
+  const { t, state, update, data } = app;
   const [msg, setMsg] = useState<{ kind: 'ok' | 'warn'; text: string } | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
@@ -112,7 +120,7 @@ function Actions() {
     const { buildXlsx } = await import('../export/xlsx');
     download(`${fileBase(state.title)}.xlsx`, await buildXlsx(app));
   });
-  const json = () => download(`${fileBase(state.title)}.json`, new Blob([JSON.stringify(toExportFile(state, DATA_DATES), null, 2)], { type: 'application/json' }));
+  const json = () => download(`${fileBase(state.title)}.json`, new Blob([JSON.stringify(toExportFile(state, dataDates(data)), null, 2)], { type: 'application/json' }));
 
   const onFile = async (e: Event) => {
     const input = e.target as HTMLInputElement;
@@ -143,7 +151,7 @@ function Actions() {
       <div class="btn-row">
         <button class="btn" type="button" onClick={json}>{t.downloadJson}</button>
         <button class="btn" type="button" onClick={() => fileRef.current?.click()}>{t.importJson}</button>
-        <input ref={fileRef} type="file" accept=".json,application/json" class="sr-only" tabIndex={-1} onChange={onFile} data-testid="import-input" />
+        <input ref={fileRef} type="file" accept=".json,application/json" class="sr-only" tabIndex={-1} aria-label={t.importJson} onChange={onFile} data-testid="import-input" />
       </div>
       {msg && <p class={`msg msg-${msg.kind}`} role="status">{msg.text}</p>}
       <label class="notes">
@@ -151,7 +159,20 @@ function Actions() {
         <textarea rows={3} value={state.notes} placeholder={t.notesPlaceholder} onInput={(e) => update((s) => { s.notes = (e.target as HTMLTextAreaElement).value.slice(0, 4000); })} />
       </label>
       <p class="hint">{t.autosaved}</p>
-      <button class="btn-quiet" type="button" onClick={() => { if (confirm(t.resetConfirm)) update((s) => Object.assign(s, defaultState(s.lang))); }}>{t.reset}</button>
+      <button class="btn-quiet" type="button" onClick={() => { if (confirm(t.resetConfirm)) update((s) => Object.assign(s, defaultState(s.lang, s.city), { currency: s.currency })); }}>{t.reset}</button>
+    </div>
+  );
+}
+
+/** Phones: the total stays in view at the bottom; the button jumps to the full summary. */
+export function MobileTotal() {
+  const { t, money, budget } = useApp();
+  return (
+    <div class="mobile-total">
+      <p>
+        <strong aria-live="polite">{money(budget.monthly.mid)}</strong> <span>{t.perMonthShort}</span>
+      </p>
+      <a class="btn btn-primary" href="#receipt">{t.seeBreakdown}</a>
     </div>
   );
 }

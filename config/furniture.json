@@ -1,5 +1,5 @@
 {
-  "_doc": "Starter-home setup list. qty rule: one | double_beds | single_beds | infants | bedrooms | persons | school_kids | living_extra (1 extra if 5+ people). Prices are fetched from Akakçe category lists (Turkish price-comparison site covering many retailers); budget = p25, mid = median, premium = p85 of the fetched list. include/exclude filter product names (lowercase, tr).",
+  "_doc": "Starter-home setup list. qty rule: one | double_beds | single_beds | infants | bedrooms | persons | school_kids | living_extra (1 extra if 5+ people). Prices are fetched from Akakçe category lists (Turkish price-comparison site covering many retailers); budget = p25, mid = median, premium = p85 of the fetched list. include/exclude filter product names (lowercase, tr). sources: per seller (akakce path / istikbal,dogtas,bellona url / ikea list of product URLs) with include/exclude title filters. links/usedLinks: search URL templates shown to users to verify prices ({q} query, {city} name, {citySlug}, {plate}).",
   "items": [
     {
       "id": "double_bed",
@@ -10,14 +10,32 @@
         "tr": "Çift kişilik karyola",
         "ar": "هيكل سرير مزدوج"
       },
-      "source": {
-        "site": "akakce",
-        "path": "karyola.html",
-        "include": [
-          "160x200",
-          "150x200",
-          "180x200",
-          "çift kişilik"
+      "query": "çift kişilik karyola",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "karyola.html",
+          "include": [
+            "160x200",
+            "150x200",
+            "180x200",
+            "çift kişilik"
+          ]
+        },
+        "dogtas": {
+          "url": "https://www.dogtas.com/karyola",
+          "include": [
+            "160 cm"
+          ],
+          "exclude": [
+            "takım",
+            "başlık -"
+          ]
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/malm-beyaz-160x200-cm-cift-kisilik-karyola-40249471",
+          "https://www.ikea.com.tr/urun/slattum-gri-bej-160x200-cm-cift-kisilik-karyola-69613479",
+          "https://www.ikea.com.tr/urun/brimnes-beyaz-160x200-cm-cift-kisilik-karyola-30228718"
         ]
       }
     },
@@ -30,14 +48,22 @@
         "tr": "Çift kişilik yatak",
         "ar": "مرتبة مزدوجة"
       },
-      "source": {
-        "site": "akakce",
-        "path": "yatak.html",
-        "include": [
-          "160x200",
-          "150x200",
-          "180x200",
-          "çift kişilik"
+      "query": "çift kişilik yatak 160x200",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "yatak.html",
+          "include": [
+            "160x200",
+            "150x200",
+            "180x200",
+            "çift kişilik"
+          ]
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/vesteroy-acik-mavi-160x200-cm-cift-kisilik-yatak-10470062",
+          "https://www.ikea.com.tr/urun/valevag-acik-mavi-160x200-cm-cift-kisilik-yatak-20469949",
+          "https://www.ikea.com.tr/urun/akrehamn-beyaz-160x200-cm-cift-kisilik-yatak-60481652"
         ]
       }
     },
@@ -50,14 +76,56 @@
         "tr": "Tek kişilik karyola",
         "ar": "هيكل سرير مفرد"
       },
-      "source": {
-        "site": "akakce",
-        "path": "karyola.html",
-        "include": [
-          "90x190",
-          "90x200",
-          "100x200",
-          "tek kişilik"
+      "query": "tek kişilik karyola",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "karyola.html",
+          "include": [
+            "90x190",
+            "90x200",
+            "100x200",
+            "tek kişilik"
+          ]
+        },
+        "istikbal": {
+          "url": "https://www.istikbal.com.tr/kategori/genc-odasi-karyola",
+          "include": [
+            "karyola"
+          ],
+          "exclude": [
+            "montessori",
+            "bebek odası",
+            "kasası",
+            "bazalı",
+            "cibinlik"
+          ]
+        },
+        "dogtas": {
+          "url": "https://www.dogtas.com/genc-odasi",
+          "include": [
+            "karyola"
+          ],
+          "exclude": [
+            "120 cm",
+            "ranza",
+            "kasa",
+            "takım"
+          ]
+        },
+        "bellona": {
+          "url": "https://www.bellona.com.tr/kategori/genc-odasi-karyola",
+          "include": [
+            "karyola"
+          ],
+          "exclude": [
+            "montessori"
+          ]
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/tarva-cam-90x200-cm-tek-kisilik-karyola-30261270",
+          "https://www.ikea.com.tr/urun/slattum-gri-bej-90x200-cm-tek-kisilik-karyola-09613477",
+          "https://www.ikea.com.tr/urun/malm-beyaz-90x200-cm-tek-kisilik-karyola-00249487"
         ]
       }
     },
@@ -70,14 +138,44 @@
         "tr": "Tek kişilik yatak",
         "ar": "مرتبة مفردة"
       },
-      "source": {
-        "site": "akakce",
-        "path": "yatak.html",
-        "include": [
-          "90x190",
-          "90x200",
-          "100x200",
-          "tek kişilik"
+      "query": "tek kişilik yatak 90x190",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "yatak.html",
+          "include": [
+            "90x190",
+            "90x200",
+            "100x200",
+            "tek kişilik"
+          ]
+        },
+        "istikbal": {
+          "url": "https://www.istikbal.com.tr/kategori/tek-kisilik-yataklar",
+          "include": [
+            "yatak"
+          ],
+          "exclude": [
+            "baby",
+            "bebek",
+            "baza",
+            "başlık"
+          ]
+        },
+        "bellona": {
+          "url": "https://www.bellona.com.tr/kategori/tek-kisilik-yatak",
+          "include": [
+            "yatak"
+          ],
+          "exclude": [
+            "set",
+            "baza"
+          ]
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/vesteroy-acik-mavi-90x200-cm-tek-kisilik-yatak-20470071",
+          "https://www.ikea.com.tr/urun/valevag-acik-mavi-90x200-cm-tek-kisilik-yatak-60470026",
+          "https://www.ikea.com.tr/urun/akrehamn-beyaz-90x200-cm-tek-kisilik-yatak-40481672"
         ]
       }
     },
@@ -90,9 +188,17 @@
         "tr": "Bebek karyolası",
         "ar": "سرير أطفال"
       },
-      "source": {
-        "site": "akakce",
-        "path": "besik.html"
+      "query": "bebek beşik",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "besik.html"
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/sniglar-kayin-gorunumlu-60x120-cm-bebek-karyolasi-30248537",
+          "https://www.ikea.com.tr/urun/gulliver-beyaz-60x120-cm-bebek-karyolasi-10248519",
+          "https://www.ikea.com.tr/urun/smagora-beyaz-60x120-cm-bebek-karyolasi-50461230"
+        ]
       }
     },
     {
@@ -104,9 +210,46 @@
         "tr": "Gardırop",
         "ar": "خزانة ملابس"
       },
-      "source": {
-        "site": "akakce",
-        "path": "gardirop.html"
+      "query": "gardırop",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "gardirop.html"
+        },
+        "istikbal": {
+          "url": "https://www.istikbal.com.tr/kategori/dolap",
+          "include": [
+            "dolap"
+          ],
+          "exclude": [
+            "takım"
+          ]
+        },
+        "dogtas": {
+          "url": "https://www.dogtas.com/dolap",
+          "include": [
+            "dolap"
+          ],
+          "exclude": [
+            "takım",
+            "aksesuar",
+            "kapak"
+          ]
+        },
+        "bellona": {
+          "url": "https://www.bellona.com.tr/kategori/gardirop-elbise-dolabi",
+          "include": [
+            "gardırop"
+          ],
+          "exclude": [
+            "genç"
+          ]
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/kleppstad-beyaz-79x176-cm-gardirop-80437234",
+          "https://www.ikea.com.tr/urun/brimnes-beyaz-78x190-cm-gardirop-40400478",
+          "https://www.ikea.com.tr/urun/brimnes-beyaz-117x190-cm-gardirop-40407922"
+        ]
       }
     },
     {
@@ -118,9 +261,43 @@
         "tr": "Komodin",
         "ar": "طاولة سرير"
       },
-      "source": {
-        "site": "akakce",
-        "path": "komodin.html"
+      "query": "komodin",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "komodin.html"
+        },
+        "istikbal": {
+          "url": "https://www.istikbal.com.tr/kategori/komodin",
+          "include": [
+            "komodin"
+          ],
+          "exclude": [
+            "aydınlatma"
+          ]
+        },
+        "dogtas": {
+          "url": "https://www.dogtas.com/komodin",
+          "include": [
+            "komodin"
+          ],
+          "exclude": []
+        },
+        "bellona": {
+          "url": "https://www.bellona.com.tr/kategori/komodin",
+          "include": [
+            "komodin"
+          ],
+          "exclude": [
+            "üst ünite",
+            "genç"
+          ]
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/brimnes-beyaz-39x41x53-cm-komodin-10234942",
+          "https://www.ikea.com.tr/urun/hemnes-beyaz-vernik-54x66-cm-komodin-80242627",
+          "https://www.ikea.com.tr/urun/idanas-beyaz-47x40-cm-komodin-90458810"
+        ]
       }
     },
     {
@@ -132,9 +309,48 @@
         "tr": "Kanepe",
         "ar": "أريكة"
       },
-      "source": {
-        "site": "akakce",
-        "path": "kanepe.html"
+      "query": "üçlü koltuk",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "kanepe.html"
+        },
+        "istikbal": {
+          "url": "https://www.istikbal.com.tr/kategori/kanepe-koltuk",
+          "include": [
+            "üçlü"
+          ],
+          "exclude": [
+            "yataklı",
+            "takım"
+          ]
+        },
+        "dogtas": {
+          "url": "https://www.dogtas.com/uclu-koltuklar",
+          "include": [
+            "üçlü"
+          ],
+          "exclude": [
+            "yataklı",
+            "takım"
+          ]
+        },
+        "bellona": {
+          "url": "https://www.bellona.com.tr/kategori/uclu-koltuk",
+          "include": [
+            "üçlü"
+          ],
+          "exclude": [
+            "yataklı",
+            "sehpalı",
+            "takım"
+          ]
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/glostad-knisa-koyu-gri-3-lu-kanepe-40573285",
+          "https://www.ikea.com.tr/urun/landskrona-gunnared-koyu-gri-3-lu-kanepe-59270306",
+          "https://www.ikea.com.tr/urun/vimle-gunnared-orta-gri-3-lu-kanepe-09399024"
+        ]
       }
     },
     {
@@ -146,11 +362,29 @@
         "tr": "Yataklı kanepe (kalabalık hane)",
         "ar": "أريكة سرير (أسرة كبيرة)"
       },
-      "source": {
-        "site": "akakce",
-        "path": "kanepe.html",
-        "include": [
-          "yataklı"
+      "query": "çekyat",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "kanepe.html",
+          "include": [
+            "yataklı"
+          ]
+        },
+        "dogtas": {
+          "url": "https://www.dogtas.com/uclu-koltuklar",
+          "include": [
+            "yataklı"
+          ],
+          "exclude": [
+            "takım"
+          ]
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/hammarn-knisa-koyu-gri-siyah-2-li-yatakli-kanepe-90354327",
+          "https://www.ikea.com.tr/urun/lycksele-lovas-vansbro-koyu-gri-2-li-yatakli-kanepe-59387132",
+          "https://www.ikea.com.tr/urun/alvdalen-knisa-koyu-gri-3-lu-yatakli-kanepe-80462596",
+          "https://www.ikea.com.tr/urun/friheten-skiftebo-koyu-gri-3-lu-yatakli-kanepe-50341148"
         ]
       }
     },
@@ -163,9 +397,42 @@
         "tr": "Orta sehpa",
         "ar": "طاولة قهوة"
       },
-      "source": {
-        "site": "akakce",
-        "path": "orta-sehpa.html"
+      "query": "orta sehpa",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "orta-sehpa.html"
+        },
+        "istikbal": {
+          "url": "https://www.istikbal.com.tr/kategori/orta-sehpa-2",
+          "include": [
+            "sehpa"
+          ],
+          "exclude": [
+            "takımı"
+          ]
+        },
+        "dogtas": {
+          "url": "https://www.dogtas.com/orta-sehpa",
+          "include": [
+            "orta sehpa"
+          ],
+          "exclude": []
+        },
+        "bellona": {
+          "url": "https://www.bellona.com.tr/kategori/orta-sehpa",
+          "include": [
+            "orta sehpa"
+          ],
+          "exclude": [
+            "puf"
+          ]
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/lack-beyaz-90x55-cm-orta-sehpa-90449905",
+          "https://www.ikea.com.tr/urun/vittsjo-acik-bej-kahverengi-75-cm-orta-sehpa-30604348",
+          "https://www.ikea.com.tr/urun/idanas-beyaz-107x55-cm-orta-sehpa-20487873"
+        ]
       }
     },
     {
@@ -177,9 +444,43 @@
         "tr": "TV ünitesi",
         "ar": "وحدة تلفاز"
       },
-      "source": {
-        "site": "akakce",
-        "path": "tv-unitesi.html"
+      "query": "tv ünitesi",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "tv-unitesi.html"
+        },
+        "istikbal": {
+          "url": "https://www.istikbal.com.tr/kategori/tv-sehpasi",
+          "include": [
+            "tv"
+          ],
+          "exclude": [
+            "raf",
+            "modül"
+          ]
+        },
+        "dogtas": {
+          "url": "https://www.dogtas.com/tv-alt-uniteler",
+          "include": [
+            "alt"
+          ],
+          "exclude": [
+            "takım"
+          ]
+        },
+        "bellona": {
+          "url": "https://www.bellona.com.tr/kategori/tv-unitesi",
+          "include": [
+            "tv"
+          ],
+          "exclude": []
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/brimnes-beyaz-120x53-cm-tv-sehpasi-40337694",
+          "https://www.ikea.com.tr/urun/brimnes-beyaz-180x53-cm-tv-sehpasi-50409874",
+          "https://www.ikea.com.tr/urun/hemnes-beyaz-vernik-148x47x57-cm-tv-sehpasi-80297021"
+        ]
       }
     },
     {
@@ -191,9 +492,44 @@
         "tr": "Yemek masası",
         "ar": "طاولة طعام"
       },
-      "source": {
-        "site": "akakce",
-        "path": "yemek-masasi.html"
+      "query": "yemek masası",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "yemek-masasi.html"
+        },
+        "istikbal": {
+          "url": "https://www.istikbal.com.tr/kategori/yemek-masasi",
+          "include": [
+            "masa"
+          ],
+          "exclude": [
+            "takım"
+          ]
+        },
+        "dogtas": {
+          "url": "https://www.dogtas.com/yemek-masalari",
+          "include": [
+            "yemek masası"
+          ],
+          "exclude": [
+            "takım"
+          ]
+        },
+        "bellona": {
+          "url": "https://www.bellona.com.tr/kategori/yemek-masasi",
+          "include": [
+            "masası"
+          ],
+          "exclude": [
+            "takım"
+          ]
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/sandsberg-siyah-4-kisilik-mutfak-masasi-29420393",
+          "https://www.ikea.com.tr/urun/nasinge-beyaz-4-kisilik-mutfak-masasi-70587506",
+          "https://www.ikea.com.tr/urun/lisabo-disbudak-kaplama-4-kisilik-mutfak-masasi-70294339"
+        ]
       }
     },
     {
@@ -205,21 +541,67 @@
         "tr": "Sandalye",
         "ar": "كرسي طعام"
       },
-      "source": {
-        "site": "akakce",
-        "path": "sandalye.html",
-        "exclude": [
-          "ofis",
-          "oyuncu",
-          "gaming",
-          "bahçe",
-          "takım",
-          "set",
-          "2'li",
-          "4'lü",
-          "6'lı",
-          "2 adet",
-          "4 adet"
+      "query": "sandalye",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "sandalye.html",
+          "exclude": [
+            "ofis",
+            "oyuncu",
+            "gaming",
+            "bahçe",
+            "takım",
+            "set",
+            "2'li",
+            "4'lü",
+            "6'lı",
+            "2 adet",
+            "4 adet"
+          ]
+        },
+        "istikbal": {
+          "url": "https://www.istikbal.com.tr/kategori/sandalye",
+          "include": [
+            "sandalye"
+          ],
+          "exclude": [
+            "bar",
+            "tabure",
+            "2'li",
+            "2 li",
+            "2li",
+            "ikili"
+          ]
+        },
+        "dogtas": {
+          "url": "https://www.dogtas.com/sandalye",
+          "include": [
+            "sandalye"
+          ],
+          "exclude": [
+            "tabure",
+            "bar"
+          ]
+        },
+        "bellona": {
+          "url": "https://www.bellona.com.tr/kategori/sandalye",
+          "include": [
+            "sandalye"
+          ],
+          "exclude": [
+            "bar",
+            "tabure",
+            "2'li",
+            "2 li",
+            "2li",
+            "ikili"
+          ]
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/teodores-beyaz-plastik-sandalye-90350937",
+          "https://www.ikea.com.tr/urun/pinntorp-acik-kahverengi-ahsap-sandalye-00590480",
+          "https://www.ikea.com.tr/urun/nordviken-beyaz-ahsap-sandalye-00369111"
         ]
       }
     },
@@ -232,14 +614,52 @@
         "tr": "Çalışma masası",
         "ar": "مكتب دراسة"
       },
-      "source": {
-        "site": "akakce",
-        "path": "calisma-masasi.html",
-        "exclude": [
-          "oyuncu",
-          "gaming",
-          "warrior",
-          "rgb"
+      "query": "çalışma masası",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "calisma-masasi.html",
+          "exclude": [
+            "oyuncu",
+            "gaming",
+            "warrior",
+            "rgb"
+          ]
+        },
+        "istikbal": {
+          "url": "https://www.istikbal.com.tr/kategori/calisma-masasi",
+          "include": [
+            "masa"
+          ],
+          "exclude": [
+            "üst kitaplık",
+            "üst kitaplığı",
+            "üst dolap"
+          ]
+        },
+        "dogtas": {
+          "url": "https://www.dogtas.com/calisma-masasi",
+          "include": [
+            "çalışma masası"
+          ],
+          "exclude": [
+            "makyaj",
+            "üst modül"
+          ]
+        },
+        "bellona": {
+          "url": "https://www.bellona.com.tr/kategori/calisma-masasi",
+          "include": [
+            "çalışma masası"
+          ],
+          "exclude": [
+            "seti"
+          ]
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/linnmon-adils-beyaz-100x60-cm-calisma-masasi-29932181",
+          "https://www.ikea.com.tr/urun/micke-beyaz-73x50-cm-calisma-masasi-30213076",
+          "https://www.ikea.com.tr/urun/trotten-beyaz-140x80-cm-calisma-masasi-59429556"
         ]
       }
     },
@@ -252,9 +672,12 @@
         "tr": "Buzdolabı",
         "ar": "ثلاجة"
       },
-      "source": {
-        "site": "akakce",
-        "path": "buzdolabi.html"
+      "query": "buzdolabı",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "buzdolabi.html"
+        }
       }
     },
     {
@@ -266,9 +689,12 @@
         "tr": "Çamaşır makinesi",
         "ar": "غسالة ملابس"
       },
-      "source": {
-        "site": "akakce",
-        "path": "camasir-makinesi.html"
+      "query": "çamaşır makinesi",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "camasir-makinesi.html"
+        }
       }
     },
     {
@@ -281,9 +707,12 @@
         "tr": "Bulaşık makinesi",
         "ar": "غسالة صحون"
       },
-      "source": {
-        "site": "akakce",
-        "path": "bulasik-makinesi.html"
+      "query": "bulaşık makinesi",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "bulasik-makinesi.html"
+        }
       }
     },
     {
@@ -295,16 +724,19 @@
         "tr": "Fırın",
         "ar": "فرن"
       },
-      "source": {
-        "site": "akakce",
-        "path": "firin.html",
-        "exclude": [
-          "airfryer",
-          "air fryer",
-          "fritöz",
-          "mini",
-          "tost"
-        ]
+      "query": "ankastre fırın",
+      "used": false,
+      "sources": {
+        "akakce": {
+          "path": "firin.html",
+          "exclude": [
+            "airfryer",
+            "air fryer",
+            "fritöz",
+            "mini",
+            "tost"
+          ]
+        }
       }
     },
     {
@@ -316,14 +748,17 @@
         "tr": "Ocak",
         "ar": "موقد طبخ"
       },
-      "source": {
-        "site": "akakce",
-        "path": "ocak.html",
-        "exclude": [
-          "tekli",
-          "kamp",
-          "portatif"
-        ]
+      "query": "ocak",
+      "used": false,
+      "sources": {
+        "akakce": {
+          "path": "ocak.html",
+          "exclude": [
+            "tekli",
+            "kamp",
+            "portatif"
+          ]
+        }
       }
     },
     {
@@ -336,9 +771,12 @@
         "tr": "Mikrodalga fırın",
         "ar": "ميكروويف"
       },
-      "source": {
-        "site": "akakce",
-        "path": "mikrodalga-firin.html"
+      "query": "mikrodalga fırın",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "mikrodalga-firin.html"
+        }
       }
     },
     {
@@ -351,9 +789,12 @@
         "tr": "Televizyon",
         "ar": "تلفاز"
       },
-      "source": {
-        "site": "akakce",
-        "path": "televizyon.html"
+      "query": "televizyon",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "televizyon.html"
+        }
       }
     },
     {
@@ -366,9 +807,12 @@
         "tr": "Kombi (evde yoksa)",
         "ar": "غلاية تدفئة (إن لم تتوفر)"
       },
-      "source": {
-        "site": "akakce",
-        "path": "kombi.html"
+      "query": "kombi",
+      "used": false,
+      "sources": {
+        "akakce": {
+          "path": "kombi.html"
+        }
       }
     },
     {
@@ -380,9 +824,17 @@
         "tr": "Yemek takımı",
         "ar": "طقم أطباق"
       },
-      "source": {
-        "site": "akakce",
-        "path": "yemek-takimi.html"
+      "query": "yemek takımı",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "yemek-takimi.html"
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/oftast-beyaz-yemek-takimi-00010175",
+          "https://www.ikea.com.tr/urun/godmiddag-beyaz-yemek-takimi-30564682",
+          "https://www.ikea.com.tr/urun/vardera-beyaz-yemek-takimi-70277354"
+        ]
       }
     },
     {
@@ -394,10 +846,66 @@
         "tr": "Tencere seti",
         "ar": "طقم أواني طبخ"
       },
-      "source": {
-        "site": "akakce",
-        "path": "tencere-seti.html"
+      "query": "tencere seti",
+      "used": true,
+      "sources": {
+        "akakce": {
+          "path": "tencere-seti.html"
+        },
+        "ikea": [
+          "https://www.ikea.com.tr/urun/annons-cam-paslanmaz-celik-celik-tencere-seti-90207402",
+          "https://www.ikea.com.tr/urun/ikea-365--paslanmaz-celik-celik-tencere-seti-80484329",
+          "https://www.ikea.com.tr/urun/ikea-365--paslanmaz-celik-celik-tencere-seti-20484332"
+        ]
       }
     }
-  ]
+  ],
+  "links": {
+    "akakce": {
+      "name": "Akakçe",
+      "url": "https://www.akakce.com/arama/?q={q}"
+    },
+    "ikea": {
+      "name": "IKEA",
+      "url": "https://www.ikea.com.tr/arama?k={q}"
+    },
+    "istikbal": {
+      "name": "İstikbal",
+      "url": "https://www.istikbal.com.tr/arama?q={q}"
+    },
+    "bellona": {
+      "name": "Bellona",
+      "url": "https://www.bellona.com.tr/arama?q={q}"
+    },
+    "dogtas": {
+      "name": "Doğtaş",
+      "url": "https://www.dogtas.com/arama?k={q}"
+    },
+    "koctas": {
+      "name": "Koçtaş",
+      "url": "https://www.koctas.com.tr/search?q={q}"
+    },
+    "trendyol": {
+      "name": "Trendyol",
+      "url": "https://www.trendyol.com/sr?q={q}"
+    },
+    "hepsiburada": {
+      "name": "Hepsiburada",
+      "url": "https://www.hepsiburada.com/ara?q={q}"
+    }
+  },
+  "usedLinks": {
+    "sahibinden": {
+      "name": "sahibinden",
+      "url": "https://www.sahibinden.com/ikinci-el-ve-sifir-alisveris?query_text={q}&address_city={plate}"
+    },
+    "letgo": {
+      "name": "letgo",
+      "url": "https://www.letgo.com/arama?q={q}%20{city}"
+    },
+    "facebook": {
+      "name": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/{citySlug}/search/?query={q}"
+    }
+  }
 }

@@ -1,23 +1,13 @@
 // Grocery prices from marketfiyati.org.tr (TÜBİTAK price-comparison portal).
 // Covers BİM, A101, ŞOK, Migros, CarrefourSA, Hakmar, Tarım Kredi… by store location.
-// Writes data/prices-food.json. If a region/item fails, the previous value is kept and marked stale.
+// Writes public/data/food/<city>.json and food/national.json. If a city/item fails, the previous value is kept and marked stale.
 import { http, sleep, stats, parseUnitPrice, titleMatches, readJson, writeJson, dataPath, configPath, log, nowIso, round2 } from './lib.mjs';
 
 const API = 'https://api.marketfiyati.org.tr/api/v2';
-export const REGIONS = {
-  duzce: { label: 'Düzce (merkez, 12 km)', points: [{ lat: 40.8438, lon: 31.1565, km: 12 }] },
-  national: {
-    label: 'Türkiye sample (İstanbul, Ankara, İzmir)',
-    points: [
-      { lat: 41.0082, lon: 28.9784, km: 4 },
-      { lat: 39.9334, lon: 32.8597, km: 4 },
-      { lat: 38.4237, lon: 27.1428, km: 4 },
-    ],
-  },
-};
-const PAGES = Number(process.env.MF_PAGES || 2); // API returns 25 products per page
+const PAGES_OVERRIDE = process.env.MF_PAGES ? Number(process.env.MF_PAGES) : null; // API returns 25 products per page
 const DELAY = Number(process.env.MF_DELAY || 1100); // be polite: the API blocks bursts
 const ONLY = process.env.MF_ONLY ? process.env.MF_ONLY.split(',') : null;
+const CITIES = process.env.MF_CITIES ? process.env.MF_CITIES.split(',') : null;
 const DEBUG = !!process.env.MF_DEBUG;
 
 async function post(endpoint, payload) {
@@ -69,6 +59,7 @@ async function depotsFor(region) {
 }
 
 async function itemOffers(item, region, depots) {
+  const PAGES = PAGES_OVERRIDE ?? region.marketPages ?? 1;
   const offers = [];
   for (const [i, point] of region.points.entries()) {
   const depotIds = [...depots].filter(([, d]) => d.point === i).map(([id]) => id);
@@ -119,59 +110,112 @@ export function summarise(offers) {
   return { all: stats(clean.map((o) => o.price)), chains: byChain };
 }
 
-export async function run() {
-  const { items } = await readJson(configPath('basket.json'));
-  const out = dataPath('prices-food.json');
-  const prev = (await readJson(out)) || { items: {}, regions: {} };
+/** One city: writes public/data/food/<id>.json, keeping the previous value of any item that fails. */
+async function runCity(city, items) {
+  const out = dataPath(`food/${city.id}.json`);
+  const prev = (await readJson(out)) || { items: {} };
   const result = {
     source: { name: 'marketfiyati.org.tr (TÜBİTAK)', url: 'https://marketfiyati.org.tr/' },
+    city: city.id,
+    label: `${city.names.tr} (${city.points.length} × ${city.points[0].km} km)`,
     fetched_at: nowIso(),
-    regions: {},
+    stores: {},
     items: {},
   };
+  let depots;
+  try {
+    depots = await depotsFor(city);
+    for (const d of depots.values()) result.stores[d.chain] = (result.stores[d.chain] || 0) + 1;
+    log(`marketfiyati ${city.id}: ${depots.size} stores`, result.stores);
+  } catch (e) {
+    log(`marketfiyati ${city.id}: nearest failed (${e.message}); keeping previous data`);
+    return { fresh: 0 };
+  }
   let fresh = 0;
-  for (const [key, region] of Object.entries(REGIONS)) {
-    let depots;
-    try {
-      depots = await depotsFor(region);
-      const count = {};
-      for (const d of depots.values()) count[d.chain] = (count[d.chain] || 0) + 1;
-      result.regions[key] = { label: region.label, stores: count, fetched_at: nowIso() };
-      log(`marketfiyati ${key}: ${depots.size} stores`, count);
-    } catch (e) {
-      log(`marketfiyati ${key}: nearest failed (${e.message}); keeping previous data`);
-      result.regions[key] = { ...(prev.regions?.[key] || { label: region.label }), stale: true };
+  for (const item of items) {
+    if (ONLY && !ONLY.includes(item.id)) {
+      if (prev.items?.[item.id]) result.items[item.id] = prev.items[item.id];
       continue;
     }
-    for (const item of items) {
-      if (ONLY && !ONLY.includes(item.id)) {
-        if (prev.items?.[item.id]) result.items[item.id] = prev.items[item.id];
-        continue;
-      }
-      let summary = null;
-      try {
-        const offers = await itemOffers(item, region, depots);
-        if (offers.length) summary = summarise(offers);
-        log(`  ${key}/${item.id}: ${offers.length} offers, median ${summary?.all?.median ?? '-'} TL/${item.unit}`);
-      } catch (e) {
-        log(`  ${key}/${item.id}: failed (${e.message})`);
-      }
-      result.items[item.id] ||= { unit: item.unit };
-      if (summary?.all) {
-        result.items[item.id][key] = { ...summary, fetched_at: result.fetched_at };
-        fresh++;
-      } else if (prev.items?.[item.id]?.[key]) {
-        result.items[item.id][key] = { ...prev.items[item.id][key], stale: true };
-      }
-      await sleep(DELAY);
+    let summary = null;
+    try {
+      const offers = await itemOffers(item, city, depots);
+      if (offers.length) summary = summarise(offers);
+      log(`  ${city.id}/${item.id}: ${offers.length} offers, median ${summary?.all?.median ?? '-'} TL/${item.unit}`);
+    } catch (e) {
+      log(`  ${city.id}/${item.id}: failed (${e.message})`);
     }
+    if (summary?.all) {
+      result.items[item.id] = { unit: item.unit, ...summary, fetched_at: result.fetched_at };
+      fresh++;
+    } else if (prev.items?.[item.id]) {
+      result.items[item.id] = { ...prev.items[item.id], stale: true };
+    }
+    await sleep(DELAY);
   }
-  if (!fresh) {
-    log('marketfiyati: nothing fresh; leaving file untouched');
-    return { ok: false };
+  if (fresh) await writeJson(out, result);
+  return { fresh };
+}
+
+const median = (xs) => {
+  const v = xs.filter((x) => Number.isFinite(x)).sort((a, b) => a - b);
+  if (!v.length) return null;
+  const m = Math.floor(v.length / 2);
+  return v.length % 2 ? v[m] : round2((v[m - 1] + v[m]) / 2);
+};
+/** Combines per-city stats: median of each quantile across cities, true min/max, summed n. */
+export function combineStats(list) {
+  const ok = list.filter(Boolean);
+  if (!ok.length) return null;
+  return {
+    min: Math.min(...ok.map((s) => s.min)),
+    p25: median(ok.map((s) => s.p25)),
+    median: median(ok.map((s) => s.median)),
+    p75: median(ok.map((s) => s.p75)),
+    max: Math.max(...ok.map((s) => s.max)),
+    n: ok.reduce((a, s) => a + s.n, 0),
+    cities: ok.length,
+  };
+}
+
+/** Türkiye-wide figures built from the city files (no extra requests). */
+const STALE_MAX_MS = 14 * 24 * 3600 * 1000;
+
+export async function buildNational(cities, items) {
+  const files = (await Promise.all(cities.map((c) => readJson(dataPath(`food/${c.id}.json`))))).filter(Boolean);
+  const result = { source: { name: 'marketfiyati.org.tr (TÜBİTAK)', url: 'https://marketfiyati.org.tr/' }, city: 'national', label: `Türkiye (${files.length} cities)`, fetched_at: nowIso(), items: {} };
+  for (const item of items) {
+    // A city's kept (stale) price counts for two weeks at most; after that it would pass old prices off as today's.
+    const per = files.map((f) => f.items?.[item.id]).filter((p) => p && (!p.stale || Date.now() - Date.parse(p.fetched_at ?? 0) < STALE_MAX_MS));
+    const all = combineStats(per.map((p) => p.all));
+    if (!all) continue;
+    const chainIds = [...new Set(per.flatMap((p) => Object.keys(p.chains || {})))];
+    const chains = {};
+    for (const c of chainIds) {
+      const list = per.map((p) => p.chains?.[c]).filter(Boolean);
+      chains[c] = { ...combineStats(list), example: list[0].example };
+    }
+    const stale = per.some((p) => p.stale);
+    result.items[item.id] = { unit: item.unit, all, chains, fetched_at: result.fetched_at, ...(stale ? { stale: true } : {}) };
   }
-  await writeJson(out, result);
-  return { ok: true, fresh };
+  await writeJson(dataPath('food/national.json'), result);
+  return files.length;
+}
+
+export async function run() {
+  const { items } = await readJson(configPath('basket.json'));
+  const { cities } = await readJson(configPath('cities.json'));
+  let fresh = 0;
+  const perCity = {};
+  for (const city of cities) {
+    if (CITIES && !CITIES.includes(city.id)) continue;
+    const r = await runCity(city, items);
+    perCity[city.id] = r.fresh;
+    fresh += r.fresh;
+  }
+  const n = await buildNational(cities, items);
+  log(`marketfiyati: ${fresh} fresh item prices; national from ${n} cities`);
+  return { ok: fresh > 0, fresh, perCity };
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

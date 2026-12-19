@@ -39,10 +39,11 @@ const mul = (r: Range, k: number): Range => ({ low: r.low * k, mid: r.mid * k, h
 
 export function computeBasket(state: AppState, data: AppData): BasketLine[] {
   const { region, chain, overrides } = state.food;
-  const other = region === 'duzce' ? 'national' : 'duzce';
+  const other = region === 'city' ? 'national' : 'city';
   return data.basket.map((item) => {
     const qty = monthlyQty(item, state.members);
-    const prices = data.food.items[item.id];
+    const own = data.food[region].items[item.id];
+    const fallback = data.food[other].items[item.id];
     let unitPrice: Range = { low: 0, mid: 0, high: 0 };
     let source: BasketLine['source'] = 'missing';
     let chainUsed: string | null = null;
@@ -53,14 +54,14 @@ export function computeBasket(state: AppState, data: AppData): BasketLine[] {
       unitPrice = { low: v, mid: v, high: v };
       source = 'override';
     } else {
-      const rp = prices?.[region] ?? prices?.[other];
+      const rp = own ?? fallback;
       if (rp?.all) {
         const p = pickPrice(rp, chain);
         unitPrice = p.range;
         chainUsed = p.chainUsed;
         n = p.n;
         stale = !!rp.stale;
-        source = prices?.[region] ? 'market' : 'other-region';
+        source = own ? 'market' : 'other-region';
       }
     }
     return { id: item.id, group: item.group, unit: item.unit, qty, unitPrice, cost: mul(unitPrice, qty), source, chainUsed, stale, n };
@@ -72,10 +73,9 @@ export function sumRanges(ranges: Range[]): Range {
 }
 
 /** Chains present in the selected region's price data (for the chain selector). */
-export function availableChains(data: AppData, region: string): { chain: string; items: number }[] {
+export function availableChains(data: AppData, region: 'city' | 'national'): { chain: string; items: number }[] {
   const count: Record<string, number> = {};
-  for (const it of Object.values(data.food.items)) {
-    const rp = (it as Record<string, RegionPrices | undefined | string>)[region] as RegionPrices | undefined;
+  for (const rp of Object.values(data.food[region].items)) {
     for (const c of Object.keys(rp?.chains ?? {})) count[c] = (count[c] || 0) + 1;
   }
   return Object.entries(count)

@@ -2,8 +2,8 @@ export type Lang = 'en' | 'tr' | 'ar';
 export type Sex = 'm' | 'f';
 export type School = 'none' | 'state' | 'private';
 export type Childcare = 'none' | 'kres';
-export type Region = 'duzce' | 'national';
-export type Tier = 'budget' | 'mid' | 'premium';
+export type Region = 'city' | 'national';
+export type Tier = 'budget' | 'mid' | 'premium' | 'used';
 export type RoomBucket = '1+0' | '1+1' | '2+1' | '3+1' | '4+1+';
 
 export interface Member {
@@ -18,8 +18,9 @@ export interface Member {
 }
 
 export interface AppState {
-  v: 1;
+  v: 2;
   title: string;
+  city: string; // id from config/cities.json
   lang: Lang;
   currency: string; // display currency, TRY base
   members: Member[];
@@ -58,6 +59,8 @@ export interface AppState {
   furniture: {
     enabled: boolean;
     tier: Tier;
+    usedPct: number; // 'used' tier = mid price × usedPct / 100 (assumption, user-adjustable)
+    seller: string; // 'all' = pooled across sellers, or one seller id
     spreadMonths: number; // 0 = show as one-off only
     optional: Record<string, boolean>; // optional items switched on
     overrides: Record<string, number>; // unit price overrides

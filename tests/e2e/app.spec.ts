@@ -11,7 +11,8 @@ test.beforeEach(async ({ page }) => {
 
 test('household, language, currency, exports, import and share link', async ({ page, browser }) => {
   await page.goto('/');
-  await expect(page.locator('h1')).toHaveText('Düzce cost of living');
+  await expect(page.locator('h1')).toHaveText('Türkiye cost of living');
+  await expect(page.locator('.receipt .total')).toBeVisible();
   const before = await total(page);
 
   // build a household: add a baby -> diapers and costs go up
@@ -26,7 +27,7 @@ test('household, language, currency, exports, import and share link', async ({ p
   // Arabic switches direction
   await page.getByLabel('Language').selectOption('ar');
   await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
-  await expect(page.locator('h1')).toHaveText('تكلفة المعيشة في دوزجه');
+  await expect(page.locator('h1')).toHaveText('تكلفة المعيشة في تركيا');
 
   // Currency
   await page.locator('.masthead select').nth(1).selectOption('USD');
@@ -39,7 +40,8 @@ test('household, language, currency, exports, import and share link', async ({ p
   const [jsonDl] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Download JSON' }).click()]);
   const jsonPath = await jsonDl.path();
   const saved = JSON.parse(await readFile(jsonPath!, 'utf8'));
-  expect(saved.app).toBe('duzce-cost-of-living');
+  expect(saved.app).toBe('turkey-cost-of-living');
+  expect(saved.state.city).toBe('duzce');
   expect(saved.state.members).toHaveLength(5);
 
   // Excel export opens and has formulas
@@ -94,12 +96,74 @@ test('a broken share link starts fresh with a message', async ({ page }) => {
   await expect(page.locator('.member')).toHaveCount(4);
 });
 
-test('mobile layout shows the receipt first', async ({ page }) => {
+test('phones: total bar at the bottom, summary after the steps, no sideways scrolling', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
+  await expect(page.locator('.mobile-total')).toBeVisible();
   const receipt = await page.locator('.receipt').boundingBox();
   const steps = await page.locator('.steps').boundingBox();
-  expect(receipt!.y).toBeLessThan(steps!.y);
+  expect(receipt!.y).toBeGreaterThan(steps!.y);
+  await page.locator('.mobile-total a').click();
+  await expect(page).toHaveURL(/#receipt$/);
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   expect(overflow).toBeLessThanOrEqual(0);
 });
+
+test('switching city changes rent and totals; the city goes into the share link', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('.rent-figure .big')).not.toHaveText('—');
+  const duzceRent = await page.locator('.rent-figure .big').innerText();
+  await page.getByLabel('City', { exact: true }).selectOption('istanbul');
+  await expect(page.locator('.receipt-place')).toContainText('Istanbul');
+  await expect.poll(() => page.locator('.rent-figure .big').innerText()).not.toBe(duzceRent);
+  await expect(page.locator('#food')).toContainText('Istanbul stores');
+  await page.reload();
+  await expect(page.getByLabel('City', { exact: true })).toHaveValue('istanbul');
+});
+
+test('furniture: second-hand tier lowers the setup cost; Check prices links to real products and searches', async ({ page }) => {
+  await page.goto('/');
+  const amount = () => page.locator('#furniture .step-sum strong').innerText();
+  const mid = await amount();
+  await page.getByLabel('Quality').selectOption('used');
+  await expect.poll(amount).not.toBe(mid);
+  await expect(page.locator('#furniture')).toContainText('assumption');
+  await page.locator('#furniture details.items > summary').click();
+  const check = page.locator('#furniture details.check').first();
+  await check.locator('summary').click();
+  const hrefs = await check.locator('a').evaluateAll((as) => as.map((a) => (a as HTMLAnchorElement).href));
+  expect(hrefs.length).toBeGreaterThan(8);
+  expect(hrefs.every((h) => h.startsWith('https://'))).toBe(true);
+  expect(hrefs.some((h) => h.includes('ikea.com.tr/arama'))).toBe(true);
+  expect(hrefs.some((h) => h.includes('sahibinden.com') && h.includes('address_city=81'))).toBe(true);
+});
+
+test('a JSON file saved by the old Düzce version still opens', async ({ page }, info) => {
+  await page.goto('/');
+  const file = info.outputPath('old.json');
+  const old = { app: 'duzce-cost-of-living', version: 1, state: { v: 1, title: 'Old file', lang: 'en', currency: 'TRY', members: [{ id: 'a', name: '', age: 40, sex: 'f' }], food: { region: 'duzce', chain: 'all', overrides: {} } } };
+  await (await import('node:fs/promises')).writeFile(file, JSON.stringify(old));
+  await page.getByTestId('import-input').setInputFiles(file);
+  await expect(page.locator('.member')).toHaveCount(1);
+  await expect(page.getByLabel('City', { exact: true })).toHaveValue('duzce');
+  await expect(page.locator('.receipt-place')).toContainText('Old file');
+});
+
+for (const lang of ['en', 'tr', 'ar'] as const) {
+  test(`every page loads in ${lang}`, async ({ page }) => {
+    await page.addInitScript((l) => localStorage.setItem('tcol:prefs', JSON.stringify({ lang: l, currency: 'TRY' })), lang);
+    for (const path of ['/', '/prices.html', '/sources.html', '/method.html']) {
+      const errors: string[] = [];
+      page.on('pageerror', (e) => errors.push(e.message));
+      await page.goto(path);
+      await expect(page.locator('html')).toHaveAttribute('lang', lang);
+      await expect(page.locator('html')).toHaveAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+      await expect(page.locator('main h1')).toBeVisible();
+      await expect(page.locator('.nav a[aria-current="page"]')).toHaveCount(1);
+      await expect(page.locator('.load-msg[role="alert"]')).toHaveCount(0);
+      expect(errors).toEqual([]);
+    }
+    await page.goto('/prices.html');
+    await expect(page.locator('.compare-table tbody tr')).toHaveCount(20);
+  });
+}

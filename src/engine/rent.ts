@@ -26,7 +26,7 @@ function fromRooms(g: RentGroup | undefined, rooms: RoomBucket) {
 export function computeRent(state: AppState, data: AppData): RentResult {
   const h = state.housing;
   const rooms: RoomBucket = h.rooms === 'auto' ? roomsFor(state.members) : h.rooms;
-  const aidat = h.aidat ?? data.utilities.items.aidat?.value ?? 0;
+  const aidat = h.aidat ?? data.utilities.items.aidat?.value ?? 0; // no published figure in most cities → 0 until entered
   const increasePct = h.increasePct ?? data.benchmarks.items.cpi_annual?.value ?? 0;
   const district = h.district;
   const rd = data.rent;

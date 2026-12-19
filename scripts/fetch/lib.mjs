@@ -1,10 +1,10 @@
 // Shared helpers for the data fetchers. Pure Node 20+, no dependencies.
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-export const dataPath = (name) => path.join(ROOT, 'data', name);
+export const dataPath = (name) => path.join(ROOT, 'public', 'data', name);
 export const configPath = (name) => path.join(ROOT, 'config', name);
 
 export const UA =
@@ -46,6 +46,7 @@ export async function readJson(file, fallback = null) {
 }
 
 export async function writeJson(file, obj) {
+  await mkdir(path.dirname(file), { recursive: true });
   await writeFile(file, JSON.stringify(obj, null, 2) + '\n', 'utf8');
 }
 

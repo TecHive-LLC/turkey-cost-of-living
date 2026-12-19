@@ -6,7 +6,8 @@ import { computeBudget, UNSOURCED } from './budget';
 import { computeFurniture } from './furniture';
 import { convert, fromErApi, toTry } from './fx';
 import { defaultState, newMember, encodeState, decodeState, sanitize, fromExportText, toExportFile, shareUrl, stateFromHash } from '../state/state';
-import { DATA } from '../data';
+import { DATA, SHARED } from '../data/fixture';
+import { assemble, mergeUtilities } from '../data/assemble';
 import type { AppState } from './types';
 
 const family = (): AppState => defaultState(); // 2 adults (35m, 33f), kids 8m, 4f
@@ -87,7 +88,9 @@ describe('basket', () => {
 
 describe('rent', () => {
   it('uses district listings for Merkez 2+1', () => {
-    const r = computeRent(family(), DATA);
+    const s = family();
+    s.housing.district = 'Merkez';
+    const r = computeRent(s, DATA);
     expect(r.rooms).toBe('2+1');
     expect(r.basis).toBe('district-listings');
     expect(r.monthly.low).toBeLessThanOrEqual(r.monthly.mid);
@@ -206,7 +209,8 @@ describe('state codec', () => {
   });
   it('rejects garbage and cleans hostile values', () => {
     expect(() => fromExportText('not json')).toThrow();
-    expect(() => sanitize({ v: 2 })).toThrow();
+    expect(() => sanitize({ v: 3 })).toThrow();
+    expect(() => sanitize({ v: '2' })).toThrow();
     const dirty = sanitize({ v: 1, members: [{ age: -5, sex: 'x', name: 42 }], currency: '<script>', food: { overrides: { milk: -1, eggs: 'x', rice: 3 } } });
     expect(dirty.members[0]).toMatchObject({ age: 0, sex: 'm', name: '' });
     expect(dirty.currency).toBe('TRY');
@@ -245,5 +249,91 @@ describe('review regressions', () => {
 
   it('refuses oversized share links before decompressing', () => {
     expect(() => decodeState('A'.repeat(20_001))).toThrow();
+  });
+});
+
+describe('v2: cities, second-hand tier, sellers', () => {
+  it('migrates a v1 Düzce state and accepts v1 export files', () => {
+    const v1 = { v: 1, lang: 'tr', currency: 'EUR', members: [{ age: 40, sex: 'f' }], food: { region: 'duzce', chain: 'bim', overrides: {} }, housing: { district: 'Merkez' }, furniture: { tier: 'premium' } };
+    const s = sanitize(v1);
+    expect(s).toMatchObject({ v: 2, city: 'duzce', lang: 'tr', currency: 'EUR', food: { region: 'city', chain: 'bim' }, furniture: { tier: 'premium', usedPct: 50, seller: 'all' } });
+    expect(s.housing.district).toBe('Merkez');
+    const file = JSON.stringify({ app: 'duzce-cost-of-living', version: 1, state: { ...v1, food: { region: 'national' } } });
+    expect(fromExportText(file)).toMatchObject({ city: 'duzce', food: { region: 'national' } });
+  });
+  it('keeps a known city and rejects an unknown one', () => {
+    expect(sanitize({ ...family(), city: 'istanbul' }).city).toBe('istanbul');
+    expect(sanitize({ ...family(), city: '../../etc' }).city).toBe('duzce');
+  });
+  it('clamps the second-hand share to 10–90%', () => {
+    expect(sanitize({ ...family(), furniture: { usedPct: 500 } }).furniture.usedPct).toBe(90);
+    expect(sanitize({ ...family(), furniture: { usedPct: -1 } }).furniture.usedPct).toBe(50);
+    expect(sanitize({ ...family(), furniture: { usedPct: 3 } }).furniture.usedPct).toBe(10);
+  });
+  it('prices second-hand as a share of standard, but keeps typed prices as they are', () => {
+    const s = family();
+    const mid = computeFurniture(s, DATA, '2+1').chosen;
+    s.furniture.tier = 'used';
+    s.furniture.usedPct = 40;
+    expect(computeFurniture(s, DATA, '2+1').chosen).toBeCloseTo(mid * 0.4, 6);
+    s.furniture.overrides.fridge = 10000;
+    const r = computeFurniture(s, DATA, '2+1');
+    const fridge = r.lines.find((l) => l.id === 'fridge')!;
+    expect(fridge.source).toBe('override');
+    const others = r.lines.filter((l) => l.id !== 'fridge').reduce((a, l) => a + l.cost.mid, 0);
+    expect(r.chosen).toBeCloseTo(others * 0.4 + fridge.cost.mid, 6);
+  });
+  it('uses one seller when chosen and the pooled price otherwise', () => {
+    const s = family();
+    const items = DATA.furniture.items;
+    const id = Object.keys(items).find((k) => Object.keys(items[k].sellers ?? {}).length > 1);
+    if (!id) return; // furniture file without per-seller data: nothing to compare
+    const seller = Object.keys(items[id].sellers)[0];
+    s.furniture.seller = seller;
+    const line = computeFurniture(s, DATA, '2+1').lines.find((l) => l.id === id)!;
+    expect(line.source).toBe('seller');
+    expect(line.unitPrice.mid).toBe(items[id].sellers[seller].mid);
+    s.furniture.seller = 'nobody';
+    expect(computeFurniture(s, DATA, '2+1').lines.find((l) => l.id === id)!.source).toBe('market');
+  });
+  it('city utilities override national ones; missing water and transit fall back and are flagged', () => {
+    const nat = { items: { water_price_fallback: { value: 50, unit: 'TRY/m3', status: 'estimate', date: null, source: 'x', url: null }, mobile_plan: { value: 400, unit: 'TRY', status: 'estimate', date: null, source: 'y', url: null } } } as never;
+    const u = mergeUtilities(nat, { items: { water_price: { value: null, unit: 'TRY/m3', status: 'not_found', date: null, source: null, url: null }, mobile_plan: { value: 300, unit: 'TRY', status: 'official', date: null, source: 'z', url: null } } } as never);
+    expect(u.items.water_price).toMatchObject({ value: 50, fallback: true });
+    expect(u.items.mobile_plan.value).toBe(300);
+  });
+  it('a city without its own data still produces a budget (national food, no rent)', () => {
+    const d = assemble('bolu', SHARED, { food: null, rent: null, utilities: null });
+    const s = { ...family(), city: 'bolu' };
+    const b = computeBudget(s, d);
+    expect(d.city.id).toBe('bolu');
+    expect(b.basket.some((l) => l.source === 'other-region')).toBe(true);
+    expect(b.rent.basis).toBe('none');
+    expect(Number.isFinite(b.monthly.mid)).toBe(true);
+  });
+});
+
+describe('review fixes', () => {
+  it('flags private school and nursery that have no figure in this city, instead of silently counting 0', () => {
+    const per = { food: null, rent: null, utilities: { items: { private_school_year: { value: null, unit: 'TRY', status: 'not_found', date: null, source: null, url: null }, kres_private: { value: null, unit: 'TRY', status: 'not_found', date: null, source: null, url: null } } } };
+    const d = assemble('trabzon', SHARED, per as never);
+    const s = { ...family(), city: 'trabzon' };
+    expect(computeBudget(s, d).missing).not.toContain('education'); // state school: no figure needed
+    s.members[2].school = 'private';
+    s.members[3].childcare = 'kres';
+    const m = computeBudget(s, d).missing;
+    expect(m).toContain('education');
+    expect(m).toContain('childcare');
+    s.education.privateSchoolYearly = 300000; // the family's own figure clears the flag
+    expect(computeBudget(s, d).missing).not.toContain('education');
+  });
+  it("shows a seller's own old-price flag when filtering by that seller", () => {
+    const d = structuredClone(DATA);
+    const id = Object.keys(d.furniture.items)[0];
+    d.furniture.items[id].sellers = { ikea: { budget: 1, mid: 2, premium: 3, n: 1, url: 'https://x', examples: [], stale: true } };
+    const s = family();
+    s.furniture.seller = 'ikea';
+    const line = computeFurniture(s, d, '2+1').lines.find((l) => l.id === id)!;
+    expect(line).toMatchObject({ source: 'seller', stale: true });
   });
 });

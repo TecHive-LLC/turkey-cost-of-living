@@ -1,7 +1,10 @@
 import { compressToEncodedURIComponent, decompressFromEncodedURIComponent } from 'lz-string';
 import type { AppState, Lang, Member } from '../engine/types';
+import { DEFAULT_CITY, cityById } from '../data/assemble';
 
-export const APP_ID = 'duzce-cost-of-living';
+export const APP_ID = 'turkey-cost-of-living';
+/** Files exported by v1 (Düzce only) are still accepted. */
+const OLD_APP_IDS = ['duzce-cost-of-living'];
 export const MAX_LINK = 6000; // above this, suggest a JSON file instead of a link
 
 let seq = 0;
@@ -11,20 +14,21 @@ export function newMember(age: number, sex: 'm' | 'f', name = ''): Member {
   return { id: newId(), name, age, sex, school: 'state', childcare: 'none', commute: age >= 19 && age <= 64 };
 }
 
-export function defaultState(lang: Lang = 'en'): AppState {
+export function defaultState(lang: Lang = 'en', city = DEFAULT_CITY): AppState {
   return {
-    v: 1,
+    v: 2,
     title: '',
+    city,
     lang,
     currency: 'TRY',
     members: [newMember(35, 'm'), newMember(33, 'f'), newMember(8, 'm'), newMember(4, 'f')],
-    food: { region: 'duzce', chain: 'all', overrides: {} },
-    housing: { mode: 'rent', district: 'Merkez', rooms: 'auto', manualRent: null, aidat: null, depositMonths: 2, agentFee: true, increasePct: null },
+    food: { region: 'city', chain: 'all', overrides: {} },
+    housing: { mode: 'rent', district: 'all', rooms: 'auto', manualRent: null, aidat: null, depositMonths: 2, agentFee: true, increasePct: null },
     utilities: { heating: 'gas', overrides: {} },
     transport: { car: false, kmPerMonth: 800, litresPer100km: 7, carFixedMonthly: 3000, passPrice: null },
     education: { stateSchoolMonthly: 0, privateSchoolYearly: null, kresMonthly: null },
     other: {},
-    furniture: { enabled: true, tier: 'mid', spreadMonths: 24, optional: {}, overrides: {} },
+    furniture: { enabled: true, tier: 'mid', usedPct: 50, seller: 'all', spreadMonths: 24, optional: {}, overrides: {} },
     notes: '',
   };
 }
@@ -42,11 +46,14 @@ const numRecord = (x: unknown): Record<string, number> =>
 /**
  * Validate an untrusted state (from a link or an imported file) against the schema, filling defaults.
  * Unknown keys are dropped; wrong types fall back to defaults. Throws only if it is not a state at all.
+ * Version 1 states (Düzce only, region 'duzce') are migrated to city 'duzce'.
  */
 export function sanitize(input: unknown): AppState {
-  if (!isObj(input) || input.v !== 1) throw new Error('not-a-state');
+  if (!isObj(input) || (input.v !== 1 && input.v !== 2)) throw new Error('not-a-state');
   const d = defaultState();
   const s = input;
+  const v1 = input.v === 1;
+  const city = !v1 && typeof s.city === 'string' && cityById(s.city) ? s.city : DEFAULT_CITY;
   const members = Array.isArray(s.members)
     ? s.members.slice(0, 20).filter(isObj).map((m) => ({
         id: typeof m.id === 'string' ? m.id.slice(0, 40) : newId(),
@@ -66,13 +73,14 @@ export function sanitize(input: unknown): AppState {
   const e = isObj(s.education) ? s.education : {};
   const fu = isObj(s.furniture) ? s.furniture : {};
   return {
-    v: 1,
+    v: 2,
+    city,
     title: typeof s.title === 'string' ? s.title.slice(0, 120) : '',
     lang: str(s.lang, ['en', 'tr', 'ar'] as const, 'en'),
     currency: typeof s.currency === 'string' && /^[A-Z]{3}$/.test(s.currency) ? s.currency : 'TRY',
     members,
     food: {
-      region: str(f.region, ['duzce', 'national'] as const, 'duzce'),
+      region: f.region === 'national' ? 'national' : 'city',
       chain: typeof f.chain === 'string' && /^[a-z_0-9]{1,20}$/.test(f.chain) ? f.chain : 'all',
       overrides: numRecord(f.overrides),
     },
@@ -105,7 +113,9 @@ export function sanitize(input: unknown): AppState {
     other: numRecord(s.other),
     furniture: {
       enabled: fu.enabled !== false,
-      tier: str(fu.tier, ['budget', 'mid', 'premium'] as const, 'mid'),
+      tier: str(fu.tier, ['budget', 'mid', 'premium', 'used'] as const, 'mid'),
+      usedPct: Math.min(90, Math.max(10, Math.round(num(fu.usedPct, 50)))),
+      seller: typeof fu.seller === 'string' && /^[a-z]{2,12}$/.test(fu.seller) ? fu.seller : 'all',
       spreadMonths: Math.min(120, Math.max(0, Math.round(num(fu.spreadMonths, 24)))),
       optional: isObj(fu.optional) ? Object.fromEntries(Object.entries(fu.optional).filter(([, v]) => typeof v === 'boolean')) as Record<string, boolean> : {},
       overrides: numRecord(fu.overrides),
@@ -162,7 +172,7 @@ export function fromExportText(text: string): AppState {
   } catch {
     throw new Error('bad-json');
   }
-  if (isObj(parsed) && parsed.app === APP_ID && isObj(parsed.state)) return sanitize(parsed.state);
+  if (isObj(parsed) && (parsed.app === APP_ID || OLD_APP_IDS.includes(String(parsed.app))) && isObj(parsed.state)) return sanitize(parsed.state);
   // also accept a bare state object
   return sanitize(parsed);
 }
