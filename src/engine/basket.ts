@@ -6,7 +6,9 @@ export interface BasketLine {
   id: string;
   group: string;
   unit: string;
-  qty: number; // monthly quantity for this household
+  qty: number; // monthly quantity used: the user's, or the household estimate
+  autoQty: number; // household estimate
+  qtySource: 'auto' | 'override';
   unitPrice: Range;
   cost: Range;
   source: 'market' | 'other-region' | 'override' | 'missing';
@@ -39,9 +41,12 @@ const mul = (r: Range, k: number): Range => ({ low: r.low * k, mid: r.mid * k, h
 
 export function computeBasket(state: AppState, data: AppData): BasketLine[] {
   const { region, chain, overrides } = state.food;
+  const qtys = state.food.qty ?? {};
   const other = region === 'city' ? 'national' : 'city';
   return data.basket.map((item) => {
-    const qty = monthlyQty(item, state.members);
+    const autoQty = monthlyQty(item, state.members);
+    const set = Object.hasOwn(qtys, item.id) ? qtys[item.id] : undefined;
+    const qty = set ?? autoQty;
     const own = data.food[region].items[item.id];
     const fallback = data.food[other].items[item.id];
     let unitPrice: Range = { low: 0, mid: 0, high: 0 };
@@ -64,7 +69,7 @@ export function computeBasket(state: AppState, data: AppData): BasketLine[] {
         source = own ? 'market' : 'other-region';
       }
     }
-    return { id: item.id, group: item.group, unit: item.unit, qty, unitPrice, cost: mul(unitPrice, qty), source, chainUsed, stale, n };
+    return { id: item.id, group: item.group, unit: item.unit, qty, autoQty, qtySource: set == null ? 'auto' : 'override', unitPrice, cost: mul(unitPrice, qty), source, chainUsed, stale, n };
   });
 }
 

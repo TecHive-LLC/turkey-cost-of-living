@@ -1,4 +1,5 @@
-import { createContext } from 'preact';
+import { createContext, type ComponentChildren } from 'preact';
+import { CircleCheck, Ico, Info, STEP_ICON, STEPS, TriangleAlert, type StepId } from './icons';
 import { useContext, useEffect, useState } from 'preact/hooks';
 import type { AppState, Lang, Range } from '../engine/types';
 import { fmt, type Dict } from '../i18n/strings';
@@ -139,20 +140,32 @@ export function Toggle({ checked, onChange, label }: { checked: boolean; onChang
   );
 }
 
-export function Step({ n, title, id, children, lead }: { n: number; title: string; id: string; lead?: string; children: preact.ComponentChildren }) {
+/** One screen of the calculator: icon, "Step 3 of 8", the heading (focused when the step opens) and the lead. */
+export function Step({ id, title, lead, children, aside }: { id: StepId; title: string; lead?: ComponentChildren; children: ComponentChildren; aside?: ComponentChildren }) {
+  const { t } = useApp();
   return (
-    <section class="step" id={id} aria-labelledby={`${id}-h`} tabIndex={-1}>
-      <h2 id={`${id}-h`}>
-        <span class="step-n" aria-hidden="true">{n}</span>
-        {title}
-      </h2>
+    <section class={`step step-${id}`} id={`step-${id}`} aria-labelledby="step-h">
+      <header class="step-head">
+        <span class="step-icon" aria-hidden="true"><Ico as={STEP_ICON[id]} size={26} /></span>
+        <div class="step-titles">
+          <p class="step-count">{fmt(t.stepOf, { n: STEPS.indexOf(id) + 1, total: STEPS.length })}</p>
+          <h2 id="step-h" tabIndex={-1}>{title}</h2>
+        </div>
+        {aside}
+      </header>
       {lead && <p class="lead">{lead}</p>}
       {children}
     </section>
   );
 }
 
-export const Tag = ({ kind, children }: { kind: 'warn' | 'info' | 'ok'; children: preact.ComponentChildren }) => <span class={`tag tag-${kind}`}>{children}</span>;
+const TAG_ICON = { warn: TriangleAlert, info: Info, ok: CircleCheck };
+export const Tag = ({ kind, children }: { kind: 'warn' | 'info' | 'ok'; children: ComponentChildren }) => (
+  <span class={`tag tag-${kind}`}>
+    <Ico as={TAG_ICON[kind]} size={13} />
+    {children}
+  </span>
+);
 
 export function fmtDate(iso: string | null | undefined, lang: Lang) {
   if (!iso) return '—';

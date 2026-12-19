@@ -1,6 +1,6 @@
 import { compressToEncodedURIComponent, decompressFromEncodedURIComponent } from 'lz-string';
 import type { AppState, Lang, Member } from '../engine/types';
-import { DEFAULT_CITY, cityById } from '../data/assemble';
+import { BASKET, DEFAULT_CITY, FURNITURE_ITEMS, cityById } from '../data/assemble';
 
 export const APP_ID = 'turkey-cost-of-living';
 /** Files exported by v1 (Düzce only) are still accepted. */
@@ -22,13 +22,13 @@ export function defaultState(lang: Lang = 'en', city = DEFAULT_CITY): AppState {
     lang,
     currency: 'TRY',
     members: [newMember(35, 'm'), newMember(33, 'f'), newMember(8, 'm'), newMember(4, 'f')],
-    food: { region: 'city', chain: 'all', overrides: {} },
+    food: { region: 'city', chain: 'all', overrides: {}, qty: {} },
     housing: { mode: 'rent', district: 'all', rooms: 'auto', manualRent: null, aidat: null, depositMonths: 2, agentFee: true, increasePct: null },
     utilities: { heating: 'gas', overrides: {} },
     transport: { car: false, kmPerMonth: 800, litresPer100km: 7, carFixedMonthly: 3000, passPrice: null },
     education: { stateSchoolMonthly: 0, privateSchoolYearly: null, kresMonthly: null },
     other: {},
-    furniture: { enabled: true, tier: 'mid', usedPct: 50, seller: 'all', spreadMonths: 24, optional: {}, overrides: {} },
+    furniture: { enabled: true, tier: 'mid', usedPct: 50, seller: 'all', spreadMonths: 24, optional: {}, overrides: {}, qty: {} },
     notes: '',
   };
 }
@@ -42,6 +42,15 @@ const numOrNull = (x: unknown) => (okNum(x) ? x : null);
 const str = <T extends string>(x: unknown, allowed: readonly T[], d: T): T => (allowed.includes(x as T) ? (x as T) : d);
 const numRecord = (x: unknown): Record<string, number> =>
   isObj(x) ? Object.fromEntries(Object.entries(x).filter(([, v]) => okNum(v))) as Record<string, number> : {};
+const FOOD_IDS = new Set(BASKET.map((b) => b.id));
+const FURN_IDS = new Set(FURNITURE_ITEMS.map((i) => i.id));
+/** Quantities the user set: only known items, capped (a month's food ≤ 1000 units, ≤ 50 pieces of furniture). */
+const qtyRecord = (x: unknown, ids: Set<string>, max: number, whole: boolean): Record<string, number> =>
+  Object.fromEntries(
+    Object.entries(numRecord(x))
+      .filter(([k]) => ids.has(k))
+      .map(([k, v]) => [k, Math.min(max, whole ? Math.round(v) : Math.round(v * 100) / 100)]),
+  );
 
 /**
  * Validate an untrusted state (from a link or an imported file) against the schema, filling defaults.
@@ -83,6 +92,7 @@ export function sanitize(input: unknown): AppState {
       region: f.region === 'national' ? 'national' : 'city',
       chain: typeof f.chain === 'string' && /^[a-z_0-9]{1,20}$/.test(f.chain) ? f.chain : 'all',
       overrides: numRecord(f.overrides),
+      qty: qtyRecord(f.qty, FOOD_IDS, 1000, false),
     },
     housing: {
       mode: str(h.mode, ['rent', 'own'] as const, 'rent'),
@@ -119,6 +129,7 @@ export function sanitize(input: unknown): AppState {
       spreadMonths: Math.min(120, Math.max(0, Math.round(num(fu.spreadMonths, 24)))),
       optional: isObj(fu.optional) ? Object.fromEntries(Object.entries(fu.optional).filter(([, v]) => typeof v === 'boolean')) as Record<string, boolean> : {},
       overrides: numRecord(fu.overrides),
+      qty: qtyRecord(fu.qty, FURN_IDS, 50, true),
     },
     notes: typeof s.notes === 'string' ? s.notes.slice(0, 4000) : '',
   };

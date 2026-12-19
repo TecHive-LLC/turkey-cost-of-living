@@ -337,3 +337,34 @@ describe('review fixes', () => {
     expect(line).toMatchObject({ source: 'seller', stale: true });
   });
 });
+
+describe('quantities the user sets', () => {
+  it('a food quantity replaces the household estimate and resets cleanly', () => {
+    const s = family();
+    const before = computeBasket(s, DATA).find((l) => l.id === 'bread')!;
+    expect(before.qtySource).toBe('auto');
+    s.food.qty.bread = before.autoQty * 2;
+    const after = computeBasket(s, DATA).find((l) => l.id === 'bread')!;
+    expect(after).toMatchObject({ qtySource: 'override', autoQty: before.autoQty, qty: before.autoQty * 2 });
+    expect(after.cost.mid).toBeCloseTo(before.cost.mid * 2, 6);
+    delete s.food.qty.bread;
+    expect(computeBasket(s, DATA).find((l) => l.id === 'bread')!.qty).toBe(before.qty);
+  });
+  it('a furniture piece can be added where the household estimate is 0', () => {
+    const s = family();
+    const auto = computeFurniture(s, DATA, '2+1').lines.find((l) => l.id === 'crib')!;
+    expect(auto.qty).toBe(0);
+    const total0 = computeFurniture(s, DATA, '2+1').chosen;
+    s.furniture.qty.crib = 1;
+    const r = computeFurniture(s, DATA, '2+1');
+    const crib = r.lines.find((l) => l.id === 'crib')!;
+    expect(crib).toMatchObject({ qty: 1, autoQty: 0, qtySource: 'override' });
+    expect(r.chosen).toBeCloseTo(total0 + crib.unitPrice.mid, 6);
+  });
+  it('sanitize keeps only known items and caps quantities', () => {
+    const s = sanitize({ v: 2, food: { qty: { bread: 5000, nope: 3, milk: -1, eggs: 12.345 } }, furniture: { qty: { sofa: 2.6, bad: 1, fridge: 99 } } });
+    expect(s.food.qty).toEqual({ bread: 1000, eggs: 12.35 });
+    expect(s.furniture.qty).toEqual({ sofa: 3, fridge: 50 });
+    expect(sanitize({ v: 1 }).food.qty).toEqual({});
+  });
+});

@@ -33,3 +33,8 @@ export function formatMoney(amount: number, currency: string, lang: string): str
     return `${amount.toFixed(digits)} ${currency}`;
   }
 }
+
+/** Short sign for each display currency, used in the round currency badges. */
+export const CURRENCY_SYMBOL: Record<string, string> = {
+  TRY: '₺', USD: '$', EUR: '€', GBP: '£', SAR: '﷼', AED: 'د.إ', QAR: 'ر.ق', KWD: 'د.ك', EGP: 'E£', JOD: 'د.أ', MAD: 'د.م', RUB: '₽', CHF: 'Fr', CAD: 'C$', AUD: 'A$',
+};

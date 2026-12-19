@@ -7,15 +7,17 @@ import { DICTS, fmt } from '../i18n/strings';
 import { defaultState, sanitize, stateFromHash } from '../state/state';
 import { assemble, cityById } from '../data/assemble';
 import { loadCity, loadShared } from '../data/loader';
-import { AppCtx, fmtDate, makeMoney, useRates } from '../ui/common';
+import { AppCtx, fmtDate, makeMoney, useApp, useRates } from '../ui/common';
+import { Ico, ReceiptText } from '../ui/icons';
 import { Layout, readPrefs, savePrefs } from '../ui/layout';
 import { Where } from '../ui/calc/where';
 import { Food } from '../ui/calc/food';
 import { Housing } from '../ui/calc/housing';
 import { Bills, Other, School } from '../ui/calc/bills';
 import { Furniture } from '../ui/calc/furniture';
-import { StepNav } from '../ui/calc/stepnav';
-import { MobileTotal, Receipt } from '../ui/receipt';
+import { MobileTotal, Receipt, Results } from '../ui/receipt';
+import { Progress, StepFooter, useStep } from '../ui/wizard';
+import type { StepId } from '../ui/icons';
 import { cityName } from '../ui/names';
 import '../styles.css';
 
@@ -59,8 +61,20 @@ function initialState(): { state: AppState; linkError: boolean } {
 
 type Load<T> = { status: 'loading' } | { status: 'error'; error: string } | { status: 'ok'; value: T };
 
+const STEP_VIEW: Record<Exclude<StepId, 'results'>, () => preact.JSX.Element> = {
+  where: Where, food: Food, housing: Housing, bills: Bills, school: School, other: Other, furniture: Furniture,
+};
+
 function App() {
   const [{ state, linkError }, setAll] = useState(initialState);
+  const { step, dir, moved, go } = useStep();
+  // After a move, put the new step's heading at the top under the bars and give it focus.
+  useEffect(() => {
+    if (!moved) return;
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.getElementById('wizard')?.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
+    document.getElementById('step-h')?.focus({ preventScroll: true });
+  }, [step, moved]);
   const update = (fn: (s: AppState) => void) =>
     setAll((prev) => {
       const next = structuredClone(prev.state);
@@ -164,23 +178,45 @@ function App() {
               {cityError ? fmt(t.loadFailed, { city: target }) : fmt(t.loadingCity, { city: target })}
             </p>
           )}
-          <div class="layout">
-            <StepNav />
-            <div class="steps">
-              <Where />
-              <Food />
-              <Housing />
-              <Bills />
-              <School />
-              <Other />
-              <Furniture />
+          <Progress step={step} go={go} />
+          <div class={`wizard ${step === 'results' ? 'is-results' : ''}`} id="wizard">
+            <div class={`step-stage anim-${dir}`} key={step}>
+              {step === 'results' ? (
+                <section class="step step-results" aria-labelledby="step-h">
+                  <ResultsHead />
+                  <Results onReset={() => go('where')} />
+                </section>
+              ) : (
+                (() => {
+                  const View = STEP_VIEW[step];
+                  return <View />;
+                })()
+              )}
+              <StepFooter step={step} go={go} />
             </div>
-            <Receipt />
+            <Receipt full={step === 'results'} onResults={() => go('results')} />
           </div>
-          <MobileTotal />
+          {step !== 'results' && <MobileTotal onResults={() => go('results')} />}
         </AppCtx.Provider>
       )}
     </Layout>
+  );
+}
+
+/** Heading of the results step, laid out like the other steps. */
+function ResultsHead() {
+  const { t } = useApp();
+  return (
+    <>
+      <header class="step-head">
+        <span class="step-icon" aria-hidden="true"><Ico as={ReceiptText} size={26} /></span>
+        <div class="step-titles">
+          <p class="step-count">{fmt(t.stepOf, { n: 8, total: 8 })}</p>
+          <h2 id="step-h" tabIndex={-1}>{t.stepResults}</h2>
+        </div>
+      </header>
+      <p class="lead">{t.resultsLead}</p>
+    </>
   );
 }
 

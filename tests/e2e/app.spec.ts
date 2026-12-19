@@ -2,7 +2,9 @@ import { expect, test, type Page } from '@playwright/test';
 import { readFile } from 'node:fs/promises';
 import ExcelJS from 'exceljs';
 
-const total = (page: Page) => page.locator('.receipt .total').innerText();
+/** The total as announced to screen readers (the visible one counts up). */
+const total = (page: Page) => page.locator('.receipt p[aria-live]').textContent();
+const step = (page: Page, name: string | RegExp) => page.locator('.progress').getByRole('link', { name }).click();
 
 test.beforeEach(async ({ page }) => {
   // Keep totals deterministic: no live FX during tests (falls back to bundled TCMB rates).
@@ -13,6 +15,7 @@ test('household, language, currency, exports, import and share link', async ({ p
   await page.goto('/');
   await expect(page.locator('h1')).toHaveText('Türkiye cost of living');
   await expect(page.locator('.receipt .total')).toBeVisible();
+  await expect(page).toHaveURL(/#step=where$/);
   const before = await total(page);
 
   // build a household: add a baby -> diapers and costs go up
@@ -21,20 +24,34 @@ test('household, language, currency, exports, import and share link', async ({ p
   await expect.poll(() => total(page)).not.toBe(before);
 
   // fill an unsourced category -> the "not yet included" note shrinks
-  await page.getByLabel('Clothing and shoes (TRY / Per month)').fill('2500');
+  await step(page, /Other spending/);
+  await page.getByLabel('Clothing and shoes (a month)').fill('2500');
   await expect(page.locator('.receipt .missing')).not.toContainText('Clothing');
 
   // Arabic switches direction
-  await page.getByLabel('Language').selectOption('ar');
+  await page.getByRole('button', { name: /^Language/ }).click();
+  await page.getByRole('option', { name: 'العربية' }).click();
   await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
   await expect(page.locator('h1')).toHaveText('تكلفة المعيشة في تركيا');
 
   // Currency
-  await page.locator('.masthead select').nth(1).selectOption('USD');
-  await expect(page.locator('.receipt .total')).toContainText('US$');
-  await page.locator('.masthead select').nth(0).selectOption('en');
-  await page.locator('.masthead select').nth(1).selectOption('TRY');
+  // Currency, by keyboard: open, go down to USD, choose
+  const cur = page.locator('.picker-btn').nth(1);
+  await cur.focus();
+  await page.keyboard.press('ArrowDown');
+  await expect(page.getByRole('listbox')).toBeFocused();
+  await page.keyboard.press('u');
+  await page.keyboard.press('Enter');
+  await expect(cur).toBeFocused();
+  await expect(cur.locator('.cur-badge')).toHaveText('$');
+  await expect.poll(() => total(page)).toContain('US$');
+  await page.locator('.picker-btn').nth(0).click();
+  await page.getByRole('option', { name: 'English' }).click();
+  await page.locator('.picker-btn').nth(1).click();
+  await page.getByRole('option', { name: /^TRY/ }).click();
   const tryTotal = await total(page);
+
+  await step(page, /Your results/);
 
   // JSON export
   const [jsonDl] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Download JSON' }).click()]);
@@ -61,13 +78,17 @@ test('household, language, currency, exports, import and share link', async ({ p
   expect(pdf.length).toBeGreaterThan(20_000);
 
   // Reset, then import the JSON -> same total again
-  page.once('dialog', (d) => d.accept());
   await page.getByRole('button', { name: 'Start over' }).click();
+  await page.getByRole('button', { name: 'Yes, clear everything' }).click();
+  await expect(page).toHaveURL(/#step=where$/);
   await expect(page.locator('.member')).toHaveCount(4);
+  await step(page, /Your results/);
   await page.getByTestId('import-input').setInputFiles(jsonPath!);
-  await expect(page.locator('.member')).toHaveCount(5);
   await expect(page.locator('.msg-ok')).toContainText('Calculation loaded');
   expect(await total(page)).toBe(tryTotal);
+  await step(page, /Where and who/);
+  await expect(page.locator('.member')).toHaveCount(5);
+  await step(page, /Your results/);
 
   // Share link opens the same calculation in a fresh browser
   await page.context().grantPermissions(['clipboard-read', 'clipboard-write']);
@@ -80,10 +101,13 @@ test('household, language, currency, exports, import and share link', async ({ p
   const p2 = await other.newPage();
   await p2.route('https://open.er-api.com/**', (r) => r.abort());
   await p2.goto(url);
+  await step(p2, /Where and who/);
   await expect(p2.locator('.member')).toHaveCount(5);
   expect(await total(p2)).toBe(tryTotal);
   // edit, reload: the edit survives (the link snapshot must not win over the autosave)
   await p2.getByRole('button', { name: 'Add adult' }).click();
+  await expect(p2.locator('.member')).toHaveCount(6);
+  await expect.poll(() => p2.evaluate(() => JSON.parse(localStorage.getItem('tcol:state:v2') ?? '{}').members?.length)).toBe(6);
   await p2.reload();
   await expect(p2.locator('.member')).toHaveCount(6);
   await other.close();
@@ -96,40 +120,118 @@ test('a broken share link starts fresh with a message', async ({ page }) => {
   await expect(page.locator('.member')).toHaveCount(4);
 });
 
-test('phones: total bar at the bottom, summary after the steps, no sideways scrolling', async ({ page }) => {
+test('steps: Next and Back, progress links, the browser Back button, focus on the heading', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: /^Next: Food/ }).click();
+  await expect(page).toHaveURL(/#step=food$/);
+  await expect(page.locator('#step-h')).toBeFocused();
+  await expect(page.locator('#step-h')).toHaveText('Food and groceries');
+  await page.getByRole('button', { name: /^Next: Housing/ }).click();
+  await page.getByRole('button', { name: 'Back' }).click();
+  await expect(page.locator('#step-h')).toHaveText('Food and groceries');
+  await step(page, /Setting up the home/);
+  await expect(page.locator('.progress [aria-current="step"]')).toContainText('Setting up the home');
+  await page.goBack();
+  await expect(page.locator('#step-h')).toHaveText('Food and groceries');
+  // the bar stays at the top after scrolling
+  await page.mouse.wheel(0, 2000);
+  await expect.poll(async () => (await page.locator('.masthead').boundingBox())!.y).toBe(0);
+  // a reload reopens the same step
+  await page.reload();
+  await expect(page.locator('#step-h')).toHaveText('Food and groceries');
+});
+
+test('review fixes: skip link keeps the step; arrow keys update the number; the list stays open; Tab keeps a typed city', async ({ page }) => {
+  await page.goto('/#step=food');
+  await page.keyboard.press('Tab');
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#step-h')).toHaveText('Food and groceries');
+
+  await step(page, /Where and who/);
+  const age = page.locator('.member .stepper input').first();
+  const start = Number(await age.inputValue());
+  await age.focus();
+  await page.keyboard.press('ArrowUp');
+  await page.keyboard.press('ArrowUp');
+  await expect(age).toHaveValue(String(start + 2));
+
+  const city = page.getByRole('combobox', { name: 'City' });
+  await city.click();
+  await city.fill('trab');
+  await page.keyboard.press('Tab');
+  await expect(city).toHaveValue('Trabzon');
+
+  await step(page, /Food/);
+  const items = page.locator('details.items');
+  await items.locator('summary').click();
+  const price = items.locator('.money-control input').first();
+  await price.fill('15');
+  await price.fill('');
+  await expect(items).toHaveAttribute('open', '');
+});
+
+test('quantities: a food quantity changes the total and resets; a furniture piece can be added', async ({ page }) => {
+  await page.goto('/#step=food');
+  await page.locator('details.items > summary').click();
+  const before = await total(page);
+  await page.getByRole('button', { name: /^More: Per month: Rice/ }).click();
+  await expect.poll(() => total(page)).not.toBe(before);
+  await expect(page.getByText(/Estimate for your household/)).toBeVisible();
+  await page.getByRole('button', { name: /^Back to the household estimate: Per month: Rice/ }).click();
+  await expect.poll(() => total(page)).toBe(before);
+
+  await step(page, /Setting up the home/);
+  const amount = () => page.locator('.step-furniture .step-sum strong').innerText();
+  const start = await amount();
+  await page.locator('details.items > summary').click();
+  await page.getByText(/Also show \d+ items not counted/).click();
+  await page.getByRole('button', { name: 'More: Qty: Baby cot' }).click();
+  await expect.poll(amount).not.toBe(start);
+});
+
+test('phones: total bar at the bottom, results from the bar, no sideways scrolling, menu button', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
   await expect(page.locator('.mobile-total')).toBeVisible();
-  const receipt = await page.locator('.receipt').boundingBox();
-  const steps = await page.locator('.steps').boundingBox();
-  expect(receipt!.y).toBeGreaterThan(steps!.y);
-  await page.locator('.mobile-total a').click();
-  await expect(page).toHaveURL(/#receipt$/);
+  await expect(page.locator('.nav')).toBeHidden();
+  await page.getByRole('button', { name: 'Menu' }).click();
+  await expect(page.getByRole('link', { name: 'Compare cities' })).toBeVisible();
+  await page.getByRole('button', { name: 'Menu' }).click();
+  await page.locator('.mobile-total button').click();
+  await expect(page).toHaveURL(/#step=results$/);
+  await expect(page.locator('.receipt-full')).toBeVisible();
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   expect(overflow).toBeLessThanOrEqual(0);
 });
 
-test('switching city changes rent and totals; the city goes into the share link', async ({ page }) => {
-  await page.goto('/');
-  await expect(page.locator('.rent-figure .big')).not.toHaveText('—');
-  const duzceRent = await page.locator('.rent-figure .big').innerText();
-  await page.getByLabel('City', { exact: true }).selectOption('istanbul');
+test('switching city changes rent and totals; the city survives a reload', async ({ page }) => {
+  await page.goto('/#step=housing');
+  await expect(page.locator('.feature-figure .big')).not.toHaveText('—');
+  const duzceRent = await page.locator('.feature-figure .big').innerText();
+  await step(page, /Where and who/);
+  const city = page.getByRole('combobox', { name: 'City' });
+  await city.click();
+  await city.fill('istan');
+  await expect(page.getByRole('option')).toHaveCount(1);
+  await page.keyboard.press('Enter');
+  await expect(city).toHaveValue('Istanbul');
   await expect(page.locator('.receipt-place')).toContainText('Istanbul');
-  await expect.poll(() => page.locator('.rent-figure .big').innerText()).not.toBe(duzceRent);
-  await expect(page.locator('#food')).toContainText('Istanbul stores');
+  await step(page, /Housing/);
+  await expect.poll(() => page.locator('.feature-figure .big').innerText()).not.toBe(duzceRent);
   await page.reload();
-  await expect(page.getByLabel('City', { exact: true })).toHaveValue('istanbul');
+  await step(page, /Where and who/);
+  await expect(page.getByRole('combobox', { name: 'City' })).toHaveValue('Istanbul');
 });
 
 test('furniture: second-hand tier lowers the setup cost; Check prices links to real products and searches', async ({ page }) => {
-  await page.goto('/');
-  const amount = () => page.locator('#furniture .step-sum strong').innerText();
+  await page.goto('/#step=furniture');
+  const amount = () => page.locator('.step-furniture .step-sum strong').innerText();
   const mid = await amount();
-  await page.getByLabel('Quality').selectOption('used');
+  await page.getByRole('radio', { name: 'Second-hand' }).check();
   await expect.poll(amount).not.toBe(mid);
-  await expect(page.locator('#furniture')).toContainText('assumption');
-  await page.locator('#furniture details.items > summary').click();
-  const check = page.locator('#furniture details.check').first();
+  await expect(page.locator('.step-furniture')).toContainText('assumption');
+  await page.locator('.step-furniture details.items > summary').click();
+  const check = page.locator('.step-furniture details.check').first();
   await check.locator('summary').click();
   const hrefs = await check.locator('a').evaluateAll((as) => as.map((a) => (a as HTMLAnchorElement).href));
   expect(hrefs.length).toBeGreaterThan(8);
@@ -139,14 +241,23 @@ test('furniture: second-hand tier lowers the setup cost; Check prices links to r
 });
 
 test('a JSON file saved by the old Düzce version still opens', async ({ page }, info) => {
-  await page.goto('/');
+  await page.goto('/#step=results');
   const file = info.outputPath('old.json');
   const old = { app: 'duzce-cost-of-living', version: 1, state: { v: 1, title: 'Old file', lang: 'en', currency: 'TRY', members: [{ id: 'a', name: '', age: 40, sex: 'f' }], food: { region: 'duzce', chain: 'all', overrides: {} } } };
   await (await import('node:fs/promises')).writeFile(file, JSON.stringify(old));
   await page.getByTestId('import-input').setInputFiles(file);
-  await expect(page.locator('.member')).toHaveCount(1);
-  await expect(page.getByLabel('City', { exact: true })).toHaveValue('duzce');
   await expect(page.locator('.receipt-place')).toContainText('Old file');
+  await step(page, /Where and who/);
+  await expect(page.locator('.member')).toHaveCount(1);
+  await expect(page.getByRole('combobox', { name: 'City' })).toHaveValue('Düzce');
+});
+
+test('reduced motion: steps switch without animation', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/');
+  await page.getByRole('button', { name: /^Next: Food/ }).click();
+  const anim = await page.locator('.step-stage').evaluate((el) => getComputedStyle(el).animationName);
+  expect(anim).toBe('none');
 });
 
 for (const lang of ['en', 'tr', 'ar'] as const) {

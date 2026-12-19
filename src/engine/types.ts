@@ -28,6 +28,7 @@ export interface AppState {
     region: Region;
     chain: string; // 'all' or a chain id (bim, a101, sok, migros, carrefour, hakmar, tarim_kredi)
     overrides: Record<string, number>; // itemId -> TRY per unit
+    qty: Record<string, number>; // itemId -> monthly quantity the user set (replaces the household estimate)
   };
   housing: {
     mode: 'rent' | 'own';
@@ -64,6 +65,7 @@ export interface AppState {
     spreadMonths: number; // 0 = show as one-off only
     optional: Record<string, boolean>; // optional items switched on
     overrides: Record<string, number>; // unit price overrides
+    qty: Record<string, number>; // itemId -> number of pieces the user set
   };
   notes: string;
 }

@@ -33,6 +33,35 @@ const FOREST: [number, number, number] = [31, 71, 51];
 const HAZEL: [number, number, number] = [139, 90, 43];
 const INK2: [number, number, number] = [74, 86, 79];
 
+/** The app's mark (house roof over a till receipt), drawn as vectors: same shapes as public/logo.svg. */
+function drawLogo(doc: jsPDF, x: number, y: number, size: number) {
+  const k = size / 32;
+  const X = (v: number) => x + v * k;
+  const Y = (v: number) => y + v * k;
+  doc.setFillColor(245, 247, 245);
+  doc.roundedRect(x - 2, y - 2, size + 4, size + 4, 9 * k, 9 * k, 'F');
+  doc.setFillColor(...FOREST);
+  doc.roundedRect(x, y, size, size, 8 * k, 8 * k, 'F');
+  doc.setDrawColor(245, 247, 245);
+  doc.setLineWidth(2.4 * k);
+  doc.setLineCap('round');
+  doc.setLineJoin('round');
+  doc.lines([[9.5 * k, -8 * k], [9.5 * k, 8 * k]], X(6.5), Y(14.5), [1, 1], 'S');
+  // receipt with a zig-zag torn bottom edge
+  const zig: [number, number][] = [[12 * k, 0], [0, 12.5 * k]];
+  for (let i = 0; i < 6; i++) zig.push([-2 * k, i % 2 ? 1.4 * k : -1.4 * k]);
+  doc.setFillColor(245, 247, 245);
+  doc.lines(zig, X(10), Y(13.5), [1, 1], 'F', true);
+  doc.setLineWidth(1.6 * k);
+  doc.setDrawColor(157, 180, 166);
+  doc.line(X(12.6), Y(17.2), X(19.4), Y(17.2));
+  doc.setLineWidth(2 * k);
+  doc.setDrawColor(176, 122, 69);
+  doc.line(X(12.6), Y(21), X(19.4), Y(21));
+  doc.setLineCap('butt');
+  doc.setLineWidth(0.2);
+}
+
 export async function buildPdf(ctx: Ctx): Promise<Blob> {
   const { t, state, budget: b, money, lang, data: DATA } = ctx;
   const city = DATA.city.names[lang];
@@ -68,6 +97,7 @@ export async function buildPdf(ctx: Ctx): Promise<Blob> {
   doc.setFont(family, 'normal');
   doc.setFontSize(10);
   text(`${t.appTitle} · ${city} · ${fmt(t.householdOf, { n: state.members.length })} · ${fmt(t.generated, { date: fmtDate(new Date().toISOString(), lang) })}`, x0, 66);
+  drawLogo(doc, rtl ? M : W - M - 38, 24, 38);
   y = 118;
 
   // Big total

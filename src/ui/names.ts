@@ -19,3 +19,14 @@ export function fillLink(tpl: string, q: string, city?: City) {
     .replace('{citySlug}', city ? trSlug(city.names.en) : '')
     .replace('{plate}', city ? String(city.plate) : '');
 }
+
+/** Arabic unit after a number follows the number: 1 شهر, 2 شهران, 3–10 أشهر, 11+ شهرًا. */
+export function arUnit(n: number, forms: { one: string; two: string; few: string; many: string }) {
+  const k = Math.round(n);
+  if (k === 1) return forms.one;
+  if (k === 2) return forms.two;
+  if (k >= 3 && k <= 10) return forms.few;
+  return forms.many;
+}
+export const AR_YEARS = { one: 'سنة', two: 'سنتان', few: 'سنوات', many: 'سنة' };
+export const AR_MONTHS = { one: 'شهر', two: 'شهران', few: 'أشهر', many: 'شهرًا' };

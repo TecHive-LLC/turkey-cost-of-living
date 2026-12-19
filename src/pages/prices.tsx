@@ -51,7 +51,8 @@ function Compare(c: PageCtx) {
       <section class="panel" aria-labelledby="cmp-h">
         <h2 id="cmp-h">{t.pricesTitle}</h2>
         <p class="hint">{t.basketNote}</p>
-        {!rows && <p role="status">{t.loading}</p>}
+        {/* Hold the table's place while 20 cities load, so the panels below do not jump. */}
+        {!rows && <p role="status" class="table-placeholder">{t.loading}</p>}
         {rows && (
           <div class="table-wrap">
             <table class="data compare-table">

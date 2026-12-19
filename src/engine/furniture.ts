@@ -5,7 +5,9 @@ import { beds, infants, schoolKids } from './household';
 export interface FurnitureLine {
   id: string;
   group: string;
-  qty: number;
+  qty: number; // pieces used: the user's, or the household estimate
+  autoQty: number; // household estimate
+  qtySource: 'auto' | 'override';
   unitPrice: Range; // budget / mid / premium mapped to low / mid / high
   cost: Range;
   included: boolean;
@@ -58,7 +60,9 @@ export function chosenCost(l: Pick<FurnitureLine, 'cost' | 'source'>, tier: AppS
 export function computeFurniture(state: AppState, data: AppData, rooms: RoomBucket): FurnitureResult {
   const f = state.furniture;
   const lines = data.furnitureItems.map((item) => {
-    const qty = furnitureQty(item, state, rooms);
+    const autoQty = furnitureQty(item, state, rooms);
+    const set = f.qty && Object.hasOwn(f.qty, item.id) ? f.qty[item.id] : undefined;
+    const qty = set ?? autoQty;
     const p = data.furniture.items[item.id];
     let unitPrice: Range = { low: 0, mid: 0, high: 0 };
     let source: FurnitureLine['source'] = 'missing';
@@ -79,6 +83,8 @@ export function computeFurniture(state: AppState, data: AppData, rooms: RoomBuck
       id: item.id,
       group: item.group,
       qty,
+      autoQty,
+      qtySource: set == null ? ('auto' as const) : ('override' as const),
       unitPrice,
       cost: { low: unitPrice.low * k, mid: unitPrice.mid * k, high: unitPrice.high * k },
       included,
