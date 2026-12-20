@@ -5,7 +5,7 @@
   },
   "city": "antalya",
   "label": "Antalya (1 × 6 km)",
-  "fetched_at": "2026-12-19T16:59:26.458Z",
+  "fetched_at": "2026-12-20T08:02:00.969Z",
   "stores": {
     "a101": 10,
     "sok": 10,
@@ -65,19 +65,6 @@
             "packPrice": 15
           }
         },
-        "carrefour": {
-          "min": 147.06,
-          "p25": 160.25,
-          "median": 173.45,
-          "p75": 186.64,
-          "max": 199.83,
-          "n": 2,
-          "example": {
-            "title": "La Lorraine Baget Ekmek 255 Gr",
-            "store": "Antalya Konyaaltı Caddesı Mını",
-            "packPrice": 37.5
-          }
-        },
         "tarim_kredi": {
           "min": 225,
           "p25": 225,
@@ -90,9 +77,22 @@
             "store": "Antalya Muratpaşa Etiler",
             "packPrice": 67.5
           }
+        },
+        "carrefour": {
+          "min": 147.06,
+          "p25": 160.25,
+          "median": 173.45,
+          "p75": 186.64,
+          "max": 199.83,
+          "n": 2,
+          "example": {
+            "title": "La Lorraine Baget Ekmek 255 Gr",
+            "store": "Antalya Konyaaltı Caddesı Mını",
+            "packPrice": 37.5
+          }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "rice": {
       "unit": "kg",
@@ -184,7 +184,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "bulgur": {
       "unit": "kg",
@@ -197,6 +197,19 @@
         "n": 28
       },
       "chains": {
+        "carrefour": {
+          "min": 37.98,
+          "p25": 44.46,
+          "median": 75.95,
+          "p75": 96.45,
+          "max": 139.95,
+          "n": 7,
+          "example": {
+            "title": "Carrefour Pilavlık Bulgur 2.5 Kg",
+            "store": "Antalya Sgk Çarşamba",
+            "packPrice": 94.95
+          }
+        },
         "sok": {
           "min": 38,
           "p25": 39.45,
@@ -236,19 +249,6 @@
             "packPrice": 34
           }
         },
-        "carrefour": {
-          "min": 37.98,
-          "p25": 44.46,
-          "median": 75.95,
-          "p75": 96.45,
-          "max": 139.95,
-          "n": 7,
-          "example": {
-            "title": "Carrefour Pilavlık Bulgur 2.5 Kg",
-            "store": "Antalya Sgk Çarşamba",
-            "packPrice": 94.95
-          }
-        },
         "tarim_kredi": {
           "min": 45,
           "p25": 46.23,
@@ -276,7 +276,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "pasta": {
       "unit": "kg",
@@ -368,7 +368,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "flour": {
       "unit": "kg",
@@ -385,7 +385,7 @@
           "min": 21,
           "p25": 22.4,
           "median": 24.5,
-          "p75": 31.78,
+          "p75": 29.9,
           "max": 35,
           "n": 7,
           "example": {
@@ -434,7 +434,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "lentils": {
       "unit": "kg",
@@ -442,8 +442,8 @@
         "min": 43.6,
         "p25": 71.07,
         "median": 109.73,
-        "p75": 210.45,
-        "max": 299.9,
+        "p75": 167.2,
+        "max": 269.95,
         "n": 28
       },
       "chains": {
@@ -489,10 +489,10 @@
         "migros": {
           "min": 109.95,
           "p25": 119.95,
-          "median": 180.95,
-          "p75": 244.45,
-          "max": 299.9,
-          "n": 8,
+          "median": 151.95,
+          "p75": 222.95,
+          "max": 269.95,
+          "n": 7,
           "example": {
             "title": "Anadolu Lezzetleri Diyarbakır Kırmızı Mercimek 1 Kg",
             "store": "Muratpaşa Mevlana Antalya Mmm",
@@ -501,11 +501,11 @@
         },
         "carrefour": {
           "min": 49.95,
-          "p25": 81.2,
-          "median": 165.95,
-          "p75": 225.45,
+          "p25": 89.95,
+          "median": 152.95,
+          "p75": 222.95,
           "max": 269.95,
-          "n": 8,
+          "n": 9,
           "example": {
             "title": "Carrefour Kırmızı Mercimek 1 Kg",
             "store": "Antalya Etıler Süper",
@@ -526,7 +526,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "chickpeas": {
       "unit": "kg",
@@ -618,17 +618,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "beans": {
       "unit": "kg",
       "all": {
         "min": 69.95,
-        "p25": 89.94,
-        "median": 143.77,
-        "p75": 219.89,
-        "max": 279.95,
-        "n": 20
+        "p25": 89.95,
+        "median": 196.95,
+        "p75": 251.95,
+        "max": 591.8,
+        "n": 21
       },
       "chains": {
         "carrefour": {
@@ -640,30 +640,30 @@
           "n": 10,
           "example": {
             "title": "Carrefour Kuru Fasulye 1 Kg",
-            "store": "Antalya Narencıye Süper",
+            "store": "Antalya Sgk Çarşamba",
             "packPrice": 69.95
           }
         },
         "migros": {
-          "min": 89.95,
-          "p25": 196.95,
-          "median": 209.87,
-          "p75": 251.95,
-          "max": 262.95,
+          "min": 196.95,
+          "p25": 209.87,
+          "median": 251.95,
+          "p75": 262.95,
+          "max": 591.8,
           "n": 5,
           "example": {
-            "title": "Migros Dermason Kuru Fasulye 1 Kg (pl2)",
+            "title": "Hasata Derinkuyu Kuru Fasulyesi 1 Kg",
             "store": "Muratpaşa Mevlana Antalya Mmm",
-            "packPrice": 89.95
+            "packPrice": 196.95
           }
         },
         "bim": {
           "min": 89,
-          "p25": 89,
-          "median": 89,
-          "p75": 89,
-          "max": 89,
-          "n": 1,
+          "p25": 131.25,
+          "median": 173.5,
+          "p75": 215.75,
+          "max": 258,
+          "n": 2,
           "example": {
             "title": "Saban Kuru Fasulye 1 Kg",
             "store": "Gültekinmuratpaşaantalya",
@@ -710,7 +710,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "milk": {
       "unit": "l",
@@ -789,26 +789,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "yogurt": {
       "unit": "kg",
       "all": {
         "min": 53,
-        "p25": 99.67,
+        "p25": 94.71,
         "median": 119.93,
-        "p75": 167.9,
+        "p75": 163.45,
         "max": 314.88,
-        "n": 21
+        "n": 19
       },
       "chains": {
         "a101": {
           "min": 89.75,
-          "p25": 99.67,
-          "median": 100,
-          "p75": 106,
+          "p25": 97.19,
+          "median": 102.84,
+          "p75": 119.25,
           "max": 159,
-          "n": 5,
+          "n": 4,
           "example": {
             "title": "Yörsan Yarım Yağlı Bidon Yoğurt 2 Kg",
             "store": "Büyükşehir Muratpaşa Antalya",
@@ -830,11 +830,11 @@
         },
         "carrefour": {
           "min": 61.65,
-          "p25": 118.97,
-          "median": 119.93,
-          "p75": 205.9,
+          "p25": 104.64,
+          "median": 119.45,
+          "p75": 168.67,
           "max": 314.88,
-          "n": 5,
+          "n": 4,
           "example": {
             "title": "Yörüksüt Yarım Yağlı Yoğurt 3 Kg",
             "store": "Antalya Muratpaşa Meltem Süper",
@@ -881,7 +881,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "white_cheese": {
       "unit": "kg",
@@ -960,7 +960,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "kashar": {
       "unit": "kg",
@@ -1052,7 +1052,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "butter": {
       "unit": "kg",
@@ -1092,16 +1092,16 @@
           }
         },
         "migros": {
-          "min": 859,
+          "min": 824.75,
           "p25": 979.88,
           "median": 1039.6,
           "p75": 1244.75,
           "max": 1279.2,
           "n": 11,
           "example": {
-            "title": "Yörsan Tereyağı 1 Kg",
+            "title": "Polonezköy Tereyağı 400 Gr",
             "store": "Muratpaşa Mevlana Antalya Mmm",
-            "packPrice": 859
+            "packPrice": 329.9
           }
         },
         "sok": {
@@ -1144,7 +1144,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "eggs": {
       "unit": "pcs",
@@ -1152,15 +1152,15 @@
         "min": 4.97,
         "p25": 7,
         "median": 8.99,
-        "p75": 10.28,
+        "p75": 9.75,
         "max": 13.2,
-        "n": 15
+        "n": 13
       },
       "chains": {
         "carrefour": {
           "min": 5.98,
           "p25": 7,
-          "median": 9,
+          "median": 9.5,
           "p75": 12.65,
           "max": 13.2,
           "n": 5,
@@ -1184,25 +1184,25 @@
           }
         },
         "migros": {
-          "min": 7,
-          "p25": 7.5,
-          "median": 8,
-          "p75": 8.49,
+          "min": 8.99,
+          "p25": 8.99,
+          "median": 8.99,
+          "p75": 8.99,
           "max": 8.99,
-          "n": 2,
+          "n": 1,
           "example": {
-            "title": "Güres Yumurta 63-72 Gr 15 Adet",
-            "store": "Muratpaşa Mevlana Antalya Mmm",
-            "packPrice": 104.95
+            "title": "Güres Yumurta 10 Adet",
+            "store": "Dutlubahçe Mah Antalya M",
+            "packPrice": 89.95
           }
         },
         "tarim_kredi": {
           "min": 4.97,
-          "p25": 5.5,
-          "median": 8.24,
-          "p75": 10.88,
+          "p25": 5.32,
+          "median": 5.67,
+          "p75": 8.4,
           "max": 11.13,
-          "n": 4,
+          "n": 3,
           "example": {
             "title": "Seltav Yumurta M Boy 30 Adet",
             "store": "Antalya Muratpaşa Etiler",
@@ -1236,14 +1236,14 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "chicken": {
       "unit": "kg",
       "all": {
         "min": 79,
-        "p25": 94.95,
-        "median": 134.95,
+        "p25": 101.98,
+        "median": 135,
         "p75": 159.95,
         "max": 339.95,
         "n": 23
@@ -1302,16 +1302,16 @@
           }
         },
         "tarim_kredi": {
-          "min": 89.9,
-          "p25": 89.9,
-          "median": 89.9,
-          "p75": 89.9,
-          "max": 89.9,
+          "min": 135,
+          "p25": 135,
+          "median": 135,
+          "p75": 135,
+          "max": 135,
           "n": 2,
           "example": {
             "title": "Beypiliç Poşetli Bütün Piliç 1 Kg",
             "store": "Antalya Muratpaşa Etiler",
-            "packPrice": 89.9
+            "packPrice": 135
           }
         },
         "sok": {
@@ -1328,7 +1328,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "beef_mince": {
       "unit": "kg",
@@ -1336,9 +1336,9 @@
         "min": 587.5,
         "p25": 645,
         "median": 697.5,
-        "p75": 812.45,
+        "p75": 806.18,
         "max": 1079.8,
-        "n": 15
+        "n": 16
       },
       "chains": {
         "a101": {
@@ -1369,14 +1369,14 @@
         },
         "migros": {
           "min": 672.5,
-          "p25": 691.25,
-          "median": 786.19,
-          "p75": 926.11,
+          "p25": 697.5,
+          "median": 749.88,
+          "p75": 874.88,
           "max": 1079.8,
-          "n": 4,
+          "n": 5,
           "example": {
             "title": "Uzman Kasap Dana Kuzu Kıyma 400 Gr",
-            "store": "Abdi Ipekçi Cad Antalya  M",
+            "store": "Doğu Garajı Tic Merkezi Ant M",
             "packPrice": 269
           }
         },
@@ -1420,7 +1420,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "sunflower_oil": {
       "unit": "l",
@@ -1512,17 +1512,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "olive_oil": {
       "unit": "l",
       "all": {
         "min": 179.8,
-        "p25": 233.48,
-        "median": 287.73,
+        "p25": 233.98,
+        "median": 299.5,
         "p75": 409.95,
         "max": 637.27,
-        "n": 30
+        "n": 31
       },
       "chains": {
         "carrefour": {
@@ -1553,11 +1553,11 @@
         },
         "migros": {
           "min": 232.98,
-          "p25": 326.63,
-          "median": 369.98,
+          "p25": 336.22,
+          "median": 379.97,
           "p75": 409.95,
           "max": 499.95,
-          "n": 9,
+          "n": 10,
           "example": {
             "title": "Migros Riviera Zeytinyağı 2 Lt",
             "store": "Muratpaşa Mevlana Antalya Mmm",
@@ -1591,7 +1591,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "sugar": {
       "unit": "kg",
@@ -1670,7 +1670,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "salt": {
       "unit": "kg",
@@ -1736,7 +1736,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "tea": {
       "unit": "kg",
@@ -1789,7 +1789,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "tomato_paste": {
       "unit": "kg",
@@ -1816,7 +1816,7 @@
           }
         },
         "carrefour": {
-          "min": 72.23,
+          "min": 66.14,
           "p25": 92.63,
           "median": 141.97,
           "p75": 194.31,
@@ -1824,8 +1824,8 @@
           "n": 9,
           "example": {
             "title": "Carrefour Domates Salçası Teneke 830 Gr",
-            "store": "Antalya Etıler Süper",
-            "packPrice": 59.95
+            "store": "Antalya Narencıye Süper",
+            "packPrice": 54.9
           }
         },
         "a101": {
@@ -1868,7 +1868,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "olives": {
       "unit": "kg",
@@ -1916,7 +1916,7 @@
           "n": 6,
           "example": {
             "title": "Zeo 2XS-3XS Salamura Siyah Zeytin 2 Kg",
-            "store": "Yusuf Öztürk Camii Muratpaşa Antalya",
+            "store": "Büyükşehir Muratpaşa Antalya",
             "packPrice": 249
           }
         },
@@ -1960,7 +1960,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "tomatoes": {
       "unit": "kg",
@@ -1973,17 +1973,17 @@
         "n": 14
       },
       "chains": {
-        "tarim_kredi": {
-          "min": 79,
-          "p25": 79,
-          "median": 79,
-          "p75": 79,
-          "max": 79,
-          "n": 1,
+        "bim": {
+          "min": 89,
+          "p25": 89,
+          "median": 89,
+          "p75": 94,
+          "max": 99,
+          "n": 3,
           "example": {
             "title": "Domates 1 Kg",
-            "store": "Antalya Muratpaşa Etiler",
-            "packPrice": 79
+            "store": "Gültekinmuratpaşaantalya",
+            "packPrice": 89
           }
         },
         "sok": {
@@ -1999,17 +1999,30 @@
             "packPrice": 89
           }
         },
-        "bim": {
-          "min": 89,
-          "p25": 89,
-          "median": 89,
-          "p75": 94,
-          "max": 99,
+        "carrefour": {
+          "min": 109.95,
+          "p25": 119.95,
+          "median": 129.95,
+          "p75": 129.95,
+          "max": 129.95,
           "n": 3,
           "example": {
+            "title": "Eko Domates 1 Kg",
+            "store": "Antalya Sgk Çarşamba",
+            "packPrice": 109.95
+          }
+        },
+        "tarim_kredi": {
+          "min": 79,
+          "p25": 79,
+          "median": 79,
+          "p75": 79,
+          "max": 79,
+          "n": 1,
+          "example": {
             "title": "Domates 1 Kg",
-            "store": "Gültekinmuratpaşaantalya",
-            "packPrice": 89
+            "store": "Antalya Muratpaşa Etiler",
+            "packPrice": 79
           }
         },
         "a101": {
@@ -2037,22 +2050,9 @@
             "store": "Muratpaşa Mevlana Antalya Mmm",
             "packPrice": 89.95
           }
-        },
-        "carrefour": {
-          "min": 109.95,
-          "p25": 119.95,
-          "median": 129.95,
-          "p75": 129.95,
-          "max": 129.95,
-          "n": 3,
-          "example": {
-            "title": "Eko Domates 1 Kg",
-            "store": "Antalya Sgk Çarşamba",
-            "packPrice": 109.95
-          }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "potatoes": {
       "unit": "kg",
@@ -2087,7 +2087,7 @@
           "n": 1,
           "example": {
             "title": "Patates 1 Kg",
-            "store": "Muratpaşa Mevlana",
+            "store": "Antalya Kızılırmak Mağaz",
             "packPrice": 32.5
           }
         },
@@ -2118,7 +2118,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "onions": {
       "unit": "kg",
@@ -2184,7 +2184,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "cucumbers": {
       "unit": "kg",
@@ -2232,12 +2232,12 @@
           "n": 1,
           "example": {
             "title": "Çengelköy Salatalık 500 Gr",
-            "store": "Antalya Güvenlık",
+            "store": "Antalya Narencıye Süper",
             "packPrice": 109.95
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "peppers": {
       "unit": "kg",
@@ -2303,15 +2303,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "apples": {
       "unit": "kg",
       "all": {
         "min": 35,
         "p25": 59,
-        "median": 59.95,
-        "p75": 69.9,
+        "median": 69,
+        "p75": 69.93,
         "max": 99.95,
         "n": 19
       },
@@ -2370,8 +2370,8 @@
         },
         "carrefour": {
           "min": 49.95,
-          "p25": 57.45,
-          "median": 64.95,
+          "p25": 64.95,
+          "median": 69.95,
           "p75": 77.45,
           "max": 99.95,
           "n": 4,
@@ -2395,7 +2395,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "bananas": {
       "unit": "kg",
@@ -2487,7 +2487,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "oranges": {
       "unit": "kg",
@@ -2579,7 +2579,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "water": {
       "unit": "l",
@@ -2671,7 +2671,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "toilet_paper": {
       "unit": "pcs",
@@ -2763,7 +2763,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "laundry": {
       "unit": "kg",
@@ -2815,19 +2815,6 @@
             "packPrice": 349
           }
         },
-        "carrefour": {
-          "min": 46.66,
-          "p25": 66.24,
-          "median": 85.82,
-          "p75": 105.41,
-          "max": 124.99,
-          "n": 2,
-          "example": {
-            "title": "Omo Sık Yıkananlar Toz Çamaşır Deterjanı 7.5 Kg",
-            "store": "Antalya Sgk Çarşamba",
-            "packPrice": 349.95
-          }
-        },
         "bim": {
           "min": 44.33,
           "p25": 47,
@@ -2840,9 +2827,22 @@
             "store": "Gültekinmuratpaşaantalya",
             "packPrice": 399
           }
+        },
+        "carrefour": {
+          "min": 46.66,
+          "p25": 66.24,
+          "median": 85.82,
+          "p75": 105.41,
+          "max": 124.99,
+          "n": 2,
+          "example": {
+            "title": "Omo Sık Yıkananlar Toz Çamaşır Deterjanı 7.5 Kg",
+            "store": "Antalya Sgk Çarşamba",
+            "packPrice": 349.95
+          }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "dish_soap": {
       "unit": "l",
@@ -2934,7 +2934,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "shampoo": {
       "unit": "l",
@@ -2949,11 +2949,11 @@
       "chains": {
         "bim": {
           "min": 198,
-          "p25": 350,
-          "median": 410,
-          "p75": 528.57,
+          "p25": 248.22,
+          "median": 380,
+          "p75": 498.93,
           "max": 566.67,
-          "n": 5,
+          "n": 6,
           "example": {
             "title": "A Plus Şampuan 500 Ml",
             "store": "Gültekinmuratpaşaantalya",
@@ -2961,16 +2961,16 @@
           }
         },
         "migros": {
-          "min": 199.92,
-          "p25": 316.07,
-          "median": 399.9,
-          "p75": 563.37,
+          "min": 277.72,
+          "p25": 349.9,
+          "median": 413.22,
+          "p75": 606.62,
           "max": 687.38,
-          "n": 11,
+          "n": 10,
           "example": {
-            "title": "Migros 2si1 Arada Şampuan 600 Ml",
-            "store": "Doğu Garajı Tic Merkezi Ant M",
-            "packPrice": 119.95
+            "title": "Restorex Keratin & Argan Şampuan 900 Ml",
+            "store": "Recep Peker Antalya Mm Migros",
+            "packPrice": 249.95
           }
         },
         "a101": {
@@ -3013,15 +3013,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     },
     "diapers": {
       "unit": "pcs",
       "all": {
         "min": 1.98,
-        "p25": 4.35,
-        "median": 5.5,
-        "p75": 6.19,
+        "p25": 4.3,
+        "median": 5.48,
+        "p75": 6.14,
         "max": 14.92,
         "n": 24
       },
@@ -3041,11 +3041,11 @@
         },
         "carrefour": {
           "min": 4.37,
-          "p25": 5.72,
-          "median": 6.06,
-          "p75": 8,
+          "p25": 5.64,
+          "median": 5.95,
+          "p75": 6.16,
           "max": 14.92,
-          "n": 6,
+          "n": 5,
           "example": {
             "title": "Molfix Bebek Bezi Mini 80 Adet",
             "store": "Antalya Narencıye Süper",
@@ -3067,11 +3067,11 @@
         },
         "sok": {
           "min": 1.98,
-          "p25": 1.98,
-          "median": 1.98,
-          "p75": 1.98,
-          "max": 1.98,
-          "n": 1,
+          "p25": 1.99,
+          "median": 2,
+          "p75": 2.01,
+          "max": 2.02,
+          "n": 2,
           "example": {
             "title": "Molfix Bebek Bezi Yenidoğan 40 Adet",
             "store": "Muratpaşa Mevlana",
@@ -3105,7 +3105,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-19T16:59:26.458Z"
+      "fetched_at": "2026-12-20T08:02:00.969Z"
     }
   }
 }
