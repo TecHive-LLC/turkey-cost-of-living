@@ -5,7 +5,7 @@
   },
   "city": "samsun",
   "label": "Samsun (1 × 6 km)",
-  "fetched_at": "2026-12-21T09:02:49.709Z",
+  "fetched_at": "2026-12-22T09:05:51.018Z",
   "stores": {
     "bim": 10,
     "a101": 10,
@@ -18,38 +18,25 @@
     "bread": {
       "unit": "kg",
       "all": {
-        "min": 75,
-        "p25": 119.1,
-        "median": 206.56,
-        "p75": 262.38,
+        "min": 87.5,
+        "p25": 158.98,
+        "median": 249.75,
+        "p75": 263.03,
         "max": 299.29,
-        "n": 14
+        "n": 13
       },
       "chains": {
         "migros": {
           "min": 158.98,
-          "p25": 202.03,
-          "median": 249.75,
-          "p75": 269.02,
+          "p25": 187.31,
+          "median": 256.39,
+          "p75": 272.01,
           "max": 299.29,
-          "n": 7,
+          "n": 6,
           "example": {
             "title": "Baget Ekmek Sade 245 Gr 1 Adet",
             "store": "Duruşehir Mm Migros",
             "packPrice": 38.95
-          }
-        },
-        "a101": {
-          "min": 75,
-          "p25": 100.14,
-          "median": 125.28,
-          "p75": 150.42,
-          "max": 175.56,
-          "n": 2,
-          "example": {
-            "title": "Ekmek 1 Adet",
-            "store": "100 Yıl Bulvarı Ilkadım Samsun",
-            "packPrice": 15
           }
         },
         "sok": {
@@ -61,8 +48,21 @@
           "n": 3,
           "example": {
             "title": "Ekmek 1 Adet",
-            "store": "Samsun Kadıköy Mgz",
+            "store": "Samsun Ağabali",
             "packPrice": 17.5
+          }
+        },
+        "a101": {
+          "min": 244.44,
+          "p25": 244.44,
+          "median": 244.44,
+          "p75": 244.44,
+          "max": 244.44,
+          "n": 1,
+          "example": {
+            "title": "Uno Çok Tahıllı Ekmek 450 Gr",
+            "store": "Ulugazi Ilkadım Samsun",
+            "packPrice": 110
           }
         },
         "tarim_kredi": {
@@ -77,9 +77,22 @@
             "store": "Samsun Ilkadım Ağbali",
             "packPrice": 125
           }
+        },
+        "carrefour": {
+          "min": 254.63,
+          "p25": 254.63,
+          "median": 254.63,
+          "p75": 254.63,
+          "max": 254.63,
+          "n": 1,
+          "example": {
+            "title": "Untad Otantik Keten Tohumlu Çok Tahıllı Ekmek 540 Gr",
+            "store": "Samsun Gürbüz",
+            "packPrice": 137.5
+          }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "rice": {
       "unit": "kg",
@@ -171,45 +184,19 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "bulgur": {
       "unit": "kg",
       "all": {
         "min": 31.8,
-        "p25": 39.5,
-        "median": 55,
+        "p25": 39.23,
+        "median": 49.9,
         "p75": 68.22,
         "max": 94.95,
         "n": 31
       },
       "chains": {
-        "a101": {
-          "min": 31.8,
-          "p25": 39.5,
-          "median": 41.4,
-          "p75": 47.5,
-          "max": 69.5,
-          "n": 9,
-          "example": {
-            "title": "Torku Pilavlık Bulgur 2.5 Kg",
-            "store": "100 Yıl Bulvarı Ilkadım Samsun",
-            "packPrice": 79.5
-          }
-        },
-        "migros": {
-          "min": 33.99,
-          "p25": 58.96,
-          "median": 66.95,
-          "p75": 75.22,
-          "max": 94.95,
-          "n": 11,
-          "example": {
-            "title": "Migros Pilavlık Bulgur 5 Kg",
-            "store": "Cumhuriyet Meydanı Samsun M",
-            "packPrice": 169.95
-          }
-        },
         "bim": {
           "min": 34,
           "p25": 36,
@@ -236,17 +223,43 @@
             "packPrice": 38
           }
         },
-        "carrefour": {
-          "min": 38.95,
-          "p25": 57.45,
-          "median": 75.95,
-          "p75": 85.45,
-          "max": 94.95,
-          "n": 3,
+        "a101": {
+          "min": 31.8,
+          "p25": 38.13,
+          "median": 40.45,
+          "p75": 47.5,
+          "max": 69.5,
+          "n": 8,
           "example": {
-            "title": "Carrefour Pilavlık Bulgur 1 Kg",
+            "title": "Torku Pilavlık Bulgur 2.5 Kg",
+            "store": "100 Yıl Bulvarı Ilkadım Samsun",
+            "packPrice": 79.5
+          }
+        },
+        "migros": {
+          "min": 33.99,
+          "p25": 57.37,
+          "median": 66.95,
+          "p75": 75.22,
+          "max": 94.95,
+          "n": 11,
+          "example": {
+            "title": "Migros Pilavlık Bulgur 5 Kg",
+            "store": "Cumhuriyet Meydanı Samsun M",
+            "packPrice": 169.95
+          }
+        },
+        "carrefour": {
+          "min": 37.98,
+          "p25": 38.71,
+          "median": 57.45,
+          "p75": 80.7,
+          "max": 94.95,
+          "n": 4,
+          "example": {
+            "title": "Carrefour Pilavlık Bulgur 2.5 Kg",
             "store": "Samsun Gürbüz",
-            "packPrice": 38.95
+            "packPrice": 94.95
           }
         },
         "tarim_kredi": {
@@ -263,39 +276,39 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "pasta": {
       "unit": "kg",
       "all": {
-        "min": 37,
-        "p25": 42.25,
-        "median": 52,
+        "min": 36,
+        "p25": 42.13,
+        "median": 62.95,
         "p75": 83.9,
-        "max": 145.9,
-        "n": 27
+        "max": 218,
+        "n": 28
       },
       "chains": {
         "migros": {
-          "min": 41.5,
-          "p25": 55.42,
+          "min": 36,
+          "p25": 73.9,
           "median": 83.9,
-          "p75": 115.9,
-          "max": 145.9,
+          "p75": 106.78,
+          "max": 109.42,
           "n": 8,
           "example": {
             "title": "Migros Spagetti Makarna 500 Gr",
             "store": "Cumhuriyet Meydanı Samsun M",
-            "packPrice": 20.75
+            "packPrice": 18
           }
         },
         "bim": {
           "min": 37,
           "p25": 39.5,
-          "median": 46,
+          "median": 49,
           "p75": 49.5,
-          "max": 89,
-          "n": 8,
+          "max": 218,
+          "n": 9,
           "example": {
             "title": "Cardella Bukle Makarna 500 Gr",
             "store": "Yüzüncüyıl  Ilkadım  Samsun",
@@ -355,7 +368,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "flour": {
       "unit": "kg",
@@ -421,16 +434,16 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "lentils": {
       "unit": "kg",
       "all": {
         "min": 43.6,
         "p25": 64.61,
-        "median": 93.98,
-        "p75": 119.95,
-        "max": 269.95,
+        "median": 89.95,
+        "p75": 124.71,
+        "max": 269.84,
         "n": 24
       },
       "chains": {
@@ -460,19 +473,6 @@
             "packPrice": 69.5
           }
         },
-        "migros": {
-          "min": 89.95,
-          "p25": 117.45,
-          "median": 131.45,
-          "p75": 216.45,
-          "max": 269.95,
-          "n": 8,
-          "example": {
-            "title": "Migros Yerli Kırmızı Mercimek 1 Kg",
-            "store": "Cumhuriyet Meydanı Samsun M",
-            "packPrice": 89.95
-          }
-        },
         "tarim_kredi": {
           "min": 46,
           "p25": 46,
@@ -484,6 +484,19 @@
             "title": "TMO Kırmızı Mercimek 1 Kg",
             "store": "Samsun Market",
             "packPrice": 46
+          }
+        },
+        "migros": {
+          "min": 74.95,
+          "p25": 89.95,
+          "median": 156.45,
+          "p75": 216.45,
+          "max": 269.84,
+          "n": 8,
+          "example": {
+            "title": "Yayla Kırmızı Mercimek 1 Kg",
+            "store": "Cumhuriyet Meydanı Samsun M",
+            "packPrice": 74.95
           }
         },
         "carrefour": {
@@ -513,7 +526,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "chickpeas": {
       "unit": "kg",
@@ -555,8 +568,8 @@
         "migros": {
           "min": 57.99,
           "p25": 111.45,
-          "median": 134.95,
-          "p75": 171.2,
+          "median": 152.45,
+          "p75": 191.2,
           "max": 200.95,
           "n": 6,
           "example": {
@@ -605,30 +618,30 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "beans": {
       "unit": "kg",
       "all": {
-        "min": 69.5,
-        "p25": 89.48,
-        "median": 147.95,
-        "p75": 243.98,
-        "max": 262.95,
+        "min": 62,
+        "p25": 89,
+        "median": 99.95,
+        "p75": 204.31,
+        "max": 259,
         "n": 19
       },
       "chains": {
         "migros": {
-          "min": 89.95,
-          "p25": 124.2,
-          "median": 203.41,
-          "p75": 241.43,
-          "max": 262.95,
-          "n": 6,
+          "min": 99.95,
+          "p25": 179.95,
+          "median": 196.95,
+          "p75": 209.87,
+          "max": 251.95,
+          "n": 5,
           "example": {
-            "title": "Migros Dermason Kuru Fasulye 1 Kg",
+            "title": "Migros İri Dermason Fasulye 1 Kg",
             "store": "Cumhuriyet Meydanı Samsun M",
-            "packPrice": 89.95
+            "packPrice": 99.95
           }
         },
         "bim": {
@@ -644,12 +657,25 @@
             "packPrice": 89
           }
         },
+        "tarim_kredi": {
+          "min": 62,
+          "p25": 62,
+          "median": 62,
+          "p75": 62,
+          "max": 62,
+          "n": 1,
+          "example": {
+            "title": "TMO Kuru Fasulye 1 Kg",
+            "store": "Samsun Ilyasköy Market",
+            "packPrice": 62
+          }
+        },
         "carrefour": {
           "min": 69.95,
-          "p25": 89.95,
-          "median": 99.95,
-          "p75": 147.95,
-          "max": 249.95,
+          "p25": 85,
+          "median": 89.95,
+          "p75": 99.95,
+          "max": 110,
           "n": 5,
           "example": {
             "title": "Carrefour Kuru Fasulye 1 Kg",
@@ -684,7 +710,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "milk": {
       "unit": "l",
@@ -692,17 +718,17 @@
         "min": 35,
         "p25": 58.5,
         "median": 72.95,
-        "p75": 80.84,
-        "max": 127.95,
-        "n": 24
+        "p75": 80.95,
+        "max": 125,
+        "n": 23
       },
       "chains": {
         "migros": {
           "min": 58.9,
           "p25": 74.11,
-          "median": 80.22,
+          "median": 82.73,
           "p75": 99.95,
-          "max": 107.5,
+          "max": 125,
           "n": 8,
           "example": {
             "title": "Migros Uht Yağlı Süt 1 Lt",
@@ -712,11 +738,11 @@
         },
         "carrefour": {
           "min": 58.9,
-          "p25": 69.2,
+          "p25": 67.95,
           "median": 72.95,
-          "p75": 78.2,
-          "max": 127.95,
-          "n": 6,
+          "p75": 72.95,
+          "max": 79.95,
+          "n": 5,
           "example": {
             "title": "Carrefour Yağlı Süt 1 Lt",
             "store": "Samsun Gürbüz",
@@ -763,26 +789,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "yogurt": {
       "unit": "kg",
       "all": {
         "min": 43,
-        "p25": 69.66,
-        "median": 106,
-        "p75": 155.9,
-        "max": 314.88,
-        "n": 18
+        "p25": 65.41,
+        "median": 89.48,
+        "p75": 116.4,
+        "max": 199.9,
+        "n": 14
       },
       "chains": {
         "migros": {
           "min": 119.87,
-          "p25": 146.6,
-          "median": 159,
-          "p75": 203.57,
-          "max": 314.88,
-          "n": 5,
+          "p25": 139.88,
+          "median": 159.89,
+          "p75": 179.89,
+          "max": 199.9,
+          "n": 2,
           "example": {
             "title": "İçim Laktozsuz Yoğurt 750 Gr",
             "store": "Mjet Samsun Gazi",
@@ -815,30 +841,17 @@
             "packPrice": 97.5
           }
         },
-        "carrefour": {
-          "min": 66.65,
-          "p25": 128.71,
-          "median": 190.77,
-          "p75": 252.82,
-          "max": 314.88,
-          "n": 2,
-          "example": {
-            "title": "Yörüksüt Yarım Yağlı Yoğurt 3 Kg",
-            "store": "Samsun Gürbüz",
-            "packPrice": 199.95
-          }
-        },
         "tarim_kredi": {
-          "min": 51.33,
-          "p25": 84.25,
-          "median": 117.17,
-          "p75": 150.08,
+          "min": 61.67,
+          "p25": 92,
+          "median": 122.34,
+          "p75": 152.67,
           "max": 183,
           "n": 2,
           "example": {
             "title": "Tarım Kredi Yarım Yağlı Yoğurt 3 Kg",
-            "store": "Samsun Ilkadım Gündoğan",
-            "packPrice": 154
+            "store": "Samsun Ilkadım Ağbali",
+            "packPrice": 185
           }
         },
         "bim": {
@@ -853,9 +866,22 @@
             "store": "Yüzüncüyıl  Ilkadım  Samsun",
             "packPrice": 129
           }
+        },
+        "carrefour": {
+          "min": 66.65,
+          "p25": 66.65,
+          "median": 66.65,
+          "p75": 66.65,
+          "max": 66.65,
+          "n": 1,
+          "example": {
+            "title": "Yörüksüt Yarım Yağlı Yoğurt 3 Kg",
+            "store": "Samsun Gürbüz",
+            "packPrice": 199.95
+          }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "white_cheese": {
       "unit": "kg",
@@ -870,11 +896,11 @@
       "chains": {
         "a101": {
           "min": 219.5,
-          "p25": 303.21,
-          "median": 362.99,
-          "p75": 424.11,
+          "p25": 299,
+          "median": 332.22,
+          "p75": 421.43,
           "max": 685,
-          "n": 14,
+          "n": 13,
           "example": {
             "title": "Kaanlar Az Yağlı Beyaz Peynir 1 Kg",
             "store": "Gebi Cad Ilkadım Samsun",
@@ -896,11 +922,11 @@
         },
         "bim": {
           "min": 199,
-          "p25": 318.67,
-          "median": 369,
-          "p75": 410,
+          "p25": 322.06,
+          "median": 371.11,
+          "p75": 416.75,
           "max": 525,
-          "n": 5,
+          "n": 6,
           "example": {
             "title": "Aknaz Az Yağlı Beyaz Peynir 1 Kg",
             "store": "Yüzüncüyıl  Ilkadım  Samsun",
@@ -921,17 +947,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "kashar": {
       "unit": "kg",
       "all": {
         "min": 427.14,
-        "p25": 514.29,
-        "median": 555.56,
-        "p75": 720,
-        "max": 1090,
-        "n": 21
+        "p25": 514.65,
+        "median": 598.57,
+        "p75": 682.25,
+        "max": 822.5,
+        "n": 19
       },
       "chains": {
         "bim": {
@@ -960,19 +986,6 @@
             "packPrice": 329.9
           }
         },
-        "a101": {
-          "min": 495,
-          "p25": 514.29,
-          "median": 520,
-          "p75": 530,
-          "max": 555.56,
-          "n": 5,
-          "example": {
-            "title": "Tarabya Kaşar Peyniri 1 Kg",
-            "store": "Gebi Cad Ilkadım Samsun",
-            "packPrice": 495
-          }
-        },
         "sok": {
           "min": 720,
           "p25": 720,
@@ -986,162 +999,175 @@
             "packPrice": 360
           }
         },
-        "migros": {
-          "min": 674.75,
-          "p25": 799.75,
-          "median": 893.17,
-          "p75": 995,
-          "max": 1090,
+        "a101": {
+          "min": 495,
+          "p25": 514.29,
+          "median": 530,
+          "p75": 555.56,
+          "max": 612.5,
           "n": 5,
           "example": {
-            "title": "Migros Ekstra Tam Yağlı Taze Kaşar Peyniri 400 Gr",
+            "title": "Tarabya Kaşar Peyniri 1 Kg",
+            "store": "Gebi Cad Ilkadım Samsun",
+            "packPrice": 495
+          }
+        },
+        "migros": {
+          "min": 665,
+          "p25": 672.31,
+          "median": 737.25,
+          "p75": 805.44,
+          "max": 822.5,
+          "n": 4,
+          "example": {
+            "title": "Torku Tam Yağlı Taze Kaşar Peyniri 600 Gr",
             "store": "Cumhuriyet Meydanı Samsun M",
-            "packPrice": 269.9
+            "packPrice": 399
           }
         },
         "tarim_kredi": {
-          "min": 509,
-          "p25": 512,
-          "median": 515,
-          "p75": 526.25,
+          "min": 515,
+          "p25": 520.63,
+          "median": 526.25,
+          "p75": 531.88,
           "max": 537.5,
-          "n": 3,
+          "n": 2,
           "example": {
-            "title": "Tarsüt Kaşar Peyniri 1 Kg",
-            "store": "Samsun Ilkadım Ağbali",
-            "packPrice": 509
+            "title": "Onur Kaşar Peyniri 600 Gr",
+            "store": "Samsun Market",
+            "packPrice": 309
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "butter": {
       "unit": "kg",
       "all": {
         "min": 469,
-        "p25": 679.8,
-        "median": 824.75,
-        "p75": 969.75,
-        "max": 1279.6,
-        "n": 29
+        "p25": 719.8,
+        "median": 889.95,
+        "p75": 1187,
+        "max": 1428.29,
+        "n": 27
       },
       "chains": {
         "carrefour": {
-          "min": 549.9,
-          "p25": 679.8,
-          "median": 719.6,
-          "p75": 799.95,
+          "min": 679.8,
+          "p25": 719.6,
+          "median": 799.95,
+          "p75": 889.95,
           "max": 1279.6,
           "n": 5,
           "example": {
-            "title": "Carrefour Tereyağı 1 Kg",
+            "title": "Carrefour Tereyağı 500 Gr",
             "store": "Samsun Gürbüz",
-            "packPrice": 549.9
+            "packPrice": 339.9
           }
         },
         "tarim_kredi": {
-          "min": 478,
-          "p25": 586,
-          "median": 694,
-          "p75": 802,
-          "max": 910,
-          "n": 2,
+          "min": 558,
+          "p25": 558,
+          "median": 558,
+          "p75": 558,
+          "max": 558,
+          "n": 1,
           "example": {
             "title": "Tarsüt Tereyağı 500 Gr",
             "store": "Samsun Ilkadım Ağbali",
-            "packPrice": 239
+            "packPrice": 279
           }
         },
         "migros": {
-          "min": 824.75,
-          "p25": 903.45,
-          "median": 1039.6,
-          "p75": 1244.75,
-          "max": 1279.2,
-          "n": 11,
+          "min": 835,
+          "p25": 954.24,
+          "median": 1139.47,
+          "p75": 1275.38,
+          "max": 1428.29,
+          "n": 14,
           "example": {
-            "title": "Polonezköy Tereyağı 400 Gr",
-            "store": "Cumhuriyet Meydanı Samsun M",
-            "packPrice": 329.9
+            "title": "Sek Tereyağı 1 Kg",
+            "store": "Bulvar Samsun M Migros",
+            "packPrice": 835
           }
         },
         "sok": {
-          "min": 469,
-          "p25": 521,
+          "min": 478,
+          "p25": 607,
           "median": 685,
-          "p75": 771.75,
-          "max": 890,
-          "n": 6,
+          "p75": 737.25,
+          "max": 789,
+          "n": 4,
           "example": {
-            "title": "Mis Tereyağı 1 Kg",
+            "title": "Mis Tereyağı 500 Gr",
             "store": "Samsun Reşadiye Mahallesi",
-            "packPrice": 469
-          }
-        },
-        "a101": {
-          "min": 469,
-          "p25": 633.5,
-          "median": 798,
-          "p75": 849,
-          "max": 900,
-          "n": 3,
-          "example": {
-            "title": "Milkten Tereyağı 1 Kg",
-            "store": "Kale Ilkadım  Samsun",
-            "packPrice": 469
+            "packPrice": 239
           }
         },
         "bim": {
           "min": 598.57,
-          "p25": 648.43,
-          "median": 698.29,
-          "p75": 748.14,
-          "max": 798,
-          "n": 2,
+          "p25": 598.57,
+          "median": 598.57,
+          "p75": 598.57,
+          "max": 598.57,
+          "n": 1,
           "example": {
             "title": "Yörsan Tereyağı 700 Gr",
             "store": "Yüzüncüyıl  Ilkadım  Samsun",
             "packPrice": 419
           }
+        },
+        "a101": {
+          "min": 469,
+          "p25": 576.75,
+          "median": 684.5,
+          "p75": 792.25,
+          "max": 900,
+          "n": 2,
+          "example": {
+            "title": "Milkten Tereyağı 1 Kg",
+            "store": "Kale Ilkadım  Samsun",
+            "packPrice": 469
+          }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "eggs": {
       "unit": "pcs",
       "all": {
-        "min": 4.3,
-        "p25": 5.67,
-        "median": 7,
-        "p75": 8.99,
-        "max": 12.65,
-        "n": 13
+        "min": 4.63,
+        "p25": 6.5,
+        "median": 7.27,
+        "p75": 9.63,
+        "max": 12.99,
+        "n": 15
       },
       "chains": {
         "a101": {
-          "min": 4.3,
-          "p25": 4.97,
-          "median": 5.65,
-          "p75": 6.33,
-          "max": 7,
-          "n": 2,
+          "min": 5.97,
+          "p25": 6.49,
+          "median": 7,
+          "p75": 8.38,
+          "max": 9.75,
+          "n": 3,
           "example": {
             "title": "Yumurta M Boy 53-62 Gr 30 Adet",
-            "store": "Ulugazi Ilkadım Samsun",
-            "packPrice": 129
+            "store": "100 Yıl Bulvarı Ilkadım Samsun",
+            "packPrice": 179
           }
         },
         "bim": {
-          "min": 7,
-          "p25": 7.23,
-          "median": 7.45,
-          "p75": 7.68,
-          "max": 7.9,
+          "min": 7.27,
+          "p25": 7.83,
+          "median": 8.39,
+          "p75": 8.94,
+          "max": 9.5,
           "n": 2,
           "example": {
             "title": "Bili Bili Yumurta 15 Adet",
             "store": "Yüzüncüyıl  Ilkadım  Samsun",
-            "packPrice": 105
+            "packPrice": 109
           }
         },
         "carrefour": {
@@ -1159,28 +1185,28 @@
         },
         "migros": {
           "min": 6,
-          "p25": 6.75,
-          "median": 7.5,
-          "p75": 8.24,
-          "max": 8.99,
-          "n": 2,
+          "p25": 7.5,
+          "median": 8.99,
+          "p75": 10.99,
+          "max": 12.99,
+          "n": 3,
           "example": {
             "title": "Keskinoğlu Yumurta 53-62 Gr 30 Adet",
-            "store": "Bulvar Samsun M Migros",
+            "store": "Cumhuriyet Meydanı Samsun M",
             "packPrice": 179.95
           }
         },
         "tarim_kredi": {
-          "min": 4.97,
-          "p25": 5.32,
-          "median": 5.67,
-          "p75": 8.24,
+          "min": 5.97,
+          "p25": 6.49,
+          "median": 7,
+          "p75": 8.9,
           "max": 10.8,
           "n": 3,
           "example": {
             "title": "Kozlu Yumurta Beyaz M Boy 30 Adet",
             "store": "Samsun Ilkadım Ağbali",
-            "packPrice": 149
+            "packPrice": 179
           }
         },
         "sok": {
@@ -1197,14 +1223,14 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "chicken": {
       "unit": "kg",
       "all": {
         "min": 79,
-        "p25": 111.74,
-        "median": 132.23,
+        "p25": 114.2,
+        "median": 135,
         "p75": 146.21,
         "max": 349,
         "n": 18
@@ -1212,8 +1238,8 @@
       "chains": {
         "bim": {
           "min": 79,
-          "p25": 86,
-          "median": 122,
+          "p25": 97.5,
+          "median": 145,
           "p75": 185,
           "max": 349,
           "n": 6,
@@ -1224,16 +1250,16 @@
           }
         },
         "a101": {
-          "min": 109,
-          "p25": 119.25,
+          "min": 129.5,
+          "p25": 129.5,
           "median": 129.5,
-          "p75": 129.5,
-          "max": 129.5,
+          "p75": 132.25,
+          "max": 135,
           "n": 3,
           "example": {
-            "title": "Mudurnu Poşetli Bütün Piliç 1 Kg",
-            "store": "Gebi Cad Ilkadım Samsun",
-            "packPrice": 109
+            "title": "Gedik Piliç Bütün Poşet 1 Kg",
+            "store": "Ulugazi Ilkadım Samsun",
+            "packPrice": 129.5
           }
         },
         "sok": {
@@ -1250,21 +1276,21 @@
           }
         },
         "migros": {
-          "min": 119.95,
-          "p25": 131.2,
-          "median": 142.45,
+          "min": 89.95,
+          "p25": 104.95,
+          "median": 129.95,
           "p75": 152.45,
           "max": 159.95,
           "n": 4,
           "example": {
-            "title": "Banvit Fırınlık İri Piliç 1 Kg",
+            "title": "Uzman Kasap Poşetli Bütün Piliç 1 Kg",
             "store": "Cumhuriyet Meydanı Samsun M",
-            "packPrice": 119.95
+            "packPrice": 89.95
           }
         },
         "tarim_kredi": {
-          "min": 129,
-          "p25": 132,
+          "min": 89.9,
+          "p25": 112.45,
           "median": 135,
           "p75": 135,
           "max": 135,
@@ -1272,24 +1298,24 @@
           "example": {
             "title": "Bakpiliç Donuk Poşetli Bütün Piliç 1 Kg",
             "store": "Samsun Ilkadım Ağbali",
-            "packPrice": 129
+            "packPrice": 89.9
           }
         },
         "carrefour": {
-          "min": 94.95,
-          "p25": 94.95,
-          "median": 94.95,
-          "p75": 94.95,
-          "max": 94.95,
+          "min": 126.95,
+          "p25": 126.95,
+          "median": 126.95,
+          "p75": 126.95,
+          "max": 126.95,
           "n": 1,
           "example": {
             "title": "Erpiliç Poşetli Bütün Piliç 1 Kg",
             "store": "Samsun Gürbüz",
-            "packPrice": 94.95
+            "packPrice": 126.95
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "beef_mince": {
       "unit": "kg",
@@ -1297,17 +1323,17 @@
         "min": 587.5,
         "p25": 641.5,
         "median": 649,
-        "p75": 697.5,
+        "p75": 825,
         "max": 825,
         "n": 11
       },
       "chains": {
         "a101": {
           "min": 645,
-          "p25": 658.13,
-          "median": 671.25,
-          "p75": 684.38,
-          "max": 697.5,
+          "p25": 690,
+          "median": 735,
+          "p75": 780,
+          "max": 825,
           "n": 2,
           "example": {
             "title": "Ettat Dondurulmuş Dana Kıyma 1 Kg",
@@ -1329,16 +1355,16 @@
           }
         },
         "migros": {
-          "min": 697.5,
-          "p25": 697.5,
-          "median": 697.5,
-          "p75": 697.5,
-          "max": 697.5,
+          "min": 660,
+          "p25": 660,
+          "median": 660,
+          "p75": 660,
+          "max": 660,
           "n": 1,
           "example": {
             "title": "Uzman Kasap Dana Kıyma 400 Gr",
             "store": "Cumhuriyet Meydanı Samsun M",
-            "packPrice": 279
+            "packPrice": 264
           }
         },
         "tarim_kredi": {
@@ -1358,8 +1384,8 @@
           "min": 638,
           "p25": 643.25,
           "median": 647,
-          "p75": 661.13,
-          "max": 697.5,
+          "p75": 693,
+          "max": 825,
           "n": 4,
           "example": {
             "title": "Bonfilet Dondurulmuş Dana Kuzu Kıyma 500 Gr",
@@ -1368,43 +1394,30 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "sunflower_oil": {
       "unit": "l",
       "all": {
         "min": 85.8,
-        "p25": 93.99,
-        "median": 109.5,
-        "p75": 144.95,
+        "p25": 95.35,
+        "median": 117.24,
+        "p75": 148.71,
         "max": 253.27,
-        "n": 29
+        "n": 28
       },
       "chains": {
         "carrefour": {
           "min": 93.99,
-          "p25": 118.16,
-          "median": 119.37,
-          "p75": 138.71,
+          "p25": 117.97,
+          "median": 118.74,
+          "p75": 144.95,
           "max": 253.27,
-          "n": 6,
+          "n": 5,
           "example": {
             "title": "Orkide Ayçiçek Yağı Pet 5 Lt",
             "store": "Samsun Gürbüz",
             "packPrice": 469.95
-          }
-        },
-        "bim": {
-          "min": 85.8,
-          "p25": 89,
-          "median": 89.8,
-          "p75": 89.8,
-          "max": 109.5,
-          "n": 5,
-          "example": {
-            "title": "Turna Ayçiçek Yağı Pet Şişe 5 Lt",
-            "store": "Yüzüncüyıl  Ilkadım  Samsun",
-            "packPrice": 429
           }
         },
         "sok": {
@@ -1421,16 +1434,29 @@
           }
         },
         "migros": {
-          "min": 99.99,
-          "p25": 128.47,
+          "min": 117.97,
+          "p25": 129.99,
           "median": 167.48,
           "p75": 201.21,
           "max": 253.27,
           "n": 6,
           "example": {
-            "title": "Yudum Ayçiçek Yağı Köşeli Pet 5 Lt",
-            "store": "Cumhuriyet Meydanı Samsun M",
-            "packPrice": 499.95
+            "title": "Migros Ayçiçek Yağı 2 Lt",
+            "store": "Mjet Samsun 56lar",
+            "packPrice": 235.95
+          }
+        },
+        "bim": {
+          "min": 85.8,
+          "p25": 89,
+          "median": 89.8,
+          "p75": 97.8,
+          "max": 109.5,
+          "n": 5,
+          "example": {
+            "title": "Turna Ayçiçek Yağı Pet Şişe 5 Lt",
+            "store": "Yüzüncüyıl  Ilkadım  Samsun",
+            "packPrice": 429
           }
         },
         "a101": {
@@ -1448,9 +1474,9 @@
         },
         "tarim_kredi": {
           "min": 89.8,
-          "p25": 98.53,
-          "median": 107.25,
-          "p75": 115.63,
+          "p25": 103.15,
+          "median": 116.5,
+          "p75": 120.25,
           "max": 124,
           "n": 3,
           "example": {
@@ -1460,15 +1486,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "olive_oil": {
       "unit": "l",
       "all": {
         "min": 179.8,
-        "p25": 232.98,
-        "median": 265,
-        "p75": 367.48,
+        "p25": 232.99,
+        "median": 299.5,
+        "p75": 374.98,
         "max": 749.97,
         "n": 27
       },
@@ -1500,16 +1526,16 @@
           }
         },
         "migros": {
-          "min": 199.8,
-          "p25": 267.48,
-          "median": 389.97,
+          "min": 232.98,
+          "p25": 334.36,
+          "median": 394.97,
           "p75": 417.47,
           "max": 749.97,
           "n": 10,
           "example": {
-            "title": "Migros Naturel Sızma Zeytinyağı 5 Lt",
+            "title": "Migros Riviera Zeytinyağı 2 Lt",
             "store": "Cumhuriyet Meydanı Samsun M",
-            "packPrice": 999
+            "packPrice": 465.95
           }
         },
         "a101": {
@@ -1521,7 +1547,7 @@
           "n": 3,
           "example": {
             "title": "Komili Riviera Zeytinyağı 3 Lt",
-            "store": "Gebi Cad Ilkadım Samsun",
+            "store": "Hürriyet Ilkadım Samsun",
             "packPrice": 699
           }
         },
@@ -1552,14 +1578,14 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "sugar": {
       "unit": "kg",
       "all": {
         "min": 45,
         "p25": 49.9,
-        "median": 54.95,
+        "median": 54.99,
         "p75": 58.97,
         "max": 65,
         "n": 31
@@ -1619,8 +1645,8 @@
         },
         "migros": {
           "min": 49.99,
-          "p25": 54.24,
-          "median": 56.49,
+          "p25": 54.99,
+          "median": 57.99,
           "p75": 62.48,
           "max": 64.95,
           "n": 10,
@@ -1644,29 +1670,42 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "salt": {
       "unit": "kg",
       "all": {
-        "min": 58.63,
-        "p25": 131.4,
-        "median": 171.85,
-        "p75": 324.4,
-        "max": 387.8,
-        "n": 14
+        "min": 42.63,
+        "p25": 108.41,
+        "median": 137.9,
+        "p75": 214.84,
+        "max": 338.25,
+        "n": 16
       },
       "chains": {
         "migros": {
-          "min": 58.63,
-          "p25": 144.9,
-          "median": 197.8,
-          "p75": 324.4,
-          "max": 387.8,
-          "n": 10,
+          "min": 42.63,
+          "p25": 94.27,
+          "median": 159.9,
+          "p75": 217.88,
+          "max": 325.9,
+          "n": 11,
           "example": {
-            "title": "Billur Tuz Rafine İyotlu Sofra Tuzu 1.5 Kg",
-            "store": "Cumhuriyet Meydanı Samsun M",
+            "title": "Salina İyotlu Sofra Tuzu 1.5 Kg",
+            "store": "Duruşehir Mm Migros",
+            "packPrice": 63.95
+          }
+        },
+        "carrefour": {
+          "min": 58.63,
+          "p25": 97.27,
+          "median": 135.9,
+          "p75": 237.08,
+          "max": 338.25,
+          "n": 3,
+          "example": {
+            "title": "Billur İyotlu Sofra Tuzu 1.5 Kg",
+            "store": "Samsun Gürbüz",
             "packPrice": 87.95
           }
         },
@@ -1695,71 +1734,45 @@
             "store": "Samsun Reşadiye Mahallesi",
             "packPrice": 62.5
           }
-        },
-        "carrefour": {
-          "min": 135.9,
-          "p25": 186.49,
-          "median": 237.08,
-          "p75": 287.66,
-          "max": 338.25,
-          "n": 2,
-          "example": {
-            "title": "Billur Tuz İyotlu Sofra Tuzu Pet 500 Gr",
-            "store": "Samsun Gürbüz",
-            "packPrice": 67.95
-          }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "tea": {
       "unit": "kg",
       "all": {
-        "min": 349,
-        "p25": 399.95,
-        "median": 1249.88,
-        "p75": 1249.88,
+        "min": 429.95,
+        "p25": 1799.88,
+        "median": 1799.88,
+        "p75": 1995,
         "max": 1999.75,
-        "n": 13
+        "n": 9
       },
       "chains": {
         "migros": {
-          "min": 399.95,
-          "p25": 1089.9,
-          "median": 1249.88,
-          "p75": 1437.35,
+          "min": 429.95,
+          "p25": 1799.88,
+          "median": 1799.88,
+          "p75": 1899.82,
           "max": 1999.75,
-          "n": 8,
+          "n": 7,
           "example": {
-            "title": "Ofçay Hazine Dökme Çay 1 Kg",
+            "title": "Lipton Earl Grey Dökme Çay 1 Kg",
             "store": "Cumhuriyet Meydanı Samsun M",
-            "packPrice": 399.95
+            "packPrice": 429.95
           }
         },
         "carrefour": {
-          "min": 389.95,
-          "p25": 444.95,
-          "median": 499.95,
-          "p75": 554.95,
+          "min": 609.95,
+          "p25": 609.95,
+          "median": 609.95,
+          "p75": 609.95,
           "max": 609.95,
-          "n": 2,
+          "n": 1,
           "example": {
-            "title": "Ofçay Tiryaki Dökme Çay 1 Kg",
+            "title": "Lipton Earl Grey Dökme Çay 1 Kg",
             "store": "Samsun Gürbüz",
-            "packPrice": 389.95
-          }
-        },
-        "bim": {
-          "min": 349,
-          "p25": 356.5,
-          "median": 364,
-          "p75": 371.5,
-          "max": 379,
-          "n": 2,
-          "example": {
-            "title": "Ofçay Tiryaki Dökme Çay 1 Kg",
-            "store": "Yüzüncüyıl  Ilkadım  Samsun",
-            "packPrice": 349
+            "packPrice": 609.95
           }
         },
         "sok": {
@@ -1776,26 +1789,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "tomato_paste": {
       "unit": "kg",
       "all": {
         "min": 59.64,
-        "p25": 84.22,
-        "median": 112.61,
-        "p75": 145.42,
+        "p25": 84,
+        "median": 108.48,
+        "p75": 143.17,
         "max": 267.77,
-        "n": 33
+        "n": 32
       },
       "chains": {
         "migros": {
           "min": 83.07,
-          "p25": 113.41,
-          "median": 136.94,
-          "p75": 168.46,
+          "p25": 108.12,
+          "median": 123.44,
+          "p75": 167.21,
           "max": 235,
-          "n": 15,
+          "n": 14,
           "example": {
             "title": "Migros Domates Salçası 830 Gr",
             "store": "Cumhuriyet Meydanı Samsun M",
@@ -1855,7 +1868,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "olives": {
       "unit": "kg",
@@ -1947,43 +1960,30 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "tomatoes": {
       "unit": "kg",
       "all": {
         "min": 75.9,
-        "p25": 89,
-        "median": 94.25,
-        "p75": 125.93,
+        "p25": 89.38,
+        "median": 99,
+        "p75": 113.69,
         "max": 171.8,
         "n": 12
       },
       "chains": {
-        "bim": {
-          "min": 89,
-          "p25": 89,
-          "median": 89,
-          "p75": 94,
-          "max": 99,
-          "n": 3,
+        "migros": {
+          "min": 75.9,
+          "p25": 75.9,
+          "median": 75.9,
+          "p75": 75.9,
+          "max": 75.9,
+          "n": 1,
           "example": {
             "title": "Domates 1 Kg",
-            "store": "Yüzüncüyıl  Ilkadım  Samsun",
-            "packPrice": 89
-          }
-        },
-        "carrefour": {
-          "min": 124.9,
-          "p25": 126.16,
-          "median": 127.43,
-          "p75": 128.69,
-          "max": 129.95,
-          "n": 2,
-          "example": {
-            "title": "Domates Pembe 1 Kg",
-            "store": "Samsun Gürbüz",
-            "packPrice": 124.9
+            "store": "Mjet Samsun 56lar",
+            "packPrice": 75.9
           }
         },
         "sok": {
@@ -1999,30 +1999,17 @@
             "packPrice": 89
           }
         },
-        "migros": {
-          "min": 75.9,
-          "p25": 75.9,
-          "median": 75.9,
-          "p75": 75.9,
-          "max": 75.9,
-          "n": 1,
-          "example": {
-            "title": "Domates 1 Kg",
-            "store": "Mjet Samsun 56lar",
-            "packPrice": 75.9
-          }
-        },
         "tarim_kredi": {
-          "min": 79,
-          "p25": 79,
-          "median": 79,
-          "p75": 79,
-          "max": 79,
+          "min": 89,
+          "p25": 89,
+          "median": 89,
+          "p75": 89,
+          "max": 89,
           "n": 1,
           "example": {
             "title": "Domates 1 Kg",
             "store": "Samsun Ilkadım Ağbali",
-            "packPrice": 79
+            "packPrice": 89
           }
         },
         "a101": {
@@ -2034,37 +2021,50 @@
           "n": 2,
           "example": {
             "title": "Domates 1 Kg",
-            "store": "Gebi Cad Ilkadım Samsun",
+            "store": "Osmaniye Ilkadım Samsun",
             "packPrice": 89.5
+          }
+        },
+        "bim": {
+          "min": 99,
+          "p25": 99,
+          "median": 99,
+          "p75": 99,
+          "max": 99,
+          "n": 3,
+          "example": {
+            "title": "Domates 1 Kg",
+            "store": "Yüzüncüyıl  Ilkadım  Samsun",
+            "packPrice": 99
+          }
+        },
+        "carrefour": {
+          "min": 109.95,
+          "p25": 113.69,
+          "median": 117.43,
+          "p75": 121.16,
+          "max": 124.9,
+          "n": 2,
+          "example": {
+            "title": "Salkım Domates 1 Kg",
+            "store": "Samsun Gürbüz",
+            "packPrice": 109.95
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "potatoes": {
       "unit": "kg",
       "all": {
-        "min": 27.5,
-        "p25": 32.75,
-        "median": 34.75,
-        "p75": 35.23,
-        "max": 35.9,
+        "min": 34.5,
+        "p25": 38.25,
+        "median": 39.5,
+        "p75": 39.6,
+        "max": 39.9,
         "n": 4
       },
       "chains": {
-        "sok": {
-          "min": 27.5,
-          "p25": 27.5,
-          "median": 27.5,
-          "p75": 27.5,
-          "max": 27.5,
-          "n": 1,
-          "example": {
-            "title": "Patates 1 Kg",
-            "store": "Samsun Reşadiye Mahallesi",
-            "packPrice": 27.5
-          }
-        },
         "tarim_kredi": {
           "min": 34.5,
           "p25": 34.5,
@@ -2079,33 +2079,46 @@
           }
         },
         "bim": {
-          "min": 35,
-          "p25": 35,
-          "median": 35,
-          "p75": 35,
-          "max": 35,
+          "min": 39.5,
+          "p25": 39.5,
+          "median": 39.5,
+          "p75": 39.5,
+          "max": 39.5,
           "n": 1,
           "example": {
             "title": "Patates 1 Kg",
             "store": "Yüzüncüyıl  Ilkadım  Samsun",
-            "packPrice": 35
+            "packPrice": 39.5
+          }
+        },
+        "sok": {
+          "min": 39.5,
+          "p25": 39.5,
+          "median": 39.5,
+          "p75": 39.5,
+          "max": 39.5,
+          "n": 1,
+          "example": {
+            "title": "Patates 1 Kg",
+            "store": "Samsun Kökçüoğlu",
+            "packPrice": 39.5
           }
         },
         "a101": {
-          "min": 35.9,
-          "p25": 35.9,
-          "median": 35.9,
-          "p75": 35.9,
-          "max": 35.9,
+          "min": 39.9,
+          "p25": 39.9,
+          "median": 39.9,
+          "p75": 39.9,
+          "max": 39.9,
           "n": 1,
           "example": {
             "title": "Patates 1 Kg",
             "store": "Gebi Cad Ilkadım Samsun",
-            "packPrice": 35.9
+            "packPrice": 39.9
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "onions": {
       "unit": "kg",
@@ -2113,8 +2126,8 @@
         "min": 29.5,
         "p25": 35.5,
         "median": 38.5,
-        "p75": 40.11,
-        "max": 41.95,
+        "p75": 40.75,
+        "max": 44.5,
         "n": 4
       },
       "chains": {
@@ -2158,56 +2171,43 @@
           }
         },
         "carrefour": {
-          "min": 41.95,
-          "p25": 41.95,
-          "median": 41.95,
-          "p75": 41.95,
-          "max": 41.95,
+          "min": 44.5,
+          "p25": 44.5,
+          "median": 44.5,
+          "p75": 44.5,
+          "max": 44.5,
           "n": 1,
           "example": {
             "title": "Kuru Soğan Dökme 1 Kg",
             "store": "Samsun Gürbüz",
-            "packPrice": 41.95
+            "packPrice": 44.5
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "cucumbers": {
       "unit": "kg",
       "all": {
-        "min": 119,
+        "min": 99,
         "p25": 119,
-        "median": 119.5,
-        "p75": 159.48,
+        "median": 119.25,
+        "p75": 156.63,
         "max": 199,
-        "n": 7
+        "n": 6
       },
       "chains": {
-        "carrefour": {
-          "min": 149.95,
-          "p25": 149.95,
-          "median": 149.95,
-          "p75": 149.95,
-          "max": 149.95,
-          "n": 1,
-          "example": {
-            "title": "Çengelköy Salatalık 1 Kg",
-            "store": "Samsun Gürbüz",
-            "packPrice": 149.95
-          }
-        },
         "bim": {
-          "min": 119,
-          "p25": 131.5,
-          "median": 144,
-          "p75": 156.5,
+          "min": 99,
+          "p25": 116.5,
+          "median": 134,
+          "p75": 151.5,
           "max": 169,
           "n": 2,
           "example": {
             "title": "Salatalık 1 Kg",
             "store": "Yüzüncüyıl  Ilkadım  Samsun",
-            "packPrice": 119
+            "packPrice": 99
           }
         },
         "a101": {
@@ -2250,7 +2250,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "peppers": {
       "unit": "kg",
@@ -2303,21 +2303,21 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "apples": {
       "unit": "kg",
       "all": {
-        "min": 35,
-        "p25": 59.13,
-        "median": 69,
+        "min": 39,
+        "p25": 59.95,
+        "median": 69.25,
         "p75": 69.94,
-        "max": 79.95,
+        "max": 99.95,
         "n": 18
       },
       "chains": {
         "bim": {
-          "min": 35,
+          "min": 39,
           "p25": 49,
           "median": 69,
           "p75": 69,
@@ -2326,7 +2326,20 @@
           "example": {
             "title": "Ekonomik Elma 1 Kg",
             "store": "Yüzüncüyıl  Ilkadım  Samsun",
-            "packPrice": 35
+            "packPrice": 39
+          }
+        },
+        "sok": {
+          "min": 69.9,
+          "p25": 69.9,
+          "median": 69.9,
+          "p75": 74.9,
+          "max": 79.9,
+          "n": 3,
+          "example": {
+            "title": "Golden Elma 1 Kg",
+            "store": "Samsun Reşadiye Mahallesi",
+            "packPrice": 69.9
           }
         },
         "tarim_kredi": {
@@ -2343,42 +2356,29 @@
           }
         },
         "a101": {
-          "min": 59.5,
-          "p25": 59.5,
-          "median": 59.5,
-          "p75": 64.5,
-          "max": 69.5,
+          "min": 69.5,
+          "p25": 69.5,
+          "median": 69.5,
+          "p75": 74.5,
+          "max": 79.5,
           "n": 3,
           "example": {
             "title": "Golden Elma 1 Kg",
             "store": "Gebi Cad Ilkadım Samsun",
-            "packPrice": 59.5
-          }
-        },
-        "sok": {
-          "min": 69.9,
-          "p25": 69.9,
-          "median": 69.9,
-          "p75": 74.9,
-          "max": 79.9,
-          "n": 3,
-          "example": {
-            "title": "Golden Elma 1 Kg",
-            "store": "Samsun Reşadiye Mahallesi",
-            "packPrice": 69.9
+            "packPrice": 69.5
           }
         },
         "carrefour": {
-          "min": 49.95,
-          "p25": 64.95,
-          "median": 69.95,
-          "p75": 72.45,
-          "max": 79.95,
+          "min": 59.95,
+          "p25": 59.95,
+          "median": 64.95,
+          "p75": 77.45,
+          "max": 99.95,
           "n": 4,
           "example": {
             "title": "Pink Lady Elma 1 Kg",
             "store": "Samsun Gürbüz",
-            "packPrice": 49.95
+            "packPrice": 59.95
           }
         },
         "migros": {
@@ -2395,7 +2395,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "bananas": {
       "unit": "kg",
@@ -2403,7 +2403,7 @@
         "min": 79.9,
         "p25": 99.5,
         "median": 104,
-        "p75": 114,
+        "p75": 124,
         "max": 139.95,
         "n": 9
       },
@@ -2417,16 +2417,16 @@
           "n": 1,
           "example": {
             "title": "Yerli Muz 1 Kg",
-            "store": "Samsun Unkapanı Market",
+            "store": "Samsun Ilkadım Ağbali",
             "packPrice": 79.9
           }
         },
         "bim": {
           "min": 87,
-          "p25": 93.75,
-          "median": 100.5,
-          "p75": 107.25,
-          "max": 114,
+          "p25": 96.25,
+          "median": 105.5,
+          "p75": 114.75,
+          "max": 124,
           "n": 2,
           "example": {
             "title": "Yerli Muz 1 Kg",
@@ -2436,10 +2436,10 @@
         },
         "a101": {
           "min": 99.5,
-          "p25": 103.35,
-          "median": 107.2,
-          "p75": 111.05,
-          "max": 114.9,
+          "p25": 105.85,
+          "median": 112.2,
+          "p75": 118.55,
+          "max": 124.9,
           "n": 2,
           "example": {
             "title": "Yerli Muz 1 Kg",
@@ -2456,7 +2456,7 @@
           "n": 2,
           "example": {
             "title": "Yerli Muz 1 Kg",
-            "store": "Cumhuriyet Meydanı Samsun M",
+            "store": "Mjet Samsun Gazi",
             "packPrice": 99.5
           }
         },
@@ -2487,45 +2487,19 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "oranges": {
       "unit": "kg",
       "all": {
         "min": 29,
-        "p25": 29.9,
-        "median": 35,
-        "p75": 35.9,
+        "p25": 35,
+        "median": 39,
+        "p75": 39.95,
         "max": 49.95,
         "n": 9
       },
       "chains": {
-        "bim": {
-          "min": 29.5,
-          "p25": 30.88,
-          "median": 32.25,
-          "p75": 33.63,
-          "max": 35,
-          "n": 2,
-          "example": {
-            "title": "Portakal Sıkmalık 1 Kg",
-            "store": "Yüzüncüyıl  Ilkadım  Samsun",
-            "packPrice": 29.5
-          }
-        },
-        "carrefour": {
-          "min": 34.95,
-          "p25": 38.7,
-          "median": 42.45,
-          "p75": 46.2,
-          "max": 49.95,
-          "n": 2,
-          "example": {
-            "title": "Portakal Washington 1 Kg",
-            "store": "Samsun Gürbüz",
-            "packPrice": 34.95
-          }
-        },
         "tarim_kredi": {
           "min": 29,
           "p25": 29,
@@ -2539,29 +2513,29 @@
             "packPrice": 29
           }
         },
-        "sok": {
-          "min": 29.9,
-          "p25": 29.9,
-          "median": 29.9,
-          "p75": 29.9,
-          "max": 29.9,
-          "n": 1,
+        "bim": {
+          "min": 35,
+          "p25": 36,
+          "median": 37,
+          "p75": 38,
+          "max": 39,
+          "n": 2,
           "example": {
-            "title": "Portakal 1 Kg",
-            "store": "Samsun Reşadiye Mahallesi",
-            "packPrice": 29.9
+            "title": "Portakal Sıkmalık 1 Kg",
+            "store": "Yüzüncüyıl  Ilkadım  Samsun",
+            "packPrice": 35
           }
         },
         "a101": {
           "min": 35.9,
-          "p25": 35.9,
-          "median": 35.9,
-          "p75": 35.9,
-          "max": 35.9,
+          "p25": 36.8,
+          "median": 37.7,
+          "p75": 38.6,
+          "max": 39.5,
           "n": 2,
           "example": {
-            "title": "Portakal 1 Kg",
-            "store": "Gebi Cad Ilkadım Samsun",
+            "title": "Sıkmalık Portakal File 1 Kg",
+            "store": "Ulugazi Ilkadım Samsun",
             "packPrice": 35.9
           }
         },
@@ -2577,19 +2551,45 @@
             "store": "Cumhuriyet Meydanı Samsun M",
             "packPrice": 39.95
           }
+        },
+        "sok": {
+          "min": 49.9,
+          "p25": 49.9,
+          "median": 49.9,
+          "p75": 49.9,
+          "max": 49.9,
+          "n": 1,
+          "example": {
+            "title": "Portakal 1 Kg",
+            "store": "Samsun Kadıköy Mgz",
+            "packPrice": 49.9
+          }
+        },
+        "carrefour": {
+          "min": 29.95,
+          "p25": 34.95,
+          "median": 39.95,
+          "p75": 44.95,
+          "max": 49.95,
+          "n": 2,
+          "example": {
+            "title": "Portakal Washington 1 Kg",
+            "store": "Samsun Gürbüz",
+            "packPrice": 29.95
+          }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "water": {
       "unit": "l",
       "all": {
         "min": 7.2,
-        "p25": 7.25,
-        "median": 8.98,
-        "p75": 10.62,
-        "max": 14.99,
-        "n": 11
+        "p25": 7.23,
+        "median": 8.94,
+        "p75": 11.37,
+        "max": 12.2,
+        "n": 10
       },
       "chains": {
         "bim": {
@@ -2618,30 +2618,30 @@
             "packPrice": 36
           }
         },
+        "migros": {
+          "min": 10.98,
+          "p25": 11.11,
+          "median": 11.24,
+          "p75": 11.37,
+          "max": 11.5,
+          "n": 2,
+          "example": {
+            "title": "Erikli Su 5 Lt",
+            "store": "Cumhuriyet Meydanı Samsun M",
+            "packPrice": 54.9
+          }
+        },
         "carrefour": {
           "min": 7.3,
-          "p25": 7.91,
-          "median": 8.52,
-          "p75": 9.13,
-          "max": 9.74,
+          "p25": 8.47,
+          "median": 9.65,
+          "p75": 10.82,
+          "max": 11.99,
           "n": 2,
           "example": {
             "title": "Carrefour Discount Su 5 Lt",
             "store": "Samsun Gürbüz",
             "packPrice": 36.5
-          }
-        },
-        "migros": {
-          "min": 8.99,
-          "p25": 10.25,
-          "median": 11.5,
-          "p75": 13.25,
-          "max": 14.99,
-          "n": 3,
-          "example": {
-            "title": "Kızılay İyilik Pınarı Doğal Mineralli Su 5 Lt",
-            "store": "Piazza Avm Samsun Mmm Migros",
-            "packPrice": 44.95
           }
         },
         "sok": {
@@ -2671,24 +2671,24 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "toilet_paper": {
       "unit": "pcs",
       "all": {
         "min": 5.88,
-        "p25": 7.47,
-        "median": 8.12,
-        "p75": 13.75,
+        "p25": 7.48,
+        "median": 9.25,
+        "p75": 15,
         "max": 23.75,
-        "n": 31
+        "n": 29
       },
       "chains": {
         "migros": {
           "min": 7.97,
           "p25": 11,
           "median": 17.18,
-          "p75": 22.71,
+          "p75": 23.02,
           "max": 23.75,
           "n": 10,
           "example": {
@@ -2699,37 +2699,50 @@
         },
         "sok": {
           "min": 5.88,
-          "p25": 6.4,
-          "median": 6.91,
-          "p75": 7.43,
-          "max": 7.94,
-          "n": 2,
+          "p25": 6.91,
+          "median": 7.94,
+          "p75": 9.35,
+          "max": 10.75,
+          "n": 3,
           "example": {
             "title": "Confort Geri Dönüşüm Tuvalet Kağıdı 16 Adet",
-            "store": "Samsun Reşadiye Mahallesi",
+            "store": "Samsun Gazi",
             "packPrice": 94
           }
         },
         "bim": {
           "min": 6.62,
-          "p25": 7.36,
-          "median": 7.47,
-          "p75": 7.57,
+          "p25": 7.32,
+          "median": 7.46,
+          "p75": 7.48,
           "max": 12.42,
-          "n": 6,
+          "n": 5,
           "example": {
             "title": "Maylo Bambu 3 Katlı Tuvalet Kağıdı 40 Adet",
             "store": "Yüzüncüyıl  Ilkadım  Samsun",
             "packPrice": 265
           }
         },
+        "carrefour": {
+          "min": 7,
+          "p25": 7.81,
+          "median": 9.25,
+          "p75": 15,
+          "max": 18.75,
+          "n": 5,
+          "example": {
+            "title": "Carrefour 3 Katlı 130 Yaprak Tuvalet Kağıdı 40 Adet",
+            "store": "Samsun Gürbüz",
+            "packPrice": 279.95
+          }
+        },
         "tarim_kredi": {
           "min": 7.72,
-          "p25": 7.86,
-          "median": 10.2,
+          "p25": 10.11,
+          "median": 12.49,
           "p75": 12.49,
           "max": 12.49,
-          "n": 4,
+          "n": 3,
           "example": {
             "title": "Maylo Bambu 3 Katlı Tuvalet Kağıdı 40 Adet",
             "store": "Samsun Ilkadım Çatalarmut",
@@ -2738,42 +2751,29 @@
         },
         "a101": {
           "min": 6.81,
-          "p25": 6.83,
-          "median": 7.22,
-          "p75": 7.97,
+          "p25": 6.82,
+          "median": 6.84,
+          "p75": 7.95,
           "max": 9.06,
-          "n": 4,
+          "n": 3,
           "example": {
             "title": "Mistral 2 Katlı Doğa Dostu Tuvalet Kağıdı 16 Adet",
             "store": "Gebi Cad Ilkadım Samsun",
             "packPrice": 109
           }
-        },
-        "carrefour": {
-          "min": 6.87,
-          "p25": 7,
-          "median": 9.25,
-          "p75": 15,
-          "max": 18.75,
-          "n": 5,
-          "example": {
-            "title": "Carrefour Çift Katlı Tuvalet Kağıdı 32 Adet",
-            "store": "Samsun Gürbüz",
-            "packPrice": 219.95
-          }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "laundry": {
       "unit": "kg",
       "all": {
-        "min": 31.24,
-        "p25": 39.99,
-        "median": 70.66,
-        "p75": 82.49,
+        "min": 38.12,
+        "p25": 43.25,
+        "median": 72.82,
+        "p75": 78.27,
         "max": 119.99,
-        "n": 13
+        "n": 12
       },
       "chains": {
         "tarim_kredi": {
@@ -2790,16 +2790,16 @@
           }
         },
         "migros": {
-          "min": 31.24,
-          "p25": 69.68,
-          "median": 82.49,
-          "p75": 85.62,
+          "min": 74.99,
+          "p25": 74.99,
+          "median": 74.99,
+          "p75": 84.99,
           "max": 94.99,
-          "n": 4,
+          "n": 3,
           "example": {
-            "title": "ABC Matik Sık Yıkananlar Toz Çamaşır Deterjanı 8 Kg",
-            "store": "Piazza Avm Samsun Mmm Migros",
-            "packPrice": 249.95
+            "title": "Ariel Dağ Esintisi Toz Çamaşır Deterjanı 4 Kg",
+            "store": "Mjet Samsun Gazi",
+            "packPrice": 299.95
           }
         },
         "a101": {
@@ -2842,15 +2842,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "dish_soap": {
       "unit": "l",
       "all": {
-        "min": 42.5,
-        "p25": 80.57,
-        "median": 98.94,
-        "p75": 194.26,
+        "min": 34.99,
+        "p25": 82.84,
+        "median": 102.32,
+        "p75": 144.39,
         "max": 235.31,
         "n": 34
       },
@@ -2869,16 +2869,16 @@
           }
         },
         "migros": {
-          "min": 42.99,
+          "min": 34.99,
           "p25": 89.27,
-          "median": 146.6,
-          "p75": 199,
+          "median": 126.12,
+          "p75": 146.6,
           "max": 230.69,
           "n": 13,
           "example": {
             "title": "Migros Limon Kokulu Sıvı Bulaşık Deterjanı 4 Lt",
-            "store": "Mjet Samsun Liman",
-            "packPrice": 171.95
+            "store": "Cumhuriyet Meydanı Samsun M",
+            "packPrice": 139.95
           }
         },
         "tarim_kredi": {
@@ -2934,48 +2934,48 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "shampoo": {
       "unit": "l",
       "all": {
-        "min": 198,
-        "p25": 336.25,
-        "median": 399.9,
-        "p75": 557.09,
-        "max": 687.38,
-        "n": 31
+        "min": 214.29,
+        "p25": 350,
+        "median": 488.36,
+        "p75": 622.5,
+        "max": 754.55,
+        "n": 32
       },
       "chains": {
         "bim": {
-          "min": 198,
-          "p25": 248.22,
-          "median": 380,
-          "p75": 498.93,
-          "max": 566.67,
-          "n": 6,
+          "min": 214.29,
+          "p25": 398,
+          "median": 547.5,
+          "p75": 711.43,
+          "max": 754.55,
+          "n": 5,
           "example": {
-            "title": "A Plus Şampuan 500 Ml",
+            "title": "Capitol Işıldayan Saçlar Şampuan 700 Ml",
             "store": "Yüzüncüyıl  Ilkadım  Samsun",
-            "packPrice": 99
+            "packPrice": 150
           }
         },
         "a101": {
           "min": 276.67,
           "p25": 350,
-          "median": 463.67,
-          "p75": 555.77,
+          "median": 506.15,
+          "p75": 580.56,
           "max": 622.5,
-          "n": 8,
+          "n": 9,
           "example": {
             "title": "Bioblas Keratin & Hyaluron Şampuan 900 Ml",
-            "store": "Kale Ilkadım  Samsun",
+            "store": "Bulvar Avm Ilkadım Samsun",
             "packPrice": 249
           }
         },
         "tarim_kredi": {
-          "min": 198,
-          "p25": 245.44,
+          "min": 238,
+          "p25": 255.44,
           "median": 291.88,
           "p75": 341.81,
           "max": 399.75,
@@ -2983,29 +2983,29 @@
           "example": {
             "title": "Blendax Şampuan Çeşitleri 500 Ml",
             "store": "Samsun Ilkadım Ağbali",
-            "packPrice": 99
+            "packPrice": 119
           }
         },
         "migros": {
-          "min": 199.92,
-          "p25": 399.9,
-          "median": 451.69,
-          "p75": 657.39,
+          "min": 399.9,
+          "p25": 457.61,
+          "median": 499.87,
+          "p75": 669.87,
           "max": 687.38,
           "n": 8,
           "example": {
-            "title": "Migros 2si1 Arada Şampuan 600 Ml",
+            "title": "Blendax Yasemin Özlü Şampuan 500 Ml",
             "store": "Cumhuriyet Meydanı Samsun M",
-            "packPrice": 119.95
+            "packPrice": 199.95
           }
         },
         "sok": {
           "min": 247.92,
           "p25": 350,
-          "median": 350,
-          "p75": 566.67,
+          "median": 458.34,
+          "p75": 608.54,
           "max": 622.5,
-          "n": 5,
+          "n": 6,
           "example": {
             "title": "İpek Yağ Hazinesi Şampuan 480 Ml",
             "store": "Samsun Reşadiye Mahallesi",
@@ -3013,7 +3013,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     },
     "diapers": {
       "unit": "pcs",
@@ -3065,19 +3065,6 @@
             "packPrice": 349.95
           }
         },
-        "migros": {
-          "min": 3.5,
-          "p25": 3.5,
-          "median": 3.5,
-          "p75": 3.5,
-          "max": 3.5,
-          "n": 1,
-          "example": {
-            "title": "Minies Bebek Bezi Mini 2 Beden 3-6 Kg 60 Adet",
-            "store": "Mjet Samsun Lise Caddesi",
-            "packPrice": 209.95
-          }
-        },
         "a101": {
           "min": 5.5,
           "p25": 6.5,
@@ -3090,9 +3077,22 @@
             "store": "Bulvar Avm Ilkadım Samsun",
             "packPrice": 429
           }
+        },
+        "migros": {
+          "min": 3.5,
+          "p25": 3.5,
+          "median": 3.5,
+          "p75": 3.5,
+          "max": 3.5,
+          "n": 1,
+          "example": {
+            "title": "Minies Bebek Bezi Mini 2 Beden 3-6 Kg 60 Adet",
+            "store": "Mjet Samsun Lise Caddesi",
+            "packPrice": 209.95
+          }
         }
       },
-      "fetched_at": "2026-12-21T09:02:49.709Z"
+      "fetched_at": "2026-12-22T09:05:51.018Z"
     }
   }
 }
