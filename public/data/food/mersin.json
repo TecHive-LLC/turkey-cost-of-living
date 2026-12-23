@@ -5,116 +5,90 @@
   },
   "city": "mersin",
   "label": "Mersin (1 × 6 km)",
-  "fetched_at": "2026-12-22T09:01:25.273Z",
+  "fetched_at": "2026-12-23T08:54:12.386Z",
   "stores": {
     "bim": 10,
-    "a101": 10,
-    "sok": 10,
     "tarim_kredi": 10,
-    "migros": 10,
-    "carrefour": 4
+    "sok": 10,
+    "carrefour": 4,
+    "a101": 10,
+    "migros": 10
   },
   "items": {
     "bread": {
       "unit": "kg",
       "all": {
         "min": 87.5,
-        "p25": 206.89,
-        "median": 244.44,
-        "p75": 262.38,
+        "p25": 149.41,
+        "median": 182.39,
+        "p75": 222.13,
         "max": 299.29,
-        "n": 22
+        "n": 14
       },
       "chains": {
-        "sok": {
+        "a101": {
           "min": 87.5,
-          "p25": 87.5,
-          "median": 87.5,
-          "p75": 87.5,
-          "max": 87.5,
-          "n": 1,
+          "p25": 99.38,
+          "median": 111.25,
+          "p75": 177.85,
+          "max": 244.44,
+          "n": 3,
           "example": {
             "title": "Ekmek 1 Adet",
-            "store": "Mersin Yenimahalle",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 17.5
           }
         },
-        "a101": {
+        "sok": {
           "min": 87.5,
-          "p25": 111.25,
-          "median": 128.57,
-          "p75": 244.44,
-          "max": 244.44,
-          "n": 5,
+          "p25": 150.44,
+          "median": 163.79,
+          "p75": 182.39,
+          "max": 200,
+          "n": 7,
           "example": {
             "title": "Ekmek 1 Adet",
-            "store": "Toros Devlet Hastanesi Akdeniz Mersin",
+            "store": "Mersin Kahve",
             "packPrice": 17.5
           }
         },
         "migros": {
-          "min": 158.98,
-          "p25": 228.29,
+          "min": 199.75,
+          "p25": 222.06,
           "median": 233.53,
-          "p75": 272.01,
+          "p75": 252.99,
           "max": 299.29,
-          "n": 10,
+          "n": 4,
           "example": {
-            "title": "Baget Ekmek Sade 245 Gr 1 Adet",
-            "store": "Mjet Çamlıbel Mersin",
-            "packPrice": 38.95
-          }
-        },
-        "carrefour": {
-          "min": 260.42,
-          "p25": 260.42,
-          "median": 260.42,
-          "p75": 276.88,
-          "max": 293.33,
-          "n": 3,
-          "example": {
-            "title": "Untad Otantik Çavdarlı Ekmek 480 Gr",
-            "store": "Mersın Turgutreıs Süper",
-            "packPrice": 125
-          }
-        },
-        "tarim_kredi": {
-          "min": 260.42,
-          "p25": 260.42,
-          "median": 260.42,
-          "p75": 265.21,
-          "max": 270,
-          "n": 3,
-          "example": {
-            "title": "Untad Otantik Çavdarlı Ekmek 480 Gr",
-            "store": "Mersin Akdeniz Hamidiye",
-            "packPrice": 125
+            "title": "Umut Çavdarlı Ekmek 400 Gr",
+            "store": "Mustafa Kemal Mh Mersin M",
+            "packPrice": 79.9
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "rice": {
       "unit": "kg",
       "all": {
-        "min": 73.8,
-        "p25": 89.95,
-        "median": 137,
-        "p75": 167.4,
+        "min": 77.5,
+        "p25": 94.73,
+        "median": 149.98,
+        "p75": 169.85,
         "max": 219.95,
-        "n": 32
+        "n": 31
       },
       "chains": {
         "a101": {
           "min": 77.5,
-          "p25": 87.63,
-          "median": 94.5,
-          "p75": 129.5,
+          "p25": 87,
+          "median": 89.5,
+          "p75": 99.5,
           "max": 174.75,
-          "n": 6,
+          "n": 5,
           "example": {
             "title": "Yayla Esmerim Baldo Pirinç 1 Kg",
-            "store": "Yeni Pazar Akdeniz Mersin",
+            "store": "Karaisalı Toroslar Mersin",
             "packPrice": 77.5
           }
         },
@@ -133,11 +107,11 @@
         },
         "migros": {
           "min": 89.95,
-          "p25": 109.95,
-          "median": 154.98,
+          "p25": 112.46,
+          "median": 156.23,
           "p75": 164.95,
           "max": 219.95,
-          "n": 13,
+          "n": 14,
           "example": {
             "title": "Anadolu Lezzetleri Gönen Baldo Pirinç 1 Kg",
             "store": "Çağdaşkent Mhmersin Mm",
@@ -153,7 +127,7 @@
           "n": 1,
           "example": {
             "title": "Anadolu Mutfağı Baldo Pirinç 1 Kg",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 81
           }
         },
@@ -171,30 +145,30 @@
           }
         },
         "bim": {
-          "min": 73.8,
-          "p25": 77.1,
-          "median": 80.4,
-          "p75": 83.7,
+          "min": 87,
+          "p25": 87,
+          "median": 87,
+          "p75": 87,
           "max": 87,
-          "n": 2,
+          "n": 1,
           "example": {
-            "title": "Efsane Baldo Pirinç 5 Kg",
-            "store": "Eski Otogarakdenizmersin",
-            "packPrice": 369
+            "title": "Efsane Baldo Pirinç 1 Kg",
+            "store": "3 Ocakakdenizmersin",
+            "packPrice": 87
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "bulgur": {
       "unit": "kg",
       "all": {
-        "min": 34,
-        "p25": 38.95,
-        "median": 48.7,
-        "p75": 75.71,
+        "min": 33.99,
+        "p25": 38.48,
+        "median": 49.95,
+        "p75": 75.95,
         "max": 139.95,
-        "n": 26
+        "n": 27
       },
       "chains": {
         "bim": {
@@ -206,7 +180,7 @@
           "n": 3,
           "example": {
             "title": "Saban Pilavlık Bulgur 2.5 Kg",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 85
           }
         },
@@ -219,30 +193,30 @@
           "n": 2,
           "example": {
             "title": "Anadolu Mutfağı Pilavlık Bulgur 1 Kg",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 38
           }
         },
         "migros": {
-          "min": 37.98,
-          "p25": 38.95,
-          "median": 49.95,
+          "min": 33.99,
+          "p25": 41.7,
+          "median": 70.72,
           "p75": 75.95,
           "max": 94.95,
-          "n": 5,
+          "n": 10,
           "example": {
-            "title": "Migros Pilavlık Bulgur 2.5 Kg",
-            "store": "Uray Mersin M Migros",
-            "packPrice": 94.95
+            "title": "Migros Pilavlık Bulgur 5 Kg",
+            "store": "Mersin Forum Mmm Migros",
+            "packPrice": 169.95
           }
         },
         "carrefour": {
           "min": 37.98,
-          "p25": 60,
-          "median": 79.98,
+          "p25": 56.96,
+          "median": 94.95,
           "p75": 94.95,
           "max": 139.95,
-          "n": 9,
+          "n": 7,
           "example": {
             "title": "Carrefour Pilavlık Bulgur 2.5 Kg",
             "store": "Mersın Otogar Süper",
@@ -264,19 +238,19 @@
         },
         "a101": {
           "min": 34,
-          "p25": 39.5,
+          "p25": 37.7,
           "median": 41.4,
-          "p75": 47.5,
+          "p75": 44.45,
           "max": 47.5,
-          "n": 5,
+          "n": 3,
           "example": {
             "title": "Yöremce Pilavlık Bulgur 1 Kg",
-            "store": "Siteler Akdeniz Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 34
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "pasta": {
       "unit": "kg",
@@ -311,7 +285,7 @@
           "n": 10,
           "example": {
             "title": "Migros Spagetti Makarna 500 Gr",
-            "store": "Uray Mersin M Migros",
+            "store": "Mustafa Kemal Mh Mersin M",
             "packPrice": 18
           }
         },
@@ -324,7 +298,7 @@
           "n": 8,
           "example": {
             "title": "Cardella Bukle Makarna 500 Gr",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 18.5
           }
         },
@@ -337,7 +311,7 @@
           "n": 3,
           "example": {
             "title": "Bendo Arpa Şehriye Makarna 500 Gr",
-            "store": "Siteler Akdeniz Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 19.75
           }
         },
@@ -350,7 +324,7 @@
           "n": 1,
           "example": {
             "title": "Piyale Burgu Makarna 500 Gr",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 19.75
           }
         },
@@ -368,17 +342,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "flour": {
       "unit": "kg",
       "all": {
         "min": 21,
         "p25": 29.8,
-        "median": 32.5,
-        "p75": 37.25,
+        "median": 31.25,
+        "p75": 38.38,
         "max": 67.95,
-        "n": 19
+        "n": 18
       },
       "chains": {
         "bim": {
@@ -390,20 +364,20 @@
           "n": 6,
           "example": {
             "title": "Özde Buğday Unu 5 Kg",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 105
           }
         },
         "a101": {
           "min": 29.8,
-          "p25": 33.13,
-          "median": 33.75,
-          "p75": 37.45,
+          "p25": 32.81,
+          "median": 34.38,
+          "p75": 38.67,
           "max": 60.75,
-          "n": 7,
+          "n": 6,
           "example": {
             "title": "Nimet Buğday Unu 5 Kg",
-            "store": "Siteler Akdeniz Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 149
           }
         },
@@ -429,22 +403,22 @@
           "n": 1,
           "example": {
             "title": "Söke Buğday Unu 1 Kg",
-            "store": "Uray Mersin M Migros",
+            "store": "Çağdaşkent Mhmersin Mm",
             "packPrice": 67.95
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "lentils": {
       "unit": "kg",
       "all": {
         "min": 43.6,
-        "p25": 70.03,
-        "median": 93.98,
-        "p75": 162.21,
-        "max": 269.95,
-        "n": 26
+        "p25": 74.11,
+        "median": 99.95,
+        "p75": 209.96,
+        "max": 299.9,
+        "n": 28
       },
       "chains": {
         "bim": {
@@ -456,7 +430,7 @@
           "n": 4,
           "example": {
             "title": "Saban Kırmızı Mercimek 2.5 Kg",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 109
           }
         },
@@ -469,17 +443,17 @@
           "n": 4,
           "example": {
             "title": "Tat Kırmızı Mercimek 1 Kg",
-            "store": "Hal Akdeniz Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 69.5
           }
         },
         "tarim_kredi": {
           "min": 46,
-          "p25": 46,
-          "median": 72,
-          "p75": 98.48,
+          "p25": 72,
+          "median": 98,
+          "p75": 98.95,
           "max": 99.9,
-          "n": 4,
+          "n": 3,
           "example": {
             "title": "TMO Kırmızı Mercimek 1 Kg",
             "store": "Mersin Akdeniz Hamidiye",
@@ -488,14 +462,14 @@
         },
         "migros": {
           "min": 74.95,
-          "p25": 109.95,
-          "median": 189.95,
-          "p75": 254.87,
-          "max": 269.95,
-          "n": 6,
+          "p25": 151.95,
+          "median": 209.95,
+          "p75": 269.84,
+          "max": 299.9,
+          "n": 9,
           "example": {
             "title": "Yayla Kırmızı Mercimek 1 Kg",
-            "store": "Uray Mersin M Migros",
+            "store": "Çağdaşkent Mhmersin Mm",
             "packPrice": 74.95
           }
         },
@@ -521,12 +495,12 @@
           "n": 1,
           "example": {
             "title": "Anadolu Mutfağı Kırmızı Mercimek 1 Kg",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 49.5
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "chickpeas": {
       "unit": "kg",
@@ -535,7 +509,7 @@
         "p25": 61.88,
         "median": 96.75,
         "p75": 153.7,
-        "max": 269.95,
+        "max": 250,
         "n": 20
       },
       "chains": {
@@ -548,20 +522,20 @@
           "n": 3,
           "example": {
             "title": "Saban Nohut 1 Kg",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 52.75
           }
         },
         "sok": {
           "min": 52.9,
-          "p25": 52.9,
-          "median": 52.9,
-          "p75": 52.9,
-          "max": 52.9,
-          "n": 1,
+          "p25": 97.57,
+          "median": 142.25,
+          "p75": 186.93,
+          "max": 231.6,
+          "n": 2,
           "example": {
             "title": "Anadolu Mutfağı Nohut 1 Kg",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 52.9
           }
         },
@@ -574,17 +548,17 @@
           "n": 2,
           "example": {
             "title": "Yöremce Koçbaşı Nohut 1 Kg",
-            "store": "Siteler Akdeniz Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 62.5
           }
         },
         "carrefour": {
           "min": 60,
-          "p25": 81.24,
-          "median": 134.95,
-          "p75": 207.21,
-          "max": 269.95,
-          "n": 8,
+          "p25": 77.47,
+          "median": 124.95,
+          "p75": 168.95,
+          "max": 250,
+          "n": 7,
           "example": {
             "title": "Carrefour Nohut 1 Kg",
             "store": "Mersın Fuat Morel Mah",
@@ -618,26 +592,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "beans": {
       "unit": "kg",
       "all": {
         "min": 80,
-        "p25": 106.2,
-        "median": 198.35,
-        "p75": 258.75,
-        "max": 499.9,
-        "n": 22
+        "p25": 118.7,
+        "median": 204.31,
+        "p75": 258.49,
+        "max": 591.8,
+        "n": 24
       },
       "chains": {
         "carrefour": {
           "min": 80,
-          "p25": 130.7,
-          "median": 213.44,
-          "p75": 265.95,
-          "max": 364.75,
-          "n": 10,
+          "p25": 124.95,
+          "median": 197.95,
+          "p75": 259.95,
+          "max": 274.95,
+          "n": 9,
           "example": {
             "title": "Carrefour Dermason Kuru Fasulye 1 Kg",
             "store": "Mersın Otogar Süper",
@@ -646,14 +620,14 @@
         },
         "migros": {
           "min": 89.95,
-          "p25": 179.95,
-          "median": 196.95,
-          "p75": 209.87,
-          "max": 499.9,
-          "n": 5,
+          "p25": 192.7,
+          "median": 230.91,
+          "p75": 486.13,
+          "max": 591.8,
+          "n": 8,
           "example": {
             "title": "Migros Dermason Kuru Fasulye 1 Kg (pl2)",
-            "store": "Mersin Çarşı M Migros",
+            "store": "Çağdaşkent Mhmersin Mm",
             "packPrice": 89.95
           }
         },
@@ -666,7 +640,7 @@
           "n": 2,
           "example": {
             "title": "Saban Kuru Fasulye 1 Kg",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 89
           }
         },
@@ -679,7 +653,7 @@
           "n": 1,
           "example": {
             "title": "Anadolu Mutfağı Kuru Fasulye 1 Kg",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 89
           }
         },
@@ -687,17 +661,17 @@
           "min": 89,
           "p25": 171.31,
           "median": 218.38,
-          "p75": 243.25,
-          "max": 259,
+          "p75": 243,
+          "max": 258,
           "n": 4,
           "example": {
             "title": "Yöremce Dermason Fasulye 1 Kg",
-            "store": "Siteler Akdeniz Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 89
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "milk": {
       "unit": "l",
@@ -710,32 +684,6 @@
         "n": 24
       },
       "chains": {
-        "a101": {
-          "min": 36,
-          "p25": 48.5,
-          "median": 58.5,
-          "p75": 72.95,
-          "max": 99.5,
-          "n": 5,
-          "example": {
-            "title": "Birşah Yağsız Süt 1 Lt",
-            "store": "Hürriyet Akdeniz Mersin",
-            "packPrice": 36
-          }
-        },
-        "migros": {
-          "min": 72.95,
-          "p25": 78.22,
-          "median": 83.5,
-          "p75": 99.95,
-          "max": 125,
-          "n": 7,
-          "example": {
-            "title": "Torku Yarım Yağlı Süt 1 Lt",
-            "store": "Uray Mersin M Migros",
-            "packPrice": 72.95
-          }
-        },
         "carrefour": {
           "min": 58.9,
           "p25": 69.2,
@@ -749,6 +697,19 @@
             "packPrice": 58.9
           }
         },
+        "migros": {
+          "min": 72.95,
+          "p25": 78.22,
+          "median": 83.5,
+          "p75": 99.95,
+          "max": 125,
+          "n": 7,
+          "example": {
+            "title": "Torku Yarım Yağlı Süt 1 Lt",
+            "store": "Çağdaşkent Mhmersin Mm",
+            "packPrice": 72.95
+          }
+        },
         "bim": {
           "min": 35,
           "p25": 39.13,
@@ -758,57 +719,83 @@
           "n": 6,
           "example": {
             "title": "Aytaç %0.5 Yağlı Süt 1 Lt",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 35
+          }
+        },
+        "sok": {
+          "min": 99,
+          "p25": 99,
+          "median": 99,
+          "p75": 99,
+          "max": 99,
+          "n": 1,
+          "example": {
+            "title": "İçim Organik Süt 1 Lt",
+            "store": "Mersin Karaisalı Cad",
+            "packPrice": 99
+          }
+        },
+        "a101": {
+          "min": 36,
+          "p25": 45.38,
+          "median": 53.5,
+          "p75": 62.11,
+          "max": 72.95,
+          "n": 4,
+          "example": {
+            "title": "Birşah Yağsız Süt 1 Lt",
+            "store": "Focus Toroslar Mersin",
+            "packPrice": 36
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "yogurt": {
       "unit": "kg",
       "all": {
         "min": 43,
-        "p25": 78.67,
-        "median": 119.87,
-        "p75": 183,
+        "p25": 89.34,
+        "median": 112.94,
+        "p75": 165.68,
         "max": 314.88,
-        "n": 21
+        "n": 22
       },
       "chains": {
         "a101": {
           "min": 78.67,
-          "p25": 89.75,
-          "median": 99.67,
-          "p75": 106,
+          "p25": 92.23,
+          "median": 99.84,
+          "p75": 104.5,
           "max": 159,
-          "n": 5,
+          "n": 6,
           "example": {
             "title": "Birşah Homojenize Yoğurt 1.5 Kg",
-            "store": "Siteler Akdeniz Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 118
           }
         },
         "migros": {
-          "min": 119.87,
-          "p25": 139.92,
-          "median": 173.25,
-          "p75": 228.65,
+          "min": 91.67,
+          "p25": 126.55,
+          "median": 157.25,
+          "p75": 191.9,
           "max": 314.88,
-          "n": 4,
+          "n": 6,
           "example": {
-            "title": "İçim Laktozsuz Yoğurt 750 Gr",
-            "store": "Uray Mersin M Migros",
-            "packPrice": 89.9
+            "title": "Yörüksüt Yarım Yağlı Yoğurt 3 Kg",
+            "store": "Çağdaşkent Mhmersin Mm",
+            "packPrice": 275
           }
         },
         "carrefour": {
           "min": 66.65,
-          "p25": 119.93,
-          "median": 199.9,
-          "p75": 253.27,
+          "p25": 106.61,
+          "median": 159.92,
+          "p75": 228.65,
           "max": 314.88,
-          "n": 5,
+          "n": 4,
           "example": {
             "title": "Yörüksüt Yarım Yağlı Yoğurt 3 Kg",
             "store": "Mersın Otogar Süper",
@@ -816,16 +803,16 @@
           }
         },
         "sok": {
-          "min": 65,
-          "p25": 77.1,
-          "median": 89.2,
-          "p75": 117.27,
+          "min": 89.2,
+          "p25": 103.23,
+          "median": 117.27,
+          "p75": 131.3,
           "max": 145.33,
-          "n": 3,
+          "n": 2,
           "example": {
-            "title": "Mis Yarım Yağlı Homojenize Yoğurt 1.5 Kg",
-            "store": "Mersin 160 Cadde",
-            "packPrice": 97.5
+            "title": "Mis Tam Yağlı Homojenize Yoğurt 750 Gr",
+            "store": "Mersin Kahve",
+            "packPrice": 66.9
           }
         },
         "tarim_kredi": {
@@ -850,12 +837,12 @@
           "n": 2,
           "example": {
             "title": "Dost %0.6 Az Yağlı Yoğurt 3 Kg",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 129
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "white_cheese": {
       "unit": "kg",
@@ -877,8 +864,21 @@
           "n": 12,
           "example": {
             "title": "Kaanlar Az Yağlı Beyaz Peynir 1 Kg",
-            "store": "Siteler Akdeniz Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 219.5
+          }
+        },
+        "bim": {
+          "min": 199,
+          "p25": 322.06,
+          "median": 371.11,
+          "p75": 416.75,
+          "max": 525,
+          "n": 6,
+          "example": {
+            "title": "Aknaz Az Yağlı Beyaz Peynir 1 Kg",
+            "store": "3 Ocakakdenizmersin",
+            "packPrice": 199
           }
         },
         "carrefour": {
@@ -894,19 +894,6 @@
             "packPrice": 214.95
           }
         },
-        "bim": {
-          "min": 199,
-          "p25": 322.06,
-          "median": 371.11,
-          "p75": 416.75,
-          "max": 525,
-          "n": 6,
-          "example": {
-            "title": "Aknaz Az Yağlı Beyaz Peynir 1 Kg",
-            "store": "Eski Otogarakdenizmersin",
-            "packPrice": 199
-          }
-        },
         "sok": {
           "min": 318.67,
           "p25": 318.67,
@@ -916,7 +903,7 @@
           "n": 1,
           "example": {
             "title": "Mis Tam Yağlı Beyaz Peynir 750 Gr",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 239
           }
         },
@@ -929,22 +916,22 @@
           "n": 1,
           "example": {
             "title": "İçim Tam Yağlı Beyaz Peynir 500 Gr",
-            "store": "Gazi Osman Paşa Cd Mersin M",
+            "store": "Yusuf Kılıç Mh Mersin M Migros",
             "packPrice": 210.9
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "kashar": {
       "unit": "kg",
       "all": {
-        "min": 399,
-        "p25": 510.47,
-        "median": 533.75,
-        "p75": 677.44,
+        "min": 427.14,
+        "p25": 514.47,
+        "median": 629.18,
+        "p75": 761.19,
         "max": 1039.75,
-        "n": 20
+        "n": 22
       },
       "chains": {
         "bim": {
@@ -956,17 +943,17 @@
           "n": 4,
           "example": {
             "title": "Pınar Tam Yağlı Taze Kaşar Peyniri 700 Gr",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 299
           }
         },
         "carrefour": {
           "min": 659.8,
-          "p25": 701.01,
-          "median": 842.35,
-          "p75": 987.4,
+          "p25": 690.49,
+          "median": 774.92,
+          "p75": 953.67,
           "max": 1039.75,
-          "n": 4,
+          "n": 7,
           "example": {
             "title": "Carrefour Kaşar Peyniri 500 Gr",
             "store": "Mersın Otogar Süper",
@@ -974,16 +961,16 @@
           }
         },
         "a101": {
-          "min": 399,
-          "p25": 504.65,
-          "median": 519,
-          "p75": 525,
+          "min": 495,
+          "p25": 514.29,
+          "median": 520,
+          "p75": 530,
           "max": 555.56,
-          "n": 7,
+          "n": 5,
           "example": {
-            "title": "Bahçıvan Kaşar Peyniri 1 Kg",
-            "store": "Tren Garı Akdeniz Mersin",
-            "packPrice": 399
+            "title": "Tarabya Kaşar Peyniri 1 Kg",
+            "store": "Focus Toroslar Mersin",
+            "packPrice": 495
           }
         },
         "sok": {
@@ -995,57 +982,57 @@
           "n": 1,
           "example": {
             "title": "Sütaş Kaşar Peyniri 500 Gr",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 360
           }
         },
         "migros": {
           "min": 665,
-          "p25": 704.38,
-          "median": 743.75,
-          "p75": 783.13,
-          "max": 822.5,
-          "n": 2,
+          "p25": 743.75,
+          "median": 822.5,
+          "p75": 861.19,
+          "max": 899.88,
+          "n": 3,
           "example": {
             "title": "Torku Tam Yağlı Taze Kaşar Peyniri 600 Gr",
-            "store": "Uray Mersin M Migros",
+            "store": "Çağdaşkent Mhmersin Mm",
             "packPrice": 399
           }
         },
         "tarim_kredi": {
-          "min": 515,
-          "p25": 520.63,
-          "median": 526.25,
-          "p75": 531.88,
-          "max": 537.5,
+          "min": 509,
+          "p25": 510.5,
+          "median": 512,
+          "p75": 513.5,
+          "max": 515,
           "n": 2,
           "example": {
-            "title": "Onur Kaşar Peyniri 600 Gr",
-            "store": "Mersin Şevket Sümer",
-            "packPrice": 309
+            "title": "Tarsüt Kaşar Peyniri 1 Kg",
+            "store": "Mersin Akdeniz Esirgeme",
+            "packPrice": 509
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "butter": {
       "unit": "kg",
       "all": {
-        "min": 478,
-        "p25": 759.86,
+        "min": 469,
+        "p25": 719.8,
         "median": 949.5,
-        "p75": 1149.5,
+        "p75": 1160.88,
         "max": 1428.29,
-        "n": 33
+        "n": 31
       },
       "chains": {
         "carrefour": {
           "min": 679.8,
-          "p25": 749.8,
-          "median": 919.95,
-          "p75": 1093.44,
+          "p25": 729.67,
+          "median": 874.95,
+          "p75": 1056,
           "max": 1319.6,
-          "n": 12,
+          "n": 10,
           "example": {
             "title": "Carrefour Tereyağı 500 Gr",
             "store": "Mersın Otogar Süper",
@@ -1067,14 +1054,14 @@
         },
         "migros": {
           "min": 799,
-          "p25": 974.56,
-          "median": 1128,
-          "p75": 1275.38,
+          "p25": 1024.69,
+          "median": 1166,
+          "p75": 1279.05,
           "max": 1428.29,
-          "n": 14,
+          "n": 12,
           "example": {
             "title": "Yörüksüt Tereyağı 1 Kg",
-            "store": "Mithat Toroğlu Cad Mersin M",
+            "store": "Çağdaşkent Mhmersin Mm",
             "packPrice": 799
           }
         },
@@ -1087,7 +1074,7 @@
           "n": 3,
           "example": {
             "title": "Mis Tereyağı 500 Gr",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 239
           }
         },
@@ -1100,25 +1087,25 @@
           "n": 1,
           "example": {
             "title": "Yörsan Tereyağı 700 Gr",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 419
           }
         },
         "a101": {
-          "min": 830,
-          "p25": 847.5,
+          "min": 469,
+          "p25": 739.75,
           "median": 865,
-          "p75": 882.5,
-          "max": 900,
-          "n": 2,
+          "p75": 940,
+          "max": 1060,
+          "n": 4,
           "example": {
-            "title": "Kaanlar Tereyağı 500 Gr",
-            "store": "Siteler Akdeniz Mersin",
-            "packPrice": 415
+            "title": "Milkten Tereyağı 1 Kg",
+            "store": "Şehir Hastanesi Toroslar Mersin",
+            "packPrice": 469
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "eggs": {
       "unit": "pcs",
@@ -1126,22 +1113,48 @@
         "min": 5.97,
         "p25": 7,
         "median": 7.27,
-        "p75": 9.75,
+        "p75": 9.5,
         "max": 12.65,
-        "n": 15
+        "n": 13
       },
       "chains": {
         "migros": {
-          "min": 6,
-          "p25": 6.75,
-          "median": 7,
-          "p75": 7.75,
-          "max": 9.99,
+          "min": 6.33,
+          "p25": 7.03,
+          "median": 7.3,
+          "p75": 8.2,
+          "max": 10.82,
           "n": 4,
           "example": {
             "title": "Bilken Beyaz Yumurta M Boy 30 Adet",
-            "store": "Mersin Çarşı M Migros",
-            "packPrice": 179.95
+            "store": "Mustafa Kemal Mh Mersin M",
+            "packPrice": 189.95
+          }
+        },
+        "a101": {
+          "min": 6.3,
+          "p25": 6.54,
+          "median": 6.79,
+          "p75": 7.03,
+          "max": 7.27,
+          "n": 2,
+          "example": {
+            "title": "Yumurta M Boy 53-62 Gr 30 Adet",
+            "store": "Fuat Morel Yenişehir Mersin",
+            "packPrice": 189
+          }
+        },
+        "bim": {
+          "min": 7.27,
+          "p25": 7.83,
+          "median": 8.39,
+          "p75": 8.94,
+          "max": 9.5,
+          "n": 2,
+          "example": {
+            "title": "Bili Bili Yumurta 15 Adet",
+            "store": "3 Ocakakdenizmersin",
+            "packPrice": 109
           }
         },
         "carrefour": {
@@ -1159,57 +1172,44 @@
         },
         "tarim_kredi": {
           "min": 5.97,
-          "p25": 6.49,
-          "median": 7,
-          "p75": 8.9,
-          "max": 10.8,
-          "n": 3,
+          "p25": 6.23,
+          "median": 6.49,
+          "p75": 6.74,
+          "max": 7,
+          "n": 2,
           "example": {
             "title": "Nurtav Yumurta M Boy 30 Adet",
             "store": "Mersin Akdeniz Esirgeme",
             "packPrice": 179
           }
-        },
-        "bim": {
-          "min": 7.27,
-          "p25": 7.83,
-          "median": 8.39,
-          "p75": 8.94,
-          "max": 9.5,
-          "n": 2,
-          "example": {
-            "title": "Bili Bili Yumurta 15 Adet",
-            "store": "Eski Otogarakdenizmersin",
-            "packPrice": 109
-          }
-        },
-        "sok": {
-          "min": 5.97,
-          "p25": 6.49,
-          "median": 7,
-          "p75": 8.25,
-          "max": 9.5,
-          "n": 3,
-          "example": {
-            "title": "Anadolu Çiftliği Yumurta 53-62 Gr 30 Adet",
-            "store": "Mersin 160 Cadde",
-            "packPrice": 179
-          }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "chicken": {
       "unit": "kg",
       "all": {
         "min": 79,
-        "p25": 109.95,
+        "p25": 109.73,
         "median": 135,
-        "p75": 149.95,
+        "p75": 147.48,
         "max": 349,
-        "n": 17
+        "n": 19
       },
       "chains": {
+        "sok": {
+          "min": 135,
+          "p25": 135,
+          "median": 135,
+          "p75": 135,
+          "max": 135,
+          "n": 2,
+          "example": {
+            "title": "Keskinoğlu Bütün Piliç 1 Kg",
+            "store": "Izmir Hatay Siteler",
+            "packPrice": 135
+          }
+        },
         "bim": {
           "min": 79,
           "p25": 97.5,
@@ -1219,21 +1219,21 @@
           "n": 6,
           "example": {
             "title": "Erpiliç Donuk Bütün Piliç 1 Kg",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 79
           }
         },
         "a101": {
-          "min": 129.5,
-          "p25": 129.5,
+          "min": 119.5,
+          "p25": 124.5,
           "median": 129.5,
           "p75": 129.5,
           "max": 129.5,
-          "n": 2,
+          "n": 3,
           "example": {
-            "title": "Keskinoğlu Dondurulmuş Poşetli Bütün Piliç 1 Kg",
-            "store": "Siteler Akdeniz Mersin",
-            "packPrice": 129.5
+            "title": "Banvit Dondurulmuş Bütün Piliç Poşet 1 Kg",
+            "store": "Karaisalı Toroslar Mersin",
+            "packPrice": 119.5
           }
         },
         "carrefour": {
@@ -1251,14 +1251,14 @@
         },
         "migros": {
           "min": 89.95,
-          "p25": 104.95,
+          "p25": 97.45,
           "median": 129.95,
-          "p75": 152.45,
-          "max": 159.95,
+          "p75": 162.45,
+          "max": 169.95,
           "n": 4,
           "example": {
             "title": "Uzman Kasap Poşetli Bütün Piliç 1 Kg",
-            "store": "Mersin Çarşı M Migros",
+            "store": "Korukent Mersin M",
             "packPrice": 89.95
           }
         },
@@ -1274,32 +1274,19 @@
             "store": "Mersin Akdeniz Esirgeme",
             "packPrice": 89.9
           }
-        },
-        "sok": {
-          "min": 135,
-          "p25": 135,
-          "median": 135,
-          "p75": 135,
-          "max": 135,
-          "n": 1,
-          "example": {
-            "title": "Tadpi Poşet Bütün Piliç 1 Kg",
-            "store": "Mersin 160 Cadde",
-            "packPrice": 135
-          }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "beef_mince": {
       "unit": "kg",
       "all": {
         "min": 587.5,
-        "p25": 639,
-        "median": 645,
-        "p75": 742.5,
+        "p25": 643.25,
+        "median": 724.5,
+        "p75": 825,
         "max": 825,
-        "n": 11
+        "n": 12
       },
       "chains": {
         "a101": {
@@ -1311,21 +1298,34 @@
           "n": 2,
           "example": {
             "title": "Ettat Dondurulmuş Dana Kıyma 1 Kg",
-            "store": "Hal Akdeniz Mersin",
+            "store": "Çavuşlu Toroslar Mersin",
             "packPrice": 645
           }
         },
+        "sok": {
+          "min": 825,
+          "p25": 825,
+          "median": 825,
+          "p75": 825,
+          "max": 825,
+          "n": 1,
+          "example": {
+            "title": "Lezzetlim Dana Kıyma 400 Gr",
+            "store": "Mersin Akbelen",
+            "packPrice": 330
+          }
+        },
         "migros": {
-          "min": 640,
-          "p25": 645,
-          "median": 650,
-          "p75": 655,
-          "max": 660,
+          "min": 800,
+          "p25": 806.25,
+          "median": 812.5,
+          "p75": 818.75,
+          "max": 825,
           "n": 2,
           "example": {
             "title": "Uzman Kasap Dana Kuzu Kıyma 400 Gr",
-            "store": "Uray Mersin M Migros",
-            "packPrice": 256
+            "store": "Yenişehir Mersin Mm Mıgros",
+            "packPrice": 320
           }
         },
         "tarim_kredi": {
@@ -1350,31 +1350,31 @@
           "n": 4,
           "example": {
             "title": "Bonfilet Dondurulmuş Dana Kuzu Kıyma 500 Gr",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 319
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "sunflower_oil": {
       "unit": "l",
       "all": {
         "min": 85.8,
         "p25": 95.8,
-        "median": 118.87,
-        "p75": 143.54,
+        "median": 117.97,
+        "p75": 139.96,
         "max": 253.27,
-        "n": 30
+        "n": 31
       },
       "chains": {
         "carrefour": {
           "min": 93.99,
-          "p25": 118.55,
-          "median": 119.49,
-          "p75": 137.47,
+          "p25": 118.35,
+          "median": 119.99,
+          "p75": 139.96,
           "max": 253.27,
-          "n": 8,
+          "n": 7,
           "example": {
             "title": "Orkide Ayçiçek Yağı Pet 5 Lt",
             "store": "Mersın Otogar Süper",
@@ -1382,29 +1382,29 @@
           }
         },
         "sok": {
-          "min": 95.8,
-          "p25": 103.1,
-          "median": 110.4,
-          "p75": 117.7,
+          "min": 125,
+          "p25": 125,
+          "median": 125,
+          "p75": 125,
           "max": 125,
-          "n": 2,
+          "n": 1,
           "example": {
-            "title": "Evin Ayçiçek Yağı Pet 5 Lt",
-            "store": "Mersin 160 Cadde",
-            "packPrice": 479
+            "title": "Evin Ayçiçek Yağı 1 Lt",
+            "store": "Mersin Kahve",
+            "packPrice": 125
           }
         },
         "migros": {
-          "min": 117.97,
-          "p25": 129.99,
-          "median": 167.48,
-          "p75": 201.21,
+          "min": 101.99,
+          "p25": 114.48,
+          "median": 139.98,
+          "p75": 183.72,
           "max": 253.27,
-          "n": 6,
+          "n": 8,
           "example": {
-            "title": "Migros Ayçiçek Yağı 2 Lt",
-            "store": "Uray Mersin M Migros",
-            "packPrice": 235.95
+            "title": "Abalı Ayçiçek Yağı 5 Lt",
+            "store": "Konsept Mersin Mm Mıgros",
+            "packPrice": 509.95
           }
         },
         "bim": {
@@ -1416,7 +1416,20 @@
           "n": 6,
           "example": {
             "title": "Turna Ayçiçek Yağı Pet Şişe 5 Lt",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
+            "packPrice": 429
+          }
+        },
+        "a101": {
+          "min": 85.8,
+          "p25": 90.7,
+          "median": 95.8,
+          "p75": 155.01,
+          "max": 180,
+          "n": 6,
+          "example": {
+            "title": "Safya Ayçiçek Yağı Pet 5 Lt",
+            "store": "Portakal Toroslar Mersin",
             "packPrice": 429
           }
         },
@@ -1432,41 +1445,28 @@
             "store": "Mersin Akdeniz Esirgeme",
             "packPrice": 449
           }
-        },
-        "a101": {
-          "min": 95.8,
-          "p25": 95.8,
-          "median": 139.33,
-          "p75": 174.75,
-          "max": 180,
-          "n": 5,
-          "example": {
-            "title": "Vera Ayçiçek Yağı Pet 5 Lt",
-            "store": "Siteler Akdeniz Mersin",
-            "packPrice": 479
-          }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "olive_oil": {
       "unit": "l",
       "all": {
         "min": 179.8,
-        "p25": 236.25,
-        "median": 310,
-        "p75": 394.95,
+        "p25": 241.88,
+        "median": 316.24,
+        "p75": 387.46,
         "max": 499.95,
-        "n": 27
+        "n": 30
       },
       "chains": {
         "carrefour": {
           "min": 232.98,
-          "p25": 279.99,
-          "median": 364.98,
-          "p75": 394.95,
+          "p25": 294.99,
+          "median": 372.49,
+          "p75": 392.46,
           "max": 459.9,
-          "n": 7,
+          "n": 8,
           "example": {
             "title": "Carrefour Riviera Zeytinyağı 2 Lt",
             "store": "Mersın Otogar Süper",
@@ -1475,68 +1475,68 @@
         },
         "bim": {
           "min": 179.8,
-          "p25": 193.45,
-          "median": 211.25,
-          "p75": 228.25,
+          "p25": 198,
+          "median": 209,
+          "p75": 224.5,
           "max": 239.5,
-          "n": 4,
+          "n": 5,
           "example": {
             "title": "Alsan Riviera Zeytinyağı 5 Lt",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 899
           }
         },
         "migros": {
           "min": 232.98,
-          "p25": 369.98,
-          "median": 409.95,
-          "p75": 419.98,
+          "p25": 351.21,
+          "median": 394.97,
+          "p75": 417.47,
           "max": 499.95,
-          "n": 9,
+          "n": 10,
           "example": {
             "title": "Migros Riviera Zeytinyağı 2 Lt",
-            "store": "Uray Mersin M Migros",
+            "store": "Çağdaşkent Mhmersin Mm",
             "packPrice": 465.95
           }
         },
         "a101": {
-          "min": 233,
-          "p25": 271.5,
+          "min": 299.5,
+          "p25": 304.75,
           "median": 310,
           "p75": 317.5,
           "max": 325,
           "n": 3,
           "example": {
-            "title": "Komili Riviera Zeytinyağı 3 Lt",
-            "store": "Siteler Akdeniz Mersin",
-            "packPrice": 699
+            "title": "Yudum Egemden Riviera Zeytinyağı 1 Lt",
+            "store": "Focus Toroslar Mersin",
+            "packPrice": 299.5
           }
         },
         "sok": {
           "min": 224.5,
           "p25": 242.88,
-          "median": 256.75,
-          "p75": 265.63,
-          "max": 269,
+          "median": 273.25,
+          "p75": 300.63,
+          "max": 310,
           "n": 4,
           "example": {
             "title": "Lio Riviera Zeytinyağı 2 Lt",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 449
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "sugar": {
       "unit": "kg",
       "all": {
-        "min": 43.33,
-        "p25": 48,
-        "median": 52.2,
-        "p75": 57.62,
+        "min": 45,
+        "p25": 49.67,
+        "median": 53.99,
+        "p75": 57.99,
         "max": 65,
-        "n": 28
+        "n": 29
       },
       "chains": {
         "bim": {
@@ -1548,20 +1548,20 @@
           "n": 6,
           "example": {
             "title": "Şafak Toz Şeker 5 Kg",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 225
           }
         },
         "a101": {
           "min": 47.8,
-          "p25": 49.85,
-          "median": 57.5,
-          "p75": 63.17,
+          "p25": 50.88,
+          "median": 60.34,
+          "p75": 63.63,
           "max": 65,
-          "n": 7,
+          "n": 8,
           "example": {
             "title": "Türkşeker Kristal Toz Şeker 5 Kg",
-            "store": "Çakmak Cadakdeniz Mersin",
+            "store": "Çukurova Toroslar Mersin",
             "packPrice": 239
           }
         },
@@ -1580,64 +1580,64 @@
         },
         "migros": {
           "min": 49.99,
-          "p25": 54.99,
-          "median": 57.99,
-          "p75": 61.64,
+          "p25": 54.74,
+          "median": 56.49,
+          "p75": 60.79,
           "max": 64.95,
-          "n": 7,
+          "n": 8,
           "example": {
             "title": "Türkşeker Kristal Toz Şeker 5 Kg",
-            "store": "Uray Mersin M Migros",
+            "store": "Çağdaşkent Mhmersin Mm",
             "packPrice": 249.95
           }
         },
         "carrefour": {
-          "min": 43.33,
-          "p25": 44.58,
-          "median": 47.5,
-          "p75": 51.87,
+          "min": 45,
+          "p25": 47.5,
+          "median": 49.99,
+          "p75": 53.75,
           "max": 57.5,
-          "n": 4,
+          "n": 3,
           "example": {
-            "title": "Carrefour Toz Şeker 3 Kg",
+            "title": "Carrefour Toz Şeker 1 Kg",
             "store": "Mersın Otogar Süper",
-            "packPrice": 130
+            "packPrice": 45
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "salt": {
       "unit": "kg",
       "all": {
         "min": 43.93,
-        "p25": 78.65,
-        "median": 178.85,
-        "p75": 220.91,
-        "max": 338.25,
-        "n": 14
+        "p25": 125,
+        "median": 139.9,
+        "p75": 211.8,
+        "max": 325.9,
+        "n": 13
       },
       "chains": {
         "migros": {
           "min": 43.93,
           "p25": 112.08,
-          "median": 197.8,
-          "p75": 225,
+          "median": 161.85,
+          "p75": 215.89,
           "max": 325.9,
           "n": 8,
           "example": {
             "title": "Salina İyotlu Sofra Tuzu 750 Gr",
-            "store": "Uray Mersin M Migros",
+            "store": "Çağdaşkent Mhmersin Mm",
             "packPrice": 32.95
           }
         },
         "carrefour": {
           "min": 58.63,
-          "p25": 145.08,
-          "median": 192.85,
-          "p75": 243.41,
-          "max": 338.25,
-          "n": 4,
+          "p25": 116.27,
+          "median": 173.9,
+          "p75": 192.85,
+          "max": 211.8,
+          "n": 3,
           "example": {
             "title": "Billur İyotlu Sofra Tuzu 1.5 Kg",
             "store": "Mersın Turgutreıs Süper",
@@ -1653,113 +1653,113 @@
           "n": 1,
           "example": {
             "title": "Billur Tuz İyotlu Sofra Tuzu Pet 500 Gr",
-            "store": "Siteler Akdeniz Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 62.5
           }
         },
         "sok": {
-          "min": 63.2,
-          "p25": 63.2,
-          "median": 63.2,
-          "p75": 63.2,
-          "max": 63.2,
+          "min": 125,
+          "p25": 125,
+          "median": 125,
+          "p75": 125,
+          "max": 125,
           "n": 1,
           "example": {
-            "title": "Anadolu Mutfağı İyotlu Tuz 125 Gr",
-            "store": "Mersin Mesudiye Mağaz",
-            "packPrice": 7.9
+            "title": "Billur Tuz İyotlu Sofra Tuzu Pet 500 Gr",
+            "store": "Mersin Karaisalı Cad",
+            "packPrice": 62.5
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "tea": {
       "unit": "kg",
       "all": {
-        "min": 250,
-        "p25": 389.95,
-        "median": 609.95,
-        "p75": 1799.88,
-        "max": 1874.88,
-        "n": 15
+        "min": 665.9,
+        "p25": 1799.88,
+        "median": 1837.38,
+        "p75": 1964.97,
+        "max": 1999.75,
+        "n": 10
       },
       "chains": {
-        "migros": {
-          "min": 389.95,
-          "p25": 407.45,
-          "median": 1114.92,
-          "p75": 1799.88,
-          "max": 1799.88,
-          "n": 6,
-          "example": {
-            "title": "Ofçay Tiryaki Dökme Çay 1 Kg",
-            "store": "Uray Mersin M Migros",
-            "packPrice": 389.95
-          }
-        },
         "carrefour": {
-          "min": 250,
-          "p25": 499.95,
-          "median": 665.9,
-          "p75": 1624.94,
+          "min": 665.9,
+          "p25": 1197.72,
+          "median": 1624.94,
+          "p75": 1874.88,
           "max": 1874.88,
-          "n": 7,
+          "n": 4,
           "example": {
-            "title": "Ofçay Hazine Dökme Çay 1 Kg",
+            "title": "Lipton Yellow Label Dökme Çay 500 Gr",
             "store": "Mersın Fuat Morel Mah",
-            "packPrice": 250
+            "packPrice": 332.95
           }
         },
-        "bim": {
-          "min": 349,
-          "p25": 356.5,
-          "median": 364,
-          "p75": 371.5,
-          "max": 379,
-          "n": 2,
+        "migros": {
+          "min": 1799.88,
+          "p25": 1799.88,
+          "median": 1799.88,
+          "p75": 1999.75,
+          "max": 1999.75,
+          "n": 5,
           "example": {
-            "title": "Ofçay Tiryaki Dökme Çay 1 Kg",
-            "store": "Eski Otogarakdenizmersin",
-            "packPrice": 349
+            "title": "Ahmad Tea English Breakfast Dökme Çay 400 Gr",
+            "store": "Çağdaşkent Mhmersin Mm",
+            "packPrice": 719.95
+          }
+        },
+        "sok": {
+          "min": 1995,
+          "p25": 1995,
+          "median": 1995,
+          "p75": 1995,
+          "max": 1995,
+          "n": 1,
+          "example": {
+            "title": "Ahmad Tea English Breakfast Siyah Dökme Çay 200 Gr",
+            "store": "Mersin Kahve",
+            "packPrice": 399
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "tomato_paste": {
       "unit": "kg",
       "all": {
         "min": 59.64,
-        "p25": 83.98,
-        "median": 106.33,
-        "p75": 143.92,
+        "p25": 84.1,
+        "median": 108.43,
+        "p75": 145.42,
         "max": 267.77,
-        "n": 35
+        "n": 36
       },
       "chains": {
         "migros": {
           "min": 83.07,
-          "p25": 110.97,
+          "p25": 112.59,
           "median": 136.94,
-          "p75": 168.94,
+          "p75": 170.12,
           "max": 267.77,
-          "n": 13,
+          "n": 15,
           "example": {
             "title": "Migros Domates Salçası 830 Gr",
-            "store": "Uray Mersin M Migros",
+            "store": "Çağdaşkent Mhmersin Mm",
             "packPrice": 68.95
           }
         },
         "a101": {
           "min": 81.33,
-          "p25": 85.3,
-          "median": 95,
-          "p75": 104.75,
+          "p25": 83.73,
+          "median": 100,
+          "p75": 106.33,
           "max": 142.42,
-          "n": 6,
+          "n": 5,
           "example": {
             "title": "Çokça Domates Salçası 28-30 Brix 830 Gr",
-            "store": "Siteler Akdeniz Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 67.5
           }
         },
@@ -1785,7 +1785,7 @@
           "n": 6,
           "example": {
             "title": "Sultan Gold Domates Salçası 830 Gr",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 49.5
           }
         },
@@ -1798,60 +1798,60 @@
           "n": 3,
           "example": {
             "title": "Bizim Vatan Domates Salçası 4.3 Kg",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 329
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "olives": {
       "unit": "kg",
       "all": {
         "min": 124.5,
         "p25": 198,
-        "median": 234,
-        "p75": 350,
+        "median": 258,
+        "p75": 477.78,
         "max": 686.25,
         "n": 25
       },
       "chains": {
         "bim": {
-          "min": 139,
+          "min": 185,
           "p25": 185,
           "median": 185,
-          "p75": 198,
-          "max": 234,
-          "n": 5,
+          "p75": 191.5,
+          "max": 198,
+          "n": 3,
           "example": {
-            "title": "İnci Siyah Zeytin 291-350 Kalibre 1 Kg",
-            "store": "Eski Otogarakdenizmersin",
-            "packPrice": 139
+            "title": "Marmarabirlik Siyah Zeytin 261-290 1 Kg",
+            "store": "3 Ocakakdenizmersin",
+            "packPrice": 185
           }
         },
         "migros": {
           "min": 220,
-          "p25": 263.78,
-          "median": 350,
-          "p75": 632.15,
+          "p25": 300.8,
+          "median": 444.5,
+          "p75": 617.82,
           "max": 686.25,
-          "n": 7,
+          "n": 10,
           "example": {
             "title": "Gürağaç Doğal Siyah Zeytin 500 Gr",
-            "store": "Mersin Çarşı M Migros",
+            "store": "Çağdaşkent Mhmersin Mm",
             "packPrice": 110
           }
         },
         "a101": {
           "min": 124.5,
-          "p25": 194.97,
-          "median": 230,
-          "p75": 307.69,
+          "p25": 168.5,
+          "median": 224.38,
+          "p75": 289.69,
           "max": 477.78,
           "n": 7,
           "example": {
             "title": "Zeo 2XS-3XS Salamura Siyah Zeytin 2 Kg",
-            "store": "Siteler Akdeniz Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 249
           }
         },
@@ -1864,7 +1864,7 @@
           "n": 2,
           "example": {
             "title": "Lio Salamura Siyah Zeytin 381-460 2 Kg",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 299
           }
         },
@@ -1883,11 +1883,11 @@
         },
         "tarim_kredi": {
           "min": 199.29,
-          "p25": 264.15,
-          "median": 329,
-          "p75": 445.75,
-          "max": 562.5,
-          "n": 3,
+          "p25": 231.72,
+          "median": 264.15,
+          "p75": 296.57,
+          "max": 329,
+          "n": 2,
           "example": {
             "title": "Marmarabirlik Siyah Zeytin 4XS 1.4 Kg",
             "store": "Mersin Toroslar Mustafa Kemal",
@@ -1895,32 +1895,19 @@
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "tomatoes": {
       "unit": "kg",
       "all": {
         "min": 89,
-        "p25": 89.95,
-        "median": 99,
-        "p75": 109.95,
-        "max": 171.8,
-        "n": 13
+        "p25": 99,
+        "median": 99.95,
+        "p75": 126.98,
+        "max": 191.8,
+        "n": 15
       },
       "chains": {
-        "sok": {
-          "min": 89,
-          "p25": 91.5,
-          "median": 94,
-          "p75": 96.5,
-          "max": 99,
-          "n": 2,
-          "example": {
-            "title": "Domates 1 Kg",
-            "store": "Mersin Yenimahalle",
-            "packPrice": 89
-          }
-        },
         "tarim_kredi": {
           "min": 89,
           "p25": 89,
@@ -1934,32 +1921,6 @@
             "packPrice": 89
           }
         },
-        "a101": {
-          "min": 89.5,
-          "p25": 110.08,
-          "median": 130.65,
-          "p75": 151.23,
-          "max": 171.8,
-          "n": 2,
-          "example": {
-            "title": "Domates 1 Kg",
-            "store": "Siteler Akdeniz Mersin",
-            "packPrice": 89.5
-          }
-        },
-        "migros": {
-          "min": 89.95,
-          "p25": 89.95,
-          "median": 89.95,
-          "p75": 89.95,
-          "max": 89.95,
-          "n": 1,
-          "example": {
-            "title": "Domates 1 Kg",
-            "store": "Mithat Toroğlu Cad Mersin M",
-            "packPrice": 89.95
-          }
-        },
         "bim": {
           "min": 99,
           "p25": 99,
@@ -1969,8 +1930,47 @@
           "n": 3,
           "example": {
             "title": "Domates 1 Kg",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 99
+          }
+        },
+        "sok": {
+          "min": 99,
+          "p25": 109,
+          "median": 119,
+          "p75": 134,
+          "max": 149,
+          "n": 3,
+          "example": {
+            "title": "Domates 1 Kg",
+            "store": "Mersin Ekici",
+            "packPrice": 99
+          }
+        },
+        "a101": {
+          "min": 99.5,
+          "p25": 144.65,
+          "median": 189.8,
+          "p75": 190.8,
+          "max": 191.8,
+          "n": 3,
+          "example": {
+            "title": "Domates 1 Kg",
+            "store": "Focus Toroslar Mersin",
+            "packPrice": 99.5
+          }
+        },
+        "migros": {
+          "min": 99.95,
+          "p25": 99.95,
+          "median": 99.95,
+          "p75": 99.95,
+          "max": 99.95,
+          "n": 1,
+          "example": {
+            "title": "Domates 1 Kg",
+            "store": "Çağdaşkent Mhmersin Mm",
+            "packPrice": 99.95
           }
         },
         "carrefour": {
@@ -1987,19 +1987,32 @@
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "potatoes": {
       "unit": "kg",
       "all": {
-        "min": 34.5,
-        "p25": 38.25,
-        "median": 39.5,
+        "min": 27.5,
+        "p25": 32.75,
+        "median": 37,
         "p75": 39.6,
         "max": 39.9,
         "n": 4
       },
       "chains": {
+        "sok": {
+          "min": 27.5,
+          "p25": 27.5,
+          "median": 27.5,
+          "p75": 27.5,
+          "max": 27.5,
+          "n": 1,
+          "example": {
+            "title": "Patates 1 Kg",
+            "store": "Izmir Hatay Siteler",
+            "packPrice": 27.5
+          }
+        },
         "tarim_kredi": {
           "min": 34.5,
           "p25": 34.5,
@@ -2022,20 +2035,7 @@
           "n": 1,
           "example": {
             "title": "Patates 1 Kg",
-            "store": "Eski Otogarakdenizmersin",
-            "packPrice": 39.5
-          }
-        },
-        "sok": {
-          "min": 39.5,
-          "p25": 39.5,
-          "median": 39.5,
-          "p75": 39.5,
-          "max": 39.5,
-          "n": 1,
-          "example": {
-            "title": "Patates 1 Kg",
-            "store": "Mersin 160 Cadde",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 39.5
           }
         },
@@ -2048,12 +2048,12 @@
           "n": 1,
           "example": {
             "title": "Patates 1 Kg",
-            "store": "Siteler Akdeniz Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 39.9
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "onions": {
       "unit": "kg",
@@ -2088,7 +2088,7 @@
           "n": 1,
           "example": {
             "title": "Kuru Soğan Dökme 1 Kg",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 39.5
           }
         },
@@ -2101,7 +2101,7 @@
           "n": 1,
           "example": {
             "title": "Kuru Soğan Dökme 1 Kg",
-            "store": "Uray Mersin M Migros",
+            "store": "Mjet Pozcu Evo Mersin",
             "packPrice": 39.95
           }
         },
@@ -2119,7 +2119,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "cucumbers": {
       "unit": "kg",
@@ -2127,8 +2127,8 @@
         "min": 139.9,
         "p25": 154.94,
         "median": 164.48,
-        "p75": 176.5,
-        "max": 199,
+        "p75": 171.5,
+        "max": 179,
         "n": 4
       },
       "chains": {
@@ -2154,25 +2154,25 @@
           "n": 1,
           "example": {
             "title": "Çengelköy Salatalık 1 Kg",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 169
           }
         },
         "a101": {
-          "min": 199,
-          "p25": 199,
-          "median": 199,
-          "p75": 199,
-          "max": 199,
+          "min": 179,
+          "p25": 179,
+          "median": 179,
+          "p75": 179,
+          "max": 179,
           "n": 1,
           "example": {
             "title": "Çengelköy Salatalık 500 Gr",
-            "store": "Siteler Akdeniz Mersin",
-            "packPrice": 99.5
+            "store": "Focus Toroslar Mersin",
+            "packPrice": 89.5
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "peppers": {
       "unit": "kg",
@@ -2180,8 +2180,8 @@
         "min": 109,
         "p25": 109.71,
         "median": 114.95,
-        "p75": 131.21,
-        "max": 165,
+        "p75": 135.71,
+        "max": 183,
         "n": 4
       },
       "chains": {
@@ -2194,7 +2194,7 @@
           "n": 1,
           "example": {
             "title": "Sivri Biber 1 Kg",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 109
           }
         },
@@ -2220,32 +2220,32 @@
           "n": 1,
           "example": {
             "title": "Sivri Biber 1 Kg",
-            "store": "Mithat Toroğlu Cad Mersin M",
+            "store": "Çağdaşkent Mhmersin Mm",
             "packPrice": 119.95
           }
         },
         "a101": {
-          "min": 165,
-          "p25": 165,
-          "median": 165,
-          "p75": 165,
-          "max": 165,
+          "min": 183,
+          "p25": 183,
+          "median": 183,
+          "p75": 183,
+          "max": 183,
           "n": 1,
           "example": {
             "title": "Sivri Biber Paket 300 Gr",
-            "store": "Siteler Akdeniz Mersin",
-            "packPrice": 49.5
+            "store": "Focus Toroslar Mersin",
+            "packPrice": 54.9
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "apples": {
       "unit": "kg",
       "all": {
         "min": 39,
-        "p25": 59.95,
-        "median": 69.5,
+        "p25": 64.47,
+        "median": 69.9,
         "p75": 74.47,
         "max": 99.95,
         "n": 19
@@ -2260,7 +2260,7 @@
           "n": 5,
           "example": {
             "title": "Ekonomik Elma 1 Kg",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 39
           }
         },
@@ -2273,7 +2273,7 @@
           "n": 3,
           "example": {
             "title": "Golden Elma 1 Kg",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 69.9
           }
         },
@@ -2299,7 +2299,7 @@
           "n": 3,
           "example": {
             "title": "Golden Elma 1 Kg",
-            "store": "Siteler Akdeniz Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 69.5
           }
         },
@@ -2317,30 +2317,30 @@
           }
         },
         "migros": {
-          "min": 59.95,
-          "p25": 59.95,
-          "median": 59.95,
-          "p75": 59.95,
-          "max": 59.95,
+          "min": 69.95,
+          "p25": 69.95,
+          "median": 69.95,
+          "p75": 69.95,
+          "max": 69.95,
           "n": 1,
           "example": {
             "title": "Starking Elma 1 Kg",
-            "store": "Uray Mersin M Migros",
-            "packPrice": 59.95
+            "store": "Mjet Pozcu Evo Mersin",
+            "packPrice": 69.95
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "bananas": {
       "unit": "kg",
       "all": {
         "min": 79.9,
-        "p25": 92.34,
-        "median": 101.75,
-        "p75": 124.68,
-        "max": 149.95,
-        "n": 10
+        "p25": 94.73,
+        "median": 109,
+        "p75": 131.95,
+        "max": 159.95,
+        "n": 11
       },
       "chains": {
         "tarim_kredi": {
@@ -2365,7 +2365,7 @@
           "n": 2,
           "example": {
             "title": "Yerli Muz 1 Kg",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 87
           }
         },
@@ -2378,7 +2378,7 @@
           "n": 2,
           "example": {
             "title": "Yerli Muz 1 Kg",
-            "store": "Mersın Otogar Süper",
+            "store": "Mersın Turgutreıs Süper",
             "packPrice": 89.95
           }
         },
@@ -2391,46 +2391,46 @@
           "n": 2,
           "example": {
             "title": "Yerli Muz 1 Kg",
-            "store": "Toros Devlet Hastanesi Akdeniz Mersin",
+            "store": "Çukurova Toroslar Mersin",
             "packPrice": 99.5
           }
         },
         "migros": {
-          "min": 99.5,
-          "p25": 109.61,
-          "median": 119.73,
-          "p75": 129.84,
-          "max": 139.95,
+          "min": 99.95,
+          "p25": 114.95,
+          "median": 129.95,
+          "p75": 144.95,
+          "max": 159.95,
           "n": 2,
           "example": {
             "title": "Yerli Muz 1 Kg",
-            "store": "Çiftçiler Cd Mersin M Migros",
-            "packPrice": 99.5
+            "store": "Çağdaşkent Mhmersin Mm",
+            "packPrice": 99.95
           }
         },
         "sok": {
-          "min": 104,
-          "p25": 104,
-          "median": 104,
-          "p75": 104,
-          "max": 104,
-          "n": 1,
+          "min": 109,
+          "p25": 116.5,
+          "median": 124,
+          "p75": 131.5,
+          "max": 139,
+          "n": 2,
           "example": {
             "title": "Yerli Muz 1 Kg",
-            "store": "Mersin Yenimahalle",
-            "packPrice": 104
+            "store": "Mersin Kahve",
+            "packPrice": 109
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "oranges": {
       "unit": "kg",
       "all": {
         "min": 29,
         "p25": 35,
-        "median": 39,
-        "p75": 39.95,
+        "median": 37.5,
+        "p75": 39.5,
         "max": 49.95,
         "n": 9
       },
@@ -2448,6 +2448,19 @@
             "packPrice": 29
           }
         },
+        "migros": {
+          "min": 37.5,
+          "p25": 37.5,
+          "median": 37.5,
+          "p75": 37.5,
+          "max": 37.5,
+          "n": 1,
+          "example": {
+            "title": "Portakal 1 Kg",
+            "store": "Mustafa Kemal Mh Mersin M",
+            "packPrice": 37.5
+          }
+        },
         "bim": {
           "min": 35,
           "p25": 36,
@@ -2457,7 +2470,7 @@
           "n": 2,
           "example": {
             "title": "Portakal Sıkmalık 1 Kg",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 35
           }
         },
@@ -2470,21 +2483,8 @@
           "n": 2,
           "example": {
             "title": "Sıkmalık Portakal File 1 Kg",
-            "store": "Beşyol Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 35.9
-          }
-        },
-        "migros": {
-          "min": 39.95,
-          "p25": 39.95,
-          "median": 39.95,
-          "p75": 39.95,
-          "max": 39.95,
-          "n": 1,
-          "example": {
-            "title": "Portakal 1 Kg",
-            "store": "Uray Mersin M Migros",
-            "packPrice": 39.95
           }
         },
         "sok": {
@@ -2496,7 +2496,7 @@
           "n": 1,
           "example": {
             "title": "Portakal 1 Kg",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 49.9
           }
         },
@@ -2514,7 +2514,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "water": {
       "unit": "l",
@@ -2522,9 +2522,9 @@
         "min": 7.2,
         "p25": 7.2,
         "median": 8.9,
-        "p75": 11.24,
+        "p75": 10.98,
         "max": 12.2,
-        "n": 15
+        "n": 13
       },
       "chains": {
         "bim": {
@@ -2536,20 +2536,20 @@
           "n": 1,
           "example": {
             "title": "Su 5 Lt",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 36
           }
         },
         "a101": {
           "min": 7.2,
-          "p25": 7.2,
-          "median": 7.2,
-          "p75": 9.7,
+          "p25": 8.45,
+          "median": 9.7,
+          "p75": 10.95,
           "max": 12.2,
-          "n": 3,
+          "n": 2,
           "example": {
             "title": "Su 5 Lt",
-            "store": "Siteler Akdeniz Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 36
           }
         },
@@ -2568,14 +2568,14 @@
         },
         "migros": {
           "min": 7.3,
-          "p25": 8.99,
-          "median": 10.98,
-          "p75": 11.5,
-          "max": 11.8,
-          "n": 5,
+          "p25": 8.57,
+          "median": 9.99,
+          "p75": 11.11,
+          "max": 11.5,
+          "n": 4,
           "example": {
             "title": "İdeal Su 5 Lt",
-            "store": "Uray Mersin M Migros",
+            "store": "Çağdaşkent Mhmersin Mm",
             "packPrice": 36.5
           }
         },
@@ -2601,47 +2601,47 @@
           "n": 1,
           "example": {
             "title": "Saka Doğal Mineralli Su 5 Lt",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 44.5
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "toilet_paper": {
       "unit": "pcs",
       "all": {
         "min": 6.62,
-        "p25": 7.79,
-        "median": 9.31,
-        "p75": 13.13,
+        "p25": 7.94,
+        "median": 9.37,
+        "p75": 16.56,
         "max": 23.75,
-        "n": 28
+        "n": 29
       },
       "chains": {
         "migros": {
           "min": 7.97,
-          "p25": 10.5,
-          "median": 16.56,
-          "p75": 20.83,
+          "p25": 14.53,
+          "median": 20,
+          "p75": 22.29,
           "max": 23.75,
-          "n": 9,
+          "n": 11,
           "example": {
             "title": "Viva Tuvalet Kağıdı 16 Adet",
-            "store": "Uray Mersin M Migros",
+            "store": "Çağdaşkent Mhmersin Mm",
             "packPrice": 127.5
           }
         },
         "sok": {
           "min": 7.94,
-          "p25": 7.94,
-          "median": 7.94,
-          "p75": 7.94,
-          "max": 7.94,
+          "p25": 8.22,
+          "median": 8.5,
+          "p75": 8.78,
+          "max": 9.06,
           "n": 2,
           "example": {
             "title": "Confort Tuvalet Kağıdı 16 Adet",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 127
           }
         },
@@ -2649,26 +2649,26 @@
           "min": 6.62,
           "p25": 7.15,
           "median": 7.39,
-          "p75": 7.47,
-          "max": 7.48,
+          "p75": 7.5,
+          "max": 7.6,
           "n": 4,
           "example": {
             "title": "Maylo Bambu 3 Katlı Tuvalet Kağıdı 40 Adet",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 265
           }
         },
         "carrefour": {
-          "min": 7,
-          "p25": 7.81,
-          "median": 9.37,
-          "p75": 12.5,
-          "max": 18.75,
-          "n": 9,
+          "min": 7.5,
+          "p25": 7.93,
+          "median": 9,
+          "p75": 9.89,
+          "max": 12.5,
+          "n": 8,
           "example": {
-            "title": "Carrefour 3 Katlı 130 Yaprak Tuvalet Kağıdı 40 Adet",
+            "title": "Carrefour Eco Planet Tuvalet Kağıdı 32'li",
             "store": "Mersın Turgutreıs Süper",
-            "packPrice": 279.95
+            "packPrice": 239.95
           }
         },
         "tarim_kredi": {
@@ -2693,22 +2693,22 @@
           "n": 1,
           "example": {
             "title": "Familia Plus Natural Tuvalet Kağıdı 32 Adet",
-            "store": "Siteler Akdeniz Mersin",
+            "store": "Focus Toroslar Mersin",
             "packPrice": 290
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "laundry": {
       "unit": "kg",
       "all": {
         "min": 38.12,
-        "p25": 42.16,
-        "median": 59.67,
-        "p75": 74.98,
-        "max": 88.12,
-        "n": 11
+        "p25": 44.88,
+        "median": 72.82,
+        "p75": 84.37,
+        "max": 206.63,
+        "n": 14
       },
       "chains": {
         "tarim_kredi": {
@@ -2727,27 +2727,27 @@
         "migros": {
           "min": 74.99,
           "p25": 74.99,
-          "median": 74.99,
-          "p75": 74.99,
-          "max": 74.99,
-          "n": 1,
+          "median": 84.99,
+          "p75": 122.9,
+          "max": 206.63,
+          "n": 4,
           "example": {
             "title": "Ariel Dağ Esintisi Toz Çamaşır Deterjanı 4 Kg",
-            "store": "Mersin Çarşı M Migros",
+            "store": "Çağdaşkent Mhmersin Mm",
             "packPrice": 299.95
           }
         },
         "a101": {
-          "min": 59.67,
-          "p25": 67.32,
+          "min": 46.53,
+          "p25": 60.75,
           "median": 74.97,
           "p75": 81.55,
           "max": 88.12,
           "n": 3,
           "example": {
-            "title": "Ariel Oxi Renkliler Toz Çamaşır Deterjanı 3 Kg",
-            "store": "Siteler Akdeniz Mersin",
-            "packPrice": 179
+            "title": "Omo Sık Yıkananlar Toz Çamaşır Deterjanı 7.5 Kg",
+            "store": "Çukurova Toroslar Mersin",
+            "packPrice": 349
           }
         },
         "bim": {
@@ -2759,7 +2759,7 @@
           "n": 2,
           "example": {
             "title": "Omo Active Oxygen Beyazlar İçin Toz Çamaşır Deterjanı 9 Kg",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 399
           }
         },
@@ -2777,82 +2777,69 @@
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "dish_soap": {
       "unit": "l",
       "all": {
-        "min": 34.99,
-        "p25": 79.7,
-        "median": 102.32,
-        "p75": 146.98,
+        "min": 42.5,
+        "p25": 89.27,
+        "median": 120.06,
+        "p75": 165.98,
         "max": 235.31,
-        "n": 36
+        "n": 34
       },
       "chains": {
-        "bim": {
-          "min": 42.5,
-          "p25": 47.25,
-          "median": 60,
-          "p75": 91.54,
-          "max": 229.23,
-          "n": 9,
+        "migros": {
+          "min": 68.29,
+          "p25": 94.62,
+          "median": 137.75,
+          "p75": 147.45,
+          "max": 230.69,
+          "n": 15,
           "example": {
-            "title": "Senfoni Sıvı Bulaşık Deterjanı 4 Lt",
-            "store": "Eski Otogarakdenizmersin",
-            "packPrice": 170
+            "title": "Peros Limon Sıvı Bulaşık Deterjanı 3.88 Lt",
+            "store": "Çağdaşkent Mhmersin Mm",
+            "packPrice": 264.95
           }
         },
-        "migros": {
-          "min": 34.99,
-          "p25": 89.27,
-          "median": 130.04,
-          "p75": 146.98,
-          "max": 230.69,
-          "n": 12,
+        "bim": {
+          "min": 42.5,
+          "p25": 51.78,
+          "median": 83.33,
+          "p75": 98.85,
+          "max": 229.23,
+          "n": 7,
           "example": {
-            "title": "Migros Limon Kokulu Sıvı Bulaşık Deterjanı 4 Lt",
-            "store": "Uray Mersin M Migros",
-            "packPrice": 139.95
+            "title": "Senfoni Sıvı Bulaşık Deterjanı 4 Lt",
+            "store": "3 Ocakakdenizmersin",
+            "packPrice": 170
           }
         },
         "tarim_kredi": {
           "min": 82.67,
-          "p25": 90.57,
-          "median": 100.73,
-          "p75": 129.04,
+          "p25": 87.94,
+          "median": 93.2,
+          "p75": 142.31,
           "max": 191.42,
-          "n": 4,
+          "n": 3,
           "example": {
             "title": "Elit Sıvı Bulaşık Deterjanı 750 Ml",
             "store": "Mersin Akdeniz Esirgeme",
             "packPrice": 62
           }
         },
-        "a101": {
-          "min": 78.67,
-          "p25": 78.92,
-          "median": 79.17,
-          "p75": 154.2,
-          "max": 229.23,
-          "n": 3,
-          "example": {
-            "title": "All Natura Sıvı Bulaşık Deterjanı 750 Ml",
-            "store": "Hal Akdeniz Mersin",
-            "packPrice": 59
-          }
-        },
         "carrefour": {
-          "min": 116.62,
+          "min": 93.27,
           "p25": 137.75,
           "median": 222.19,
           "p75": 235.31,
           "max": 235.31,
           "n": 5,
           "example": {
-            "title": "Asperox Sparx Elma Kokulu Sıvı Bulaşık Deterjanı 1.2 Lt",
-            "store": "Mersın Otogar Süper",
-            "packPrice": 139.95
+            "title": "Tursil Limonlu Sıvı Bulaşık Deterjanı 750 Ml",
+            "store": "Mersın Fuat Morel Mah",
+            "packPrice": 69.95
           }
         },
         "sok": {
@@ -2864,24 +2851,50 @@
           "n": 3,
           "example": {
             "title": "Mintax Sıvı Bulaşık Deterjanı Losyon 750 Ml",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 59.9
+          }
+        },
+        "a101": {
+          "min": 229.23,
+          "p25": 229.23,
+          "median": 229.23,
+          "p75": 229.23,
+          "max": 229.23,
+          "n": 1,
+          "example": {
+            "title": "Fairy Sıvı Bulaşık Deterjanı Limon 650 Ml",
+            "store": "Focus Toroslar Mersin",
+            "packPrice": 149
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "shampoo": {
       "unit": "l",
       "all": {
         "min": 199.92,
-        "p25": 350,
+        "p25": 360.25,
         "median": 476.85,
-        "p75": 622.5,
-        "max": 754.55,
-        "n": 31
+        "p75": 657.02,
+        "max": 1110.97,
+        "n": 27
       },
       "chains": {
+        "migros": {
+          "min": 199.92,
+          "p25": 309.9,
+          "median": 476.85,
+          "p75": 673.21,
+          "max": 1110.97,
+          "n": 11,
+          "example": {
+            "title": "Migros 2si1 Arada Şampuan 600 Ml",
+            "store": "Yusuf Kılıç Mh Mersin M Migros",
+            "packPrice": 119.95
+          }
+        },
         "bim": {
           "min": 214.29,
           "p25": 398,
@@ -2891,96 +2904,83 @@
           "n": 5,
           "example": {
             "title": "Capitol Işıldayan Saçlar Şampuan 700 Ml",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 150
           }
         },
         "a101": {
-          "min": 248.96,
-          "p25": 331.67,
-          "median": 448.75,
-          "p75": 591.04,
-          "max": 622.5,
-          "n": 8,
+          "min": 276.67,
+          "p25": 398,
+          "median": 547.5,
+          "p75": 580.56,
+          "max": 647.5,
+          "n": 5,
           "example": {
-            "title": "İpek Dökülen Saçlar Şampuan 480 Ml",
-            "store": "Siteler Akdeniz Mersin",
-            "packPrice": 119.5
+            "title": "Bioblas Keratin & Hyaluron Şampuan 900 Ml",
+            "store": "Focus Toroslar Mersin",
+            "packPrice": 249
           }
         },
         "tarim_kredi": {
-          "min": 255.71,
-          "p25": 289.11,
-          "median": 322.5,
-          "p75": 361.13,
+          "min": 322.5,
+          "p25": 341.81,
+          "median": 361.13,
+          "p75": 380.44,
           "max": 399.75,
-          "n": 3,
+          "n": 2,
           "example": {
-            "title": "Elit Doğal Zeytinyağlı Şampuan 700 Ml",
+            "title": "Elidor Şampuan Çeşitleri 400 Ml",
             "store": "Mersin Akdeniz Esirgeme",
-            "packPrice": 179
-          }
-        },
-        "migros": {
-          "min": 199.92,
-          "p25": 399.9,
-          "median": 499.87,
-          "p75": 666.53,
-          "max": 687.38,
-          "n": 9,
-          "example": {
-            "title": "Migros 2si1 Arada Şampuan 600 Ml",
-            "store": "Uray Mersin M Migros",
-            "packPrice": 119.95
+            "packPrice": 129
           }
         },
         "sok": {
           "min": 247.92,
-          "p25": 350,
-          "median": 458.34,
-          "p75": 608.54,
-          "max": 622.5,
-          "n": 6,
+          "p25": 360.48,
+          "median": 522.75,
+          "p75": 674.26,
+          "max": 754.55,
+          "n": 4,
           "example": {
             "title": "İpek Yağ Hazinesi Şampuan 480 Ml",
-            "store": "Mersin 160 Cadde",
+            "store": "Mersin Kahve",
             "packPrice": 119
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     },
     "diapers": {
       "unit": "pcs",
       "all": {
         "min": 3.08,
-        "p25": 4.41,
-        "median": 5.91,
-        "p75": 7.06,
-        "max": 17.21,
-        "n": 26
+        "p25": 4.4,
+        "median": 6.13,
+        "p75": 7.3,
+        "max": 18.21,
+        "n": 25
       },
       "chains": {
         "bim": {
           "min": 4.29,
-          "p25": 4.84,
-          "median": 5.69,
-          "p75": 6.69,
+          "p25": 4.96,
+          "median": 5.99,
+          "p75": 6.79,
           "max": 8.42,
           "n": 11,
           "example": {
             "title": "Jenny & Willy Maxi Bebek Bezi 100 Adet",
-            "store": "Eski Otogarakdenizmersin",
+            "store": "3 Ocakakdenizmersin",
             "packPrice": 429
           }
         },
         "carrefour": {
           "min": 4.32,
-          "p25": 5.02,
-          "median": 6.41,
-          "p75": 7.58,
+          "p25": 4.71,
+          "median": 6.29,
+          "p75": 7.65,
           "max": 17.21,
-          "n": 11,
+          "n": 10,
           "example": {
             "title": "Molfix Bebek Bezi Yenidoğan 40 Adet",
             "store": "Mersın Lımonluk Hıper",
@@ -2989,11 +2989,11 @@
         },
         "tarim_kredi": {
           "min": 3.08,
-          "p25": 3.69,
-          "median": 4.3,
-          "p75": 5.62,
-          "max": 6.93,
-          "n": 3,
+          "p25": 3.39,
+          "median": 3.69,
+          "p75": 4,
+          "max": 4.3,
+          "n": 2,
           "example": {
             "title": "Baby Turco Doğadan Ultra Maxi Bebek Bezi 104 Adet",
             "store": "Mersin Toroslar Yörük",
@@ -3001,20 +3001,33 @@
           }
         },
         "a101": {
-          "min": 5.5,
-          "p25": 5.5,
-          "median": 5.5,
-          "p75": 5.5,
-          "max": 5.5,
+          "min": 6.15,
+          "p25": 6.15,
+          "median": 6.15,
+          "p75": 6.15,
+          "max": 6.15,
           "n": 1,
           "example": {
             "title": "Sleepy Natural Double Soft Ultra Junior Bebek Bezi 78 Adet",
-            "store": "Siteler Akdeniz Mersin",
-            "packPrice": 429
+            "store": "Akbelen Toroslar Mersin",
+            "packPrice": 480
+          }
+        },
+        "migros": {
+          "min": 18.21,
+          "p25": 18.21,
+          "median": 18.21,
+          "p75": 18.21,
+          "max": 18.21,
+          "n": 1,
+          "example": {
+            "title": "Prima Premium Care Fırsat Paketi 4 Beden Bebek Bezi 84 Adet",
+            "store": "Konsept Mersin Mm Mıgros",
+            "packPrice": 1529.95
           }
         }
       },
-      "fetched_at": "2026-12-22T09:01:25.273Z"
+      "fetched_at": "2026-12-23T08:54:12.386Z"
     }
   }
 }
