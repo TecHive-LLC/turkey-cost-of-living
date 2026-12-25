@@ -5,7 +5,7 @@
   },
   "city": "bolu",
   "label": "Bolu (1 × 8 km)",
-  "fetched_at": "2026-12-24T09:06:28.558Z",
+  "fetched_at": "2026-12-25T09:37:59.422Z",
   "stores": {
     "a101": 10,
     "sok": 10,
@@ -19,23 +19,23 @@
       "unit": "kg",
       "all": {
         "min": 75,
-        "p25": 147.37,
-        "median": 210.35,
-        "p75": 260.42,
+        "p25": 116.67,
+        "median": 210.26,
+        "p75": 244.44,
         "max": 299.29,
         "n": 13
       },
       "chains": {
         "migros": {
-          "min": 147.37,
-          "p25": 201.45,
-          "median": 222.06,
-          "p75": 266.02,
+          "min": 116.67,
+          "p25": 175,
+          "median": 210.35,
+          "p75": 263.03,
           "max": 299.29,
-          "n": 8,
+          "n": 9,
           "example": {
-            "title": "Ekmek Dünyası Favori Ekşi Mayalı Tam Buğday Unlu Ekmek 475 Gr",
-            "store": "Belediye Meydan Bolu Mm Migros",
+            "title": "Karadeniz Ekmek 600 Gr",
+            "store": "Alpagut Bolu Mm Migros",
             "packPrice": 70
           }
         },
@@ -48,7 +48,7 @@
           "n": 2,
           "example": {
             "title": "Ekmek 1 Adet",
-            "store": "Gölyüzü Merkez Bolu",
+            "store": "Garajlar Bolu",
             "packPrice": 15
           }
         },
@@ -64,32 +64,19 @@
             "store": "Bolu Ferit Talay",
             "packPrice": 17
           }
-        },
-        "tarim_kredi": {
-          "min": 260.42,
-          "p25": 260.42,
-          "median": 260.42,
-          "p75": 260.42,
-          "max": 260.42,
-          "n": 1,
-          "example": {
-            "title": "Untad Otantik Çavdarlı Ekmek 480 Gr",
-            "store": "Bolu Merkez Karamanlı",
-            "packPrice": 125
-          }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "rice": {
       "unit": "kg",
       "all": {
         "min": 73.8,
-        "p25": 89.73,
-        "median": 129.95,
-        "p75": 162.46,
+        "p25": 89.61,
+        "median": 132.23,
+        "p75": 172.3,
         "max": 219.95,
-        "n": 31
+        "n": 30
       },
       "chains": {
         "a101": {
@@ -107,11 +94,11 @@
         },
         "carrefour": {
           "min": 89.95,
-          "p25": 133.71,
-          "median": 149.99,
-          "p75": 177.48,
-          "max": 186.48,
-          "n": 6,
+          "p25": 129.95,
+          "median": 184.98,
+          "p75": 186.48,
+          "max": 219.95,
+          "n": 5,
           "example": {
             "title": "Carrefour Baldo Pirinç 1 Kg",
             "store": "Bolu Merkez Süper",
@@ -120,9 +107,9 @@
         },
         "migros": {
           "min": 77.99,
-          "p25": 109.95,
-          "median": 157.48,
-          "p75": 164.95,
+          "p25": 119.97,
+          "median": 159.98,
+          "p75": 179.98,
           "max": 219.95,
           "n": 13,
           "example": {
@@ -171,17 +158,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "bulgur": {
       "unit": "kg",
       "all": {
         "min": 33.99,
         "p25": 39.5,
-        "median": 49.95,
-        "p75": 68.22,
+        "median": 49.9,
+        "p75": 59.97,
         "max": 94.95,
-        "n": 31
+        "n": 29
       },
       "chains": {
         "bim": {
@@ -200,10 +187,10 @@
         "a101": {
           "min": 34,
           "p25": 39.5,
-          "median": 41.4,
-          "p75": 47.5,
+          "median": 44.45,
+          "p75": 49.38,
           "max": 69.5,
-          "n": 7,
+          "n": 8,
           "example": {
             "title": "Yöremce Pilavlık Bulgur 1 Kg",
             "store": "Stad Bolu",
@@ -212,41 +199,41 @@
         },
         "migros": {
           "min": 33.99,
-          "p25": 59.97,
-          "median": 74.5,
+          "p25": 52.46,
+          "median": 70.72,
           "p75": 75.95,
           "max": 94.95,
-          "n": 9,
+          "n": 10,
           "example": {
             "title": "Migros Pilavlık Bulgur 5 Kg",
             "store": "Belediye Meydan Bolu Mm Migros",
             "packPrice": 169.95
           }
         },
-        "carrefour": {
-          "min": 37.98,
-          "p25": 44,
-          "median": 50,
-          "p75": 66.95,
-          "max": 75.95,
-          "n": 9,
+        "tarim_kredi": {
+          "min": 43.96,
+          "p25": 44.48,
+          "median": 45,
+          "p75": 47.45,
+          "max": 49.9,
+          "n": 3,
           "example": {
-            "title": "Carrefour Pilavlık Bulgur 2.5 Kg",
-            "store": "Bolu Kalıcı Konutlar Süper",
-            "packPrice": 94.95
+            "title": "Tarım Kredi Pilavlık Bulgur 2.5 Kg",
+            "store": "Bolu Market",
+            "packPrice": 109.9
           }
         },
-        "tarim_kredi": {
-          "min": 45,
-          "p25": 46.23,
-          "median": 47.45,
-          "p75": 48.68,
-          "max": 49.9,
-          "n": 2,
+        "carrefour": {
+          "min": 38.95,
+          "p25": 40.41,
+          "median": 45.44,
+          "p75": 49.98,
+          "max": 50,
+          "n": 4,
           "example": {
-            "title": "Tarım Kredi Pilavlık Bulgur 5 Kg",
-            "store": "Bolu Market",
-            "packPrice": 225
+            "title": "Carrefour Pilavlık Bulgur 1 Kg",
+            "store": "Bolu Merkez Süper",
+            "packPrice": 38.95
           }
         },
         "sok": {
@@ -263,17 +250,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "pasta": {
       "unit": "kg",
       "all": {
         "min": 36,
-        "p25": 42.13,
+        "p25": 41.25,
         "median": 73.9,
-        "p75": 85.18,
+        "p75": 86.45,
         "max": 218,
-        "n": 28
+        "n": 27
       },
       "chains": {
         "migros": {
@@ -343,11 +330,11 @@
         },
         "carrefour": {
           "min": 73.9,
-          "p25": 81.4,
+          "p25": 78.9,
           "median": 83.9,
-          "p75": 99.4,
+          "p75": 114.9,
           "max": 145.9,
-          "n": 4,
+          "n": 3,
           "example": {
             "title": "Mutlu Mantı Makarna 500 Gr",
             "store": "Bolu Merkez Süper",
@@ -355,17 +342,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "flour": {
       "unit": "kg",
       "all": {
         "min": 21,
-        "p25": 29.65,
-        "median": 32.5,
-        "p75": 37.65,
-        "max": 67.95,
-        "n": 19
+        "p25": 29.73,
+        "median": 33.13,
+        "p75": 43.66,
+        "max": 92.95,
+        "n": 20
       },
       "chains": {
         "bim": {
@@ -396,10 +383,10 @@
         },
         "carrefour": {
           "min": 29.99,
-          "p25": 33.19,
-          "median": 36.88,
-          "p75": 43.36,
-          "max": 54.95,
+          "p25": 37.12,
+          "median": 47.23,
+          "p75": 58.7,
+          "max": 69.95,
           "n": 4,
           "example": {
             "title": "Carrefour Buğday Unu 5 Kg",
@@ -409,11 +396,11 @@
         },
         "migros": {
           "min": 67.95,
-          "p25": 67.95,
-          "median": 67.95,
-          "p75": 67.95,
-          "max": 67.95,
-          "n": 1,
+          "p25": 74.2,
+          "median": 80.45,
+          "p75": 86.7,
+          "max": 92.95,
+          "n": 2,
           "example": {
             "title": "Söke Buğday Unu 1 Kg",
             "store": "Belediye Meydan Bolu Mm Migros",
@@ -421,15 +408,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "lentils": {
       "unit": "kg",
       "all": {
         "min": 43.6,
-        "p25": 49.95,
+        "p25": 69.5,
         "median": 89.95,
-        "p75": 119.95,
+        "p75": 139,
         "max": 269.84,
         "n": 25
       },
@@ -462,11 +449,11 @@
         },
         "tarim_kredi": {
           "min": 46,
-          "p25": 46,
-          "median": 72,
-          "p75": 98.48,
+          "p25": 72,
+          "median": 98,
+          "p75": 98.95,
           "max": 99.9,
-          "n": 4,
+          "n": 3,
           "example": {
             "title": "TMO Kırmızı Mercimek 1 Kg",
             "store": "Bolu Merkez Karaçayır",
@@ -488,11 +475,11 @@
         },
         "carrefour": {
           "min": 49.95,
-          "p25": 69.95,
-          "median": 89.95,
-          "p75": 104.95,
-          "max": 119.95,
-          "n": 3,
+          "p25": 79.95,
+          "median": 104.95,
+          "p75": 129.96,
+          "max": 160,
+          "n": 4,
           "example": {
             "title": "Carrefour Kırmızı Mercimek 1 Kg",
             "store": "Bolu Merkez Süper",
@@ -513,15 +500,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "chickpeas": {
       "unit": "kg",
       "all": {
-        "min": 50,
-        "p25": 60.55,
-        "median": 83.75,
-        "p75": 118.46,
+        "min": 52.75,
+        "p25": 62.61,
+        "median": 99,
+        "p75": 144.95,
         "max": 200.95,
         "n": 18
       },
@@ -567,11 +554,11 @@
         },
         "migros": {
           "min": 124.95,
-          "p25": 166.2,
-          "median": 187.45,
-          "p75": 196.45,
+          "p25": 179.95,
+          "median": 194.95,
+          "p75": 199.95,
           "max": 200.95,
-          "n": 4,
+          "n": 5,
           "example": {
             "title": "Duru Yerli Koçbaşı Nohut 1 Kg",
             "store": "Belediye Meydan Bolu Mm Migros",
@@ -592,56 +579,56 @@
           }
         },
         "carrefour": {
-          "min": 50,
-          "p25": 62.95,
-          "median": 69.95,
-          "p75": 99,
+          "min": 62.95,
+          "p25": 89.99,
+          "median": 121.98,
+          "p75": 144.95,
           "max": 144.95,
-          "n": 5,
+          "n": 4,
           "example": {
-            "title": "Tat Yerli Nohut 8 mm 1 Kg",
-            "store": "Bolu Merkez Süper",
-            "packPrice": 50
+            "title": "Carrefour Nohut 1 Kg",
+            "store": "Bolu Kalıcı Konutlar Süper",
+            "packPrice": 62.95
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "beans": {
       "unit": "kg",
       "all": {
-        "min": 69.95,
+        "min": 80,
         "p25": 89,
-        "median": 179.95,
-        "p75": 251.95,
+        "median": 188.45,
+        "p75": 253.46,
         "max": 499.9,
-        "n": 21
+        "n": 20
       },
       "chains": {
         "carrefour": {
-          "min": 69.95,
+          "min": 80,
           "p25": 80,
           "median": 82.5,
-          "p75": 103.75,
+          "p75": 94.99,
           "max": 124.95,
-          "n": 6,
+          "n": 4,
           "example": {
-            "title": "Carrefour Kuru Fasulye 1 Kg",
-            "store": "Bolu Merkez Süper",
-            "packPrice": 69.95
+            "title": "Carrefour Dermason Kuru Fasulye 1 Kg",
+            "store": "Bolu Kalıcı Konutlar Süper",
+            "packPrice": 80
           }
         },
         "migros": {
-          "min": 179.95,
-          "p25": 203.41,
-          "median": 251.95,
-          "p75": 326.87,
+          "min": 99.95,
+          "p25": 192.7,
+          "median": 230.91,
+          "p75": 310.4,
           "max": 499.9,
-          "n": 7,
+          "n": 8,
           "example": {
-            "title": "Reis Kuru Fasulye 1 Kg",
+            "title": "Migros İri Dermason Fasulye 1 Kg",
             "store": "Belediye Meydan Bolu Mm Migros",
-            "packPrice": 179.95
+            "packPrice": 99.95
           }
         },
         "bim": {
@@ -697,7 +684,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "milk": {
       "unit": "l",
@@ -753,7 +740,7 @@
           "min": 35,
           "p25": 39.13,
           "median": 45.5,
-          "p75": 56,
+          "p75": 51.5,
           "max": 65,
           "n": 6,
           "example": {
@@ -763,7 +750,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "yogurt": {
       "unit": "kg",
@@ -855,7 +842,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "white_cheese": {
       "unit": "kg",
@@ -881,19 +868,6 @@
             "packPrice": 219.5
           }
         },
-        "bim": {
-          "min": 199,
-          "p25": 322.06,
-          "median": 371.11,
-          "p75": 416.75,
-          "max": 525,
-          "n": 6,
-          "example": {
-            "title": "Aknaz Az Yağlı Beyaz Peynir 1 Kg",
-            "store": "Yeşil Camiibolu",
-            "packPrice": 199
-          }
-        },
         "carrefour": {
           "min": 429.9,
           "p25": 502.41,
@@ -905,6 +879,19 @@
             "title": "İçim Tam Yağlı Beyaz Peynir 500 Gr",
             "store": "Bolu Borazanlar Süper",
             "packPrice": 214.95
+          }
+        },
+        "bim": {
+          "min": 199,
+          "p25": 322.06,
+          "median": 371.11,
+          "p75": 416.75,
+          "max": 458.33,
+          "n": 6,
+          "example": {
+            "title": "Aknaz Az Yağlı Beyaz Peynir 1 Kg",
+            "store": "Yeşil Camiibolu",
+            "packPrice": 199
           }
         },
         "sok": {
@@ -934,7 +921,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "kashar": {
       "unit": "kg",
@@ -950,8 +937,8 @@
         "bim": {
           "min": 427.14,
           "p25": 436.04,
-          "median": 469,
-          "p75": 523.89,
+          "median": 444,
+          "p75": 486.39,
           "max": 598.57,
           "n": 4,
           "example": {
@@ -1026,30 +1013,30 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "butter": {
       "unit": "kg",
       "all": {
         "min": 478,
-        "p25": 719.9,
-        "median": 874.48,
-        "p75": 1109.44,
-        "max": 1279.6,
-        "n": 28
+        "p25": 739.93,
+        "median": 999.95,
+        "p75": 1242.4,
+        "max": 1428.29,
+        "n": 27
       },
       "chains": {
         "carrefour": {
-          "min": 549.9,
-          "p25": 709.65,
-          "median": 779.91,
-          "p75": 904.95,
+          "min": 679.8,
+          "p25": 719.6,
+          "median": 759.86,
+          "p75": 949.95,
           "max": 1279.6,
-          "n": 8,
+          "n": 5,
           "example": {
-            "title": "Carrefour Tereyağı 1 Kg",
+            "title": "Carrefour Tereyağı 500 Gr",
             "store": "Bolu Merkez Süper",
-            "packPrice": 549.9
+            "packPrice": 339.9
           }
         },
         "tarim_kredi": {
@@ -1066,16 +1053,16 @@
           }
         },
         "migros": {
-          "min": 835,
-          "p25": 986.23,
-          "median": 1094.57,
-          "p75": 1210.56,
-          "max": 1279.2,
-          "n": 14,
+          "min": 850,
+          "p25": 1037.3,
+          "median": 1137.13,
+          "p75": 1268.13,
+          "max": 1428.29,
+          "n": 16,
           "example": {
-            "title": "Sek Tereyağı 1 Kg",
+            "title": "İçim Tereyağı 1 Kg",
             "store": "Belediye Meydan Bolu Mm Migros",
-            "packPrice": 835
+            "packPrice": 850
           }
         },
         "sok": {
@@ -1092,16 +1079,16 @@
           }
         },
         "bim": {
-          "min": 598.57,
-          "p25": 598.57,
-          "median": 598.57,
-          "p75": 598.57,
-          "max": 598.57,
+          "min": 527.14,
+          "p25": 527.14,
+          "median": 527.14,
+          "p75": 527.14,
+          "max": 527.14,
           "n": 1,
           "example": {
             "title": "Yörsan Tereyağı 700 Gr",
             "store": "Yeşil Camiibolu",
-            "packPrice": 419
+            "packPrice": 369
           }
         },
         "a101": {
@@ -1118,17 +1105,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "eggs": {
       "unit": "pcs",
       "all": {
         "min": 4.83,
-        "p25": 6.3,
+        "p25": 6.14,
         "median": 7.27,
-        "p75": 9.5,
+        "p75": 8.23,
         "max": 12.65,
-        "n": 13
+        "n": 12
       },
       "chains": {
         "bim": {
@@ -1146,11 +1133,11 @@
         },
         "tarim_kredi": {
           "min": 4.83,
-          "p25": 5.22,
-          "median": 6.47,
-          "p75": 7.67,
-          "max": 10.8,
-          "n": 6,
+          "p25": 5.07,
+          "median": 5.67,
+          "p75": 7.27,
+          "max": 7.8,
+          "n": 5,
           "example": {
             "title": "Abalıoğlu M Boy Yumurta 30 Adet",
             "store": "Bolu Market",
@@ -1197,32 +1184,19 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "chicken": {
       "unit": "kg",
       "all": {
         "min": 79,
-        "p25": 121.74,
-        "median": 135,
-        "p75": 151.21,
+        "p25": 117.48,
+        "median": 129.5,
+        "p75": 152.48,
         "max": 349,
-        "n": 16
+        "n": 15
       },
       "chains": {
-        "bim": {
-          "min": 79,
-          "p25": 97.5,
-          "median": 145,
-          "p75": 185,
-          "max": 349,
-          "n": 6,
-          "example": {
-            "title": "Erpiliç Donuk Bütün Piliç 1 Kg",
-            "store": "Yeşil Camiibolu",
-            "packPrice": 79
-          }
-        },
         "a101": {
           "min": 129.5,
           "p25": 129.5,
@@ -1236,16 +1210,29 @@
             "packPrice": 129.5
           }
         },
+        "bim": {
+          "min": 79,
+          "p25": 92.5,
+          "median": 135,
+          "p75": 185,
+          "max": 349,
+          "n": 6,
+          "example": {
+            "title": "Erpiliç Donuk Bütün Piliç 1 Kg",
+            "store": "Yeşil Camiibolu",
+            "packPrice": 79
+          }
+        },
         "migros": {
           "min": 89.95,
-          "p25": 97.45,
-          "median": 124.95,
+          "p25": 112.45,
+          "median": 134.95,
           "p75": 152.45,
           "max": 159.95,
           "n": 4,
           "example": {
             "title": "Uzman Kasap Poşetli Bütün Piliç 1 Kg",
-            "store": "Belediye Meydan Bolu Mm Migros",
+            "store": "Mjet Aktaş Bolu",
             "packPrice": 89.95
           }
         },
@@ -1262,19 +1249,6 @@
             "packPrice": 129
           }
         },
-        "carrefour": {
-          "min": 147.9,
-          "p25": 147.9,
-          "median": 147.9,
-          "p75": 147.9,
-          "max": 147.9,
-          "n": 1,
-          "example": {
-            "title": "Beypiliç Poşetli Bütün Piliç 1 Kg",
-            "store": "Bolu Borazanlar Süper",
-            "packPrice": 147.9
-          }
-        },
         "sok": {
           "min": 135,
           "p25": 135,
@@ -1289,17 +1263,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "beef_mince": {
       "unit": "kg",
       "all": {
         "min": 587.5,
-        "p25": 619,
-        "median": 645,
-        "p75": 825,
+        "p25": 628.5,
+        "median": 647,
+        "p75": 806.25,
         "max": 825,
-        "n": 11
+        "n": 12
       },
       "chains": {
         "a101": {
@@ -1311,21 +1285,21 @@
           "n": 2,
           "example": {
             "title": "Kombinet Dana Kıyma 400 Gr",
-            "store": "Stad Bolu",
+            "store": "Karamanlı Merkez Bolu",
             "packPrice": 239
           }
         },
         "migros": {
-          "min": 825,
-          "p25": 825,
-          "median": 825,
-          "p75": 825,
+          "min": 800,
+          "p25": 806.25,
+          "median": 812.5,
+          "p75": 818.75,
           "max": 825,
-          "n": 1,
+          "n": 2,
           "example": {
-            "title": "Uzman Kasap Dana Kıyma 400 Gr",
-            "store": "Zerdali Bolu M Migros",
-            "packPrice": 330
+            "title": "Uzman Kasap Dana Kuzu Kıyma 400 Gr",
+            "store": "Alpagut Bolu Mm Migros",
+            "packPrice": 320
           }
         },
         "sok": {
@@ -1358,8 +1332,8 @@
           "min": 638,
           "p25": 643.25,
           "median": 647,
-          "p75": 693,
-          "max": 825,
+          "p75": 661.13,
+          "max": 697.5,
           "n": 4,
           "example": {
             "title": "Bonfilet Dondurulmuş Dana Kuzu Kıyma 500 Gr",
@@ -1368,30 +1342,43 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "sunflower_oil": {
       "unit": "l",
       "all": {
         "min": 85.8,
         "p25": 95.8,
-        "median": 118.74,
-        "p75": 134.98,
+        "median": 117.97,
+        "p75": 139.96,
         "max": 253.27,
-        "n": 29
+        "n": 30
       },
       "chains": {
         "carrefour": {
           "min": 93.99,
-          "p25": 118.74,
-          "median": 119.99,
-          "p75": 134.98,
+          "p25": 118.35,
+          "median": 118.99,
+          "p75": 132.47,
           "max": 149.98,
-          "n": 9,
+          "n": 7,
           "example": {
             "title": "Orkide Ayçiçek Yağı Pet 5 Lt",
             "store": "Bolu Merkez Süper",
             "packPrice": 469.95
+          }
+        },
+        "bim": {
+          "min": 85.8,
+          "p25": 89.2,
+          "median": 89.8,
+          "p75": 94.3,
+          "max": 109.5,
+          "n": 6,
+          "example": {
+            "title": "Turna Ayçiçek Yağı Pet Şişe 5 Lt",
+            "store": "Yeşil Camiibolu",
+            "packPrice": 429
           }
         },
         "sok": {
@@ -1409,27 +1396,27 @@
         },
         "migros": {
           "min": 101.99,
-          "p25": 118.48,
-          "median": 147.48,
-          "p75": 201.21,
+          "p25": 114.48,
+          "median": 139.98,
+          "p75": 183.72,
           "max": 253.27,
-          "n": 6,
+          "n": 8,
           "example": {
             "title": "Abalı Ayçiçek Yağı 5 Lt",
             "store": "Bolu Mmm Migros",
             "packPrice": 509.95
           }
         },
-        "bim": {
+        "a101": {
           "min": 85.8,
-          "p25": 89,
-          "median": 89.8,
-          "p75": 97.8,
-          "max": 109.5,
+          "p25": 95.8,
+          "median": 95.8,
+          "p75": 174.75,
+          "max": 180,
           "n": 5,
           "example": {
-            "title": "Turna Ayçiçek Yağı Pet Şişe 5 Lt",
-            "store": "Yeşil Camiibolu",
+            "title": "Safya Ayçiçek Yağı Pet 5 Lt",
+            "store": "Garajlar Bolu",
             "packPrice": 429
           }
         },
@@ -1445,71 +1432,32 @@
             "store": "Bolu Merkez Karamanlı",
             "packPrice": 449
           }
-        },
-        "a101": {
-          "min": 85.8,
-          "p25": 95.8,
-          "median": 95.8,
-          "p75": 174.75,
-          "max": 180,
-          "n": 5,
-          "example": {
-            "title": "Safya Ayçiçek Yağı Pet 5 Lt",
-            "store": "Garajlar Bolu",
-            "packPrice": 429
-          }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "olive_oil": {
       "unit": "l",
       "all": {
         "min": 179.8,
-        "p25": 233,
+        "p25": 239.5,
         "median": 297.5,
-        "p75": 329.95,
-        "max": 466.6,
+        "p75": 344.95,
+        "max": 639.95,
         "n": 29
       },
       "chains": {
-        "migros": {
-          "min": 232.98,
-          "p25": 328.1,
-          "median": 369.97,
-          "p75": 409.95,
-          "max": 466.6,
-          "n": 10,
-          "example": {
-            "title": "Migros Riviera Zeytinyağı 2 Lt",
-            "store": "Belediye Meydan Bolu Mm Migros",
-            "packPrice": 465.95
-          }
-        },
-        "a101": {
-          "min": 233,
-          "p25": 255,
-          "median": 299,
-          "p75": 299.5,
-          "max": 310,
-          "n": 5,
-          "example": {
-            "title": "Komili Riviera Zeytinyağı 3 Lt",
-            "store": "Stad Bolu",
-            "packPrice": 699
-          }
-        },
         "carrefour": {
-          "min": 194.98,
-          "p25": 239.9,
+          "min": 239.9,
+          "p25": 244.95,
           "median": 250,
-          "p75": 275.95,
-          "max": 329.95,
-          "n": 5,
+          "p75": 262.98,
+          "max": 275.95,
+          "n": 3,
           "example": {
-            "title": "Komili Riviera Zeytinyağı 2 Lt",
-            "store": "Bolu Merkez Süper",
-            "packPrice": 389.95
+            "title": "Komili Riviera Zeytinyağı 500 Ml",
+            "store": "Bolu Kalıcı Konutlar Süper",
+            "packPrice": 119.95
           }
         },
         "bim": {
@@ -1525,6 +1473,32 @@
             "packPrice": 899
           }
         },
+        "migros": {
+          "min": 232.98,
+          "p25": 321.86,
+          "median": 369.97,
+          "p75": 412.46,
+          "max": 639.95,
+          "n": 12,
+          "example": {
+            "title": "Migros Riviera Zeytinyağı 2 Lt",
+            "store": "Belediye Meydan Bolu Mm Migros",
+            "packPrice": 465.95
+          }
+        },
+        "a101": {
+          "min": 233,
+          "p25": 249.5,
+          "median": 277.25,
+          "p75": 302.13,
+          "max": 310,
+          "n": 4,
+          "example": {
+            "title": "Komili Riviera Zeytinyağı 3 Lt",
+            "store": "Stad Bolu",
+            "packPrice": 699
+          }
+        },
         "sok": {
           "min": 224.5,
           "p25": 242.88,
@@ -1537,9 +1511,22 @@
             "store": "Bolu Ferit Talay",
             "packPrice": 449
           }
+        },
+        "tarim_kredi": {
+          "min": 310,
+          "p25": 310,
+          "median": 310,
+          "p75": 310,
+          "max": 310,
+          "n": 1,
+          "example": {
+            "title": "Tarım Kredi Anadolu Sızma Zeytinyağı 1 Lt",
+            "store": "Bolu Merkez Çevre Yolu",
+            "packPrice": 310
+          }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "sugar": {
       "unit": "kg",
@@ -1554,13 +1541,13 @@
       "chains": {
         "bim": {
           "min": 45,
-          "p25": 47.85,
+          "p25": 45.75,
           "median": 49,
           "p75": 51.88,
           "max": 57.5,
           "n": 6,
           "example": {
-            "title": "Şafak Toz Şeker 5 Kg",
+            "title": "Türkşeker Kristal Toz Şeker 5 Kg",
             "store": "Yeşil Camiibolu",
             "packPrice": 225
           }
@@ -1618,26 +1605,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "salt": {
       "unit": "kg",
       "all": {
         "min": 42.63,
-        "p25": 58.63,
-        "median": 60.84,
-        "p75": 109.55,
-        "max": 139.9,
-        "n": 10
+        "p25": 60.92,
+        "median": 135.9,
+        "p75": 226.05,
+        "max": 338.25,
+        "n": 15
       },
       "chains": {
         "migros": {
           "min": 42.63,
-          "p25": 43.93,
-          "median": 58.63,
-          "p75": 129.9,
-          "max": 139.9,
-          "n": 5,
+          "p25": 76.45,
+          "median": 175.85,
+          "p75": 227.09,
+          "max": 325.9,
+          "n": 10,
           "example": {
             "title": "Salina İyotlu Sofra Tuzu 1.5 Kg",
             "store": "Belediye Meydan Bolu Mm Migros",
@@ -1646,11 +1633,11 @@
         },
         "carrefour": {
           "min": 58.63,
-          "p25": 58.97,
-          "median": 59.32,
-          "p75": 59.66,
-          "max": 60,
-          "n": 2,
+          "p25": 97.27,
+          "median": 135.9,
+          "p75": 237.08,
+          "max": 338.25,
+          "n": 3,
           "example": {
             "title": "Billur İyotlu Sofra Tuzu 1.5 Kg",
             "store": "Bolu Merkez Süper",
@@ -1670,19 +1657,6 @@
             "packPrice": 62.5
           }
         },
-        "tarim_kredi": {
-          "min": 61.67,
-          "p25": 61.67,
-          "median": 61.67,
-          "p75": 61.67,
-          "max": 61.67,
-          "n": 1,
-          "example": {
-            "title": "Ant Tuz Çok Amaçlı Tuz 1.5 Kg",
-            "store": "Bolu Market",
-            "packPrice": 92.5
-          }
-        },
         "sok": {
           "min": 63.2,
           "p25": 63.2,
@@ -1697,17 +1671,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "tea": {
       "unit": "kg",
       "all": {
-        "min": 309.95,
-        "p25": 357.17,
-        "median": 384.48,
-        "p75": 392.45,
+        "min": 349,
+        "p25": 381.74,
+        "median": 389.95,
+        "p75": 397.45,
         "max": 429.95,
-        "n": 8
+        "n": 6
       },
       "chains": {
         "migros": {
@@ -1723,19 +1697,6 @@
             "packPrice": 389.95
           }
         },
-        "carrefour": {
-          "min": 309.95,
-          "p25": 334.92,
-          "median": 359.9,
-          "p75": 374.92,
-          "max": 389.95,
-          "n": 3,
-          "example": {
-            "title": "Ofçay Hazine Dökme Çay 1 Kg",
-            "store": "Bolu Kalıcı Konutlar Süper",
-            "packPrice": 309.95
-          }
-        },
         "bim": {
           "min": 349,
           "p25": 356.5,
@@ -1748,15 +1709,28 @@
             "store": "Yeşil Camiibolu",
             "packPrice": 349
           }
+        },
+        "carrefour": {
+          "min": 389.95,
+          "p25": 389.95,
+          "median": 389.95,
+          "p75": 389.95,
+          "max": 389.95,
+          "n": 1,
+          "example": {
+            "title": "Ofçay Tiryaki Dökme Çay 1 Kg",
+            "store": "Bolu Merkez Süper",
+            "packPrice": 389.95
+          }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "tomato_paste": {
       "unit": "kg",
       "all": {
         "min": 59.64,
-        "p25": 84.25,
+        "p25": 83.98,
         "median": 107.07,
         "p75": 145.42,
         "max": 267.77,
@@ -1776,6 +1750,19 @@
             "packPrice": 68.95
           }
         },
+        "carrefour": {
+          "min": 60.24,
+          "p25": 90.3,
+          "median": 109.79,
+          "p75": 194.31,
+          "max": 267.77,
+          "n": 9,
+          "example": {
+            "title": "Carrefour Domates Salçası Teneke 830 Gr",
+            "store": "Bolu Kalıcı Konutlar Süper",
+            "packPrice": 50
+          }
+        },
         "a101": {
           "min": 81.33,
           "p25": 83.73,
@@ -1787,19 +1774,6 @@
             "title": "Çokça Domates Salçası 28-30 Brix 830 Gr",
             "store": "Stad Bolu",
             "packPrice": 67.5
-          }
-        },
-        "carrefour": {
-          "min": 84.28,
-          "p25": 92.63,
-          "median": 109.79,
-          "p75": 147.06,
-          "max": 267.77,
-          "n": 9,
-          "example": {
-            "title": "Tamek Domates Salçası 830 Gr",
-            "store": "Bolu Merkez Süper",
-            "packPrice": 69.95
           }
         },
         "bim": {
@@ -1829,7 +1803,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "olives": {
       "unit": "kg",
@@ -1881,19 +1855,6 @@
             "packPrice": 185
           }
         },
-        "migros": {
-          "min": 220,
-          "p25": 264.28,
-          "median": 350,
-          "p75": 576.65,
-          "max": 686.25,
-          "n": 11,
-          "example": {
-            "title": "Gürağaç Doğal Siyah Zeytin 500 Gr",
-            "store": "Belediye Meydan Bolu Mm Migros",
-            "packPrice": 110
-          }
-        },
         "tarim_kredi": {
           "min": 199.29,
           "p25": 264.15,
@@ -1906,21 +1867,47 @@
             "store": "Bolu Market",
             "packPrice": 279
           }
+        },
+        "migros": {
+          "min": 220,
+          "p25": 264.28,
+          "median": 350,
+          "p75": 576.65,
+          "max": 686.25,
+          "n": 11,
+          "example": {
+            "title": "Gürağaç Doğal Siyah Zeytin 500 Gr",
+            "store": "Belediye Meydan Bolu Mm Migros",
+            "packPrice": 110
+          }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "tomatoes": {
       "unit": "kg",
       "all": {
-        "min": 89,
-        "p25": 99,
+        "min": 69.9,
+        "p25": 92.21,
         "median": 99,
-        "p75": 114.13,
+        "p75": 114,
         "max": 191.8,
         "n": 10
       },
       "chains": {
+        "a101": {
+          "min": 69.9,
+          "p25": 129.85,
+          "median": 189.8,
+          "p75": 190.8,
+          "max": 191.8,
+          "n": 3,
+          "example": {
+            "title": "Domates 1 Kg",
+            "store": "Stad Bolu",
+            "packPrice": 69.9
+          }
+        },
         "tarim_kredi": {
           "min": 89,
           "p25": 89,
@@ -1972,34 +1959,34 @@
             "store": "Yeşil Camiibolu",
             "packPrice": 99
           }
-        },
-        "a101": {
-          "min": 99.5,
-          "p25": 144.65,
-          "median": 189.8,
-          "p75": 190.8,
-          "max": 191.8,
-          "n": 3,
-          "example": {
-            "title": "Domates 1 Kg",
-            "store": "Stad Bolu",
-            "packPrice": 99.5
-          }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "potatoes": {
       "unit": "kg",
       "all": {
-        "min": 34.5,
-        "p25": 38.25,
-        "median": 39.5,
-        "p75": 39.6,
-        "max": 39.9,
+        "min": 29.9,
+        "p25": 33.35,
+        "median": 37,
+        "p75": 39.5,
+        "max": 39.5,
         "n": 4
       },
       "chains": {
+        "a101": {
+          "min": 29.9,
+          "p25": 29.9,
+          "median": 29.9,
+          "p75": 29.9,
+          "max": 29.9,
+          "n": 1,
+          "example": {
+            "title": "Patates 1 Kg",
+            "store": "Stad Bolu",
+            "packPrice": 29.9
+          }
+        },
         "tarim_kredi": {
           "min": 34.5,
           "p25": 34.5,
@@ -2038,22 +2025,9 @@
             "store": "Yeşil Camiibolu",
             "packPrice": 39.5
           }
-        },
-        "a101": {
-          "min": 39.9,
-          "p25": 39.9,
-          "median": 39.9,
-          "p75": 39.9,
-          "max": 39.9,
-          "n": 1,
-          "example": {
-            "title": "Patates 1 Kg",
-            "store": "Stad Bolu",
-            "packPrice": 39.9
-          }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "onions": {
       "unit": "kg",
@@ -2119,7 +2093,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "cucumbers": {
       "unit": "kg",
@@ -2172,16 +2146,16 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "peppers": {
       "unit": "kg",
       "all": {
-        "min": 109,
-        "p25": 114.48,
-        "median": 119.95,
-        "p75": 151.48,
-        "max": 183,
+        "min": 108.33,
+        "p25": 108.67,
+        "median": 109,
+        "p75": 114.48,
+        "max": 119.95,
         "n": 3
       },
       "chains": {
@@ -2212,34 +2186,34 @@
           }
         },
         "a101": {
-          "min": 183,
-          "p25": 183,
-          "median": 183,
-          "p75": 183,
-          "max": 183,
+          "min": 108.33,
+          "p25": 108.33,
+          "median": 108.33,
+          "p75": 108.33,
+          "max": 108.33,
           "n": 1,
           "example": {
             "title": "Sivri Biber Paket 300 Gr",
             "store": "Stad Bolu",
-            "packPrice": 54.9
+            "packPrice": 32.5
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "apples": {
       "unit": "kg",
       "all": {
-        "min": 39,
-        "p25": 59,
-        "median": 69,
+        "min": 35,
+        "p25": 49.9,
+        "median": 64.47,
         "p75": 69.9,
         "max": 79.9,
         "n": 16
       },
       "chains": {
         "bim": {
-          "min": 39,
+          "min": 35,
           "p25": 49,
           "median": 69,
           "p75": 69,
@@ -2248,20 +2222,20 @@
           "example": {
             "title": "Ekonomik Elma 1 Kg",
             "store": "Yeşil Camiibolu",
-            "packPrice": 39
+            "packPrice": 35
           }
         },
-        "sok": {
-          "min": 69.9,
-          "p25": 69.9,
-          "median": 69.9,
-          "p75": 74.9,
-          "max": 79.9,
+        "a101": {
+          "min": 49.9,
+          "p25": 49.9,
+          "median": 49.9,
+          "p75": 59.7,
+          "max": 69.5,
           "n": 3,
           "example": {
             "title": "Golden Elma 1 Kg",
-            "store": "Bolu Ferit Talay",
-            "packPrice": 69.9
+            "store": "Stad Bolu",
+            "packPrice": 49.9
           }
         },
         "tarim_kredi": {
@@ -2277,17 +2251,17 @@
             "packPrice": 49
           }
         },
-        "a101": {
-          "min": 59.5,
-          "p25": 64.5,
-          "median": 69.5,
-          "p75": 69.5,
-          "max": 69.5,
+        "sok": {
+          "min": 69.9,
+          "p25": 69.9,
+          "median": 69.9,
+          "p75": 74.9,
+          "max": 79.9,
           "n": 3,
           "example": {
-            "title": "Starking Elma 1 Kg",
-            "store": "Stad Bolu",
-            "packPrice": 59.5
+            "title": "Golden Elma 1 Kg",
+            "store": "Bolu Ferit Talay",
+            "packPrice": 69.9
           }
         },
         "carrefour": {
@@ -2317,15 +2291,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "bananas": {
       "unit": "kg",
       "all": {
         "min": 79.9,
-        "p25": 92.96,
-        "median": 104.25,
-        "p75": 113.13,
+        "p25": 92.93,
+        "median": 97.23,
+        "p75": 112.75,
         "max": 139.95,
         "n": 8
       },
@@ -2370,16 +2344,16 @@
           }
         },
         "a101": {
-          "min": 99.5,
-          "p25": 102,
-          "median": 104.5,
-          "p75": 107,
-          "max": 109.5,
+          "min": 94.9,
+          "p25": 96.05,
+          "median": 97.2,
+          "p75": 98.35,
+          "max": 99.5,
           "n": 2,
           "example": {
-            "title": "Yerli Muz 1 Kg",
-            "store": "Sümbül Merkez Bolu",
-            "packPrice": 99.5
+            "title": "İthal Muz 1 Kg",
+            "store": "Stad Bolu",
+            "packPrice": 94.9
           }
         },
         "sok": {
@@ -2396,15 +2370,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "oranges": {
       "unit": "kg",
       "all": {
         "min": 29,
-        "p25": 29.5,
-        "median": 35,
-        "p75": 39,
+        "p25": 29,
+        "median": 29.5,
+        "p75": 34.25,
         "max": 44.9,
         "n": 7
       },
@@ -2422,6 +2396,19 @@
             "packPrice": 29
           }
         },
+        "bim": {
+          "min": 29,
+          "p25": 29,
+          "median": 29,
+          "p75": 29,
+          "max": 29,
+          "n": 2,
+          "example": {
+            "title": "Portakal 1 Kg",
+            "store": "Yeşil Camiibolu",
+            "packPrice": 29
+          }
+        },
         "a101": {
           "min": 29.5,
           "p25": 29.5,
@@ -2431,21 +2418,8 @@
           "n": 2,
           "example": {
             "title": "Portakal 1 Kg",
-            "store": "Stad Bolu",
+            "store": "Karamanlı Merkez Bolu",
             "packPrice": 29.5
-          }
-        },
-        "bim": {
-          "min": 35,
-          "p25": 36,
-          "median": 37,
-          "p75": 38,
-          "max": 39,
-          "n": 2,
-          "example": {
-            "title": "Portakal Sıkmalık 1 Kg",
-            "store": "Yeşil Camiibolu",
-            "packPrice": 35
           }
         },
         "migros": {
@@ -2475,7 +2449,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "water": {
       "unit": "l",
@@ -2484,7 +2458,7 @@
         "p25": 7.2,
         "median": 7.3,
         "p75": 10.69,
-        "max": 12.2,
+        "max": 14.99,
         "n": 16
       },
       "chains": {
@@ -2531,12 +2505,12 @@
           "min": 7.3,
           "p25": 8.95,
           "median": 10.59,
-          "p75": 11.29,
-          "max": 11.99,
+          "p75": 12.79,
+          "max": 14.99,
           "n": 3,
           "example": {
             "title": "Carrefour Discount Su 5 Lt",
-            "store": "Bolu Borazanlar Süper",
+            "store": "Bolu Merkez Süper",
             "packPrice": 36.5
           }
         },
@@ -2567,26 +2541,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "toilet_paper": {
       "unit": "pcs",
       "all": {
-        "min": 5.88,
-        "p25": 7.81,
-        "median": 10.5,
-        "p75": 18.69,
+        "min": 6.62,
+        "p25": 7.95,
+        "median": 12.49,
+        "p75": 18.75,
         "max": 23.75,
-        "n": 29
+        "n": 30
       },
       "chains": {
         "migros": {
           "min": 7.97,
-          "p25": 14.53,
-          "median": 20,
-          "p75": 22.29,
+          "p25": 15.54,
+          "median": 19.38,
+          "p75": 21.56,
           "max": 23.75,
-          "n": 11,
+          "n": 12,
           "example": {
             "title": "Viva Tuvalet Kağıdı 16 Adet",
             "store": "Belediye Meydan Bolu Mm Migros",
@@ -2594,42 +2568,42 @@
           }
         },
         "sok": {
-          "min": 5.88,
-          "p25": 6.91,
-          "median": 7.94,
-          "p75": 8.5,
+          "min": 7.94,
+          "p25": 8.22,
+          "median": 8.5,
+          "p75": 8.78,
           "max": 9.06,
-          "n": 3,
+          "n": 2,
           "example": {
-            "title": "Confort Geri Dönüşüm Tuvalet Kağıdı 16 Adet",
+            "title": "Confort Tuvalet Kağıdı 16 Adet",
             "store": "Bolu Ferit Talay",
-            "packPrice": 94
-          }
-        },
-        "bim": {
-          "min": 6.62,
-          "p25": 7.15,
-          "median": 7.39,
-          "p75": 7.5,
-          "max": 7.6,
-          "n": 4,
-          "example": {
-            "title": "Maylo Bambu 3 Katlı Tuvalet Kağıdı 40 Adet",
-            "store": "Yeşil Camiibolu",
-            "packPrice": 265
+            "packPrice": 127
           }
         },
         "carrefour": {
           "min": 7.81,
-          "p25": 8.16,
-          "median": 9,
-          "p75": 11.69,
+          "p25": 8.88,
+          "median": 10.88,
+          "p75": 17.19,
           "max": 21.87,
           "n": 6,
           "example": {
             "title": "Carrefour Çift Katlı Tuvalet Kağıdı 32 Adet",
             "store": "Bolu Merkez Süper",
             "packPrice": 249.95
+          }
+        },
+        "bim": {
+          "min": 6.62,
+          "p25": 7.32,
+          "median": 7.46,
+          "p75": 7.6,
+          "max": 12.42,
+          "n": 5,
+          "example": {
+            "title": "Maylo Bambu 3 Katlı Tuvalet Kağıdı 40 Adet",
+            "store": "Yeşil Camiibolu",
+            "packPrice": 265
           }
         },
         "tarim_kredi": {
@@ -2646,30 +2620,30 @@
           }
         },
         "a101": {
-          "min": 6.84,
-          "p25": 9.8,
-          "median": 12.77,
-          "p75": 15.73,
+          "min": 6.81,
+          "p25": 9.78,
+          "median": 12.75,
+          "p75": 15.72,
           "max": 18.69,
           "n": 2,
           "example": {
-            "title": "Logi 2 Katlı Tuvalet Kağıdı 16 Adet",
-            "store": "Gölyüzü Merkez Bolu",
-            "packPrice": 109.5
+            "title": "Mistral 2 Katlı Doğa Dostu Tuvalet Kağıdı 16 Adet",
+            "store": "Stad Bolu",
+            "packPrice": 109
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "laundry": {
       "unit": "kg",
       "all": {
         "min": 38.12,
-        "p25": 46.53,
-        "median": 56.24,
-        "p75": 74.99,
+        "p25": 45.98,
+        "median": 55.62,
+        "p75": 71.74,
         "max": 119.99,
-        "n": 17
+        "n": 16
       },
       "chains": {
         "tarim_kredi": {
@@ -2685,19 +2659,6 @@
             "packPrice": 305
           }
         },
-        "migros": {
-          "min": 46.66,
-          "p25": 56.24,
-          "median": 74.99,
-          "p75": 74.99,
-          "max": 94.99,
-          "n": 5,
-          "example": {
-            "title": "Omo Sık Yıkananlar Toz Çamaşır Deterjanı 7.5 Kg",
-            "store": "Becikoğlu Avm Bolu Mm Migros",
-            "packPrice": 349.95
-          }
-        },
         "a101": {
           "min": 46.53,
           "p25": 49.88,
@@ -2711,17 +2672,17 @@
             "packPrice": 349
           }
         },
-        "bim": {
-          "min": 44.33,
-          "p25": 47,
-          "median": 49.67,
-          "p75": 52.33,
-          "max": 55,
-          "n": 2,
+        "migros": {
+          "min": 46.66,
+          "p25": 53.85,
+          "median": 65.61,
+          "p75": 79.99,
+          "max": 94.99,
+          "n": 4,
           "example": {
-            "title": "Omo Active Oxygen Beyazlar İçin Toz Çamaşır Deterjanı 9 Kg",
-            "store": "Yeşil Camiibolu",
-            "packPrice": 399
+            "title": "Omo Sık Yıkananlar Toz Çamaşır Deterjanı 7.5 Kg",
+            "store": "Becikoğlu Avm Bolu Mm Migros",
+            "packPrice": 349.95
           }
         },
         "carrefour": {
@@ -2736,28 +2697,41 @@
             "store": "Bolu Merkez Süper",
             "packPrice": 529.95
           }
+        },
+        "bim": {
+          "min": 44.33,
+          "p25": 47,
+          "median": 49.67,
+          "p75": 52.33,
+          "max": 55,
+          "n": 2,
+          "example": {
+            "title": "Omo Active Oxygen Beyazlar İçin Toz Çamaşır Deterjanı 9 Kg",
+            "store": "Yeşil Camiibolu",
+            "packPrice": 399
+          }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "dish_soap": {
       "unit": "l",
       "all": {
-        "min": 42.5,
-        "p25": 83.33,
-        "median": 106.6,
-        "p75": 171.93,
+        "min": 43.56,
+        "p25": 89.27,
+        "median": 108.25,
+        "p75": 152.31,
         "max": 235.31,
         "n": 33
       },
       "chains": {
         "migros": {
           "min": 68.29,
-          "p25": 93.6,
-          "median": 135.86,
-          "p75": 147.78,
+          "p25": 94.62,
+          "median": 133.96,
+          "p75": 147.45,
           "max": 230.69,
-          "n": 14,
+          "n": 15,
           "example": {
             "title": "Peros Limon Sıvı Bulaşık Deterjanı 3.88 Lt",
             "store": "Belediye Meydan Bolu Mm Migros",
@@ -2765,25 +2739,25 @@
           }
         },
         "bim": {
-          "min": 42.5,
-          "p25": 46.33,
-          "median": 71.66,
-          "p75": 95.19,
-          "max": 229.23,
-          "n": 8,
+          "min": 43.56,
+          "p25": 65.83,
+          "median": 87.44,
+          "p75": 102.5,
+          "max": 152.31,
+          "n": 6,
           "example": {
-            "title": "Senfoni Sıvı Bulaşık Deterjanı 4 Lt",
+            "title": "Peros Limon Sıvı Bulaşık Deterjanı 3.88 Lt",
             "store": "Yeşil Camiibolu",
-            "packPrice": 170
+            "packPrice": 169
           }
         },
         "tarim_kredi": {
           "min": 82.67,
-          "p25": 87.94,
-          "median": 93.2,
-          "p75": 142.31,
+          "p25": 90.57,
+          "median": 100.73,
+          "p75": 129.04,
           "max": 191.42,
-          "n": 3,
+          "n": 4,
           "example": {
             "title": "Elit Sıvı Bulaşık Deterjanı 750 Ml",
             "store": "Bolu Market",
@@ -2830,7 +2804,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "shampoo": {
       "unit": "l",
@@ -2838,7 +2812,7 @@
         "min": 158,
         "p25": 261.25,
         "median": 399.9,
-        "p75": 647.5,
+        "p75": 547.5,
         "max": 754.55,
         "n": 29
       },
@@ -2846,14 +2820,27 @@
         "migros": {
           "min": 199.92,
           "p25": 219.9,
-          "median": 446.94,
-          "p75": 666.53,
-          "max": 687.38,
-          "n": 9,
+          "median": 423.42,
+          "p75": 499.87,
+          "max": 679.9,
+          "n": 8,
           "example": {
             "title": "Migros 2si1 Arada Şampuan 600 Ml",
             "store": "Belediye Meydan Bolu Mm Migros",
             "packPrice": 119.95
+          }
+        },
+        "a101": {
+          "min": 276.67,
+          "p25": 409.59,
+          "median": 454.29,
+          "p75": 564.03,
+          "max": 647.5,
+          "n": 7,
+          "example": {
+            "title": "Bioblas Keratin & Hyaluron Şampuan 900 Ml",
+            "store": "Stad Bolu",
+            "packPrice": 249
           }
         },
         "bim": {
@@ -2869,26 +2856,13 @@
             "packPrice": 79
           }
         },
-        "a101": {
-          "min": 276.67,
-          "p25": 403.8,
-          "median": 484.34,
-          "p75": 572.29,
-          "max": 647.5,
-          "n": 6,
-          "example": {
-            "title": "Bioblas Keratin & Hyaluron Şampuan 900 Ml",
-            "store": "Stad Bolu",
-            "packPrice": 249
-          }
-        },
         "tarim_kredi": {
           "min": 238,
-          "p25": 255.44,
-          "median": 291.88,
-          "p75": 341.81,
+          "p25": 261.25,
+          "median": 261.25,
+          "p75": 322.5,
           "max": 399.75,
-          "n": 4,
+          "n": 5,
           "example": {
             "title": "Blendax Şampuan Çeşitleri 500 Ml",
             "store": "Bolu Market",
@@ -2896,30 +2870,30 @@
           }
         },
         "sok": {
-          "min": 247.92,
-          "p25": 360.48,
-          "median": 522.75,
-          "p75": 674.26,
+          "min": 398,
+          "p25": 522.75,
+          "median": 647.5,
+          "p75": 701.03,
           "max": 754.55,
-          "n": 4,
+          "n": 3,
           "example": {
-            "title": "İpek Yağ Hazinesi Şampuan 480 Ml",
+            "title": "Blendax Yasemin Özlü Şampuan 500 Ml",
             "store": "Bolu Ferit Talay",
-            "packPrice": 119
+            "packPrice": 199
           }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     },
     "diapers": {
       "unit": "pcs",
       "all": {
         "min": 3.15,
-        "p25": 4.38,
-        "median": 6.14,
-        "p75": 7.44,
+        "p25": 4.39,
+        "median": 6.06,
+        "p75": 7.72,
         "max": 18.21,
-        "n": 26
+        "n": 24
       },
       "chains": {
         "bim": {
@@ -2937,11 +2911,11 @@
         },
         "tarim_kredi": {
           "min": 3.21,
-          "p25": 3.97,
-          "median": 4.19,
-          "p75": 6.27,
+          "p25": 3.94,
+          "median": 4.07,
+          "p75": 5.51,
           "max": 9.48,
-          "n": 6,
+          "n": 5,
           "example": {
             "title": "Sleepy Extra Jumbo Midi Bebek Bezi 56 Adet",
             "store": "Bolu Merkez Çevre Yolu",
@@ -2950,41 +2924,15 @@
         },
         "carrefour": {
           "min": 4.37,
-          "p25": 6.16,
-          "median": 7.29,
-          "p75": 14.92,
-          "max": 17.21,
-          "n": 5,
+          "p25": 5.27,
+          "median": 6.16,
+          "p75": 6.73,
+          "max": 7.29,
+          "n": 3,
           "example": {
             "title": "Molfix Bebek Bezi Mini 80 Adet",
             "store": "Bolu Merkez Süper",
             "packPrice": 349.95
-          }
-        },
-        "migros": {
-          "min": 18.21,
-          "p25": 18.21,
-          "median": 18.21,
-          "p75": 18.21,
-          "max": 18.21,
-          "n": 1,
-          "example": {
-            "title": "Prima Premium Care Fırsat Paketi 4 Beden Bebek Bezi 84 Adet",
-            "store": "Bolu Mmm Migros",
-            "packPrice": 1529.95
-          }
-        },
-        "a101": {
-          "min": 6.15,
-          "p25": 6.98,
-          "median": 7.82,
-          "p75": 8.65,
-          "max": 9.48,
-          "n": 2,
-          "example": {
-            "title": "Sleepy Natural Double Soft Ultra Junior Bebek Bezi 78 Adet",
-            "store": "Aktaş Merkez Bolu",
-            "packPrice": 480
           }
         },
         "sok": {
@@ -2999,9 +2947,35 @@
             "store": "Bolu Çarşı",
             "packPrice": 85
           }
+        },
+        "migros": {
+          "min": 8.93,
+          "p25": 10.72,
+          "median": 12.5,
+          "p75": 15.36,
+          "max": 18.21,
+          "n": 3,
+          "example": {
+            "title": "Sleepy Natural Double Soft 3 Midi Bebek Bezi 4-9 Kg 56 Adet",
+            "store": "Mjet Aktaş Bolu",
+            "packPrice": 499.95
+          }
+        },
+        "a101": {
+          "min": 9.48,
+          "p25": 9.48,
+          "median": 9.48,
+          "p75": 9.48,
+          "max": 9.48,
+          "n": 1,
+          "example": {
+            "title": "Molfix 3D 5 Numara Junior Fırsat Paketi Bebek Bezi 48 Adet",
+            "store": "Stad Bolu",
+            "packPrice": 455
+          }
         }
       },
-      "fetched_at": "2026-12-24T09:06:28.558Z"
+      "fetched_at": "2026-12-25T09:37:59.422Z"
     }
   }
 }
