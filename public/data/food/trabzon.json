@@ -5,7 +5,7 @@
   },
   "city": "trabzon",
   "label": "Trabzon (1 × 6 km)",
-  "fetched_at": "2026-12-25T09:32:11.542Z",
+  "fetched_at": "2026-12-26T08:48:51.152Z",
   "stores": {
     "sok": 10,
     "a101": 10,
@@ -18,11 +18,11 @@
       "unit": "kg",
       "all": {
         "min": 87.5,
-        "p25": 144.54,
-        "median": 223.91,
-        "p75": 253.13,
+        "p25": 133,
+        "median": 210.26,
+        "p75": 249.83,
         "max": 299.29,
-        "n": 12
+        "n": 13
       },
       "chains": {
         "migros": {
@@ -40,11 +40,11 @@
         },
         "sok": {
           "min": 87.5,
-          "p25": 102.72,
-          "median": 117.94,
-          "p75": 133.16,
+          "p25": 99.38,
+          "median": 111.25,
+          "p75": 129.82,
           "max": 148.38,
-          "n": 2,
+          "n": 3,
           "example": {
             "title": "Ekmek 1 Adet",
             "store": "Trabzon Atapark Mağazası",
@@ -60,7 +60,7 @@
           "n": 3,
           "example": {
             "title": "Ekmek 1 Adet",
-            "store": "Tanjant Trabzon",
+            "store": "2 Nolu Erdoğdu Trabzon",
             "packPrice": 17.5
           }
         },
@@ -78,7 +78,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "rice": {
       "unit": "kg",
@@ -157,7 +157,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "bulgur": {
       "unit": "kg",
@@ -165,24 +165,11 @@
         "min": 34,
         "p25": 39.5,
         "median": 49.9,
-        "p75": 69.5,
+        "p75": 69.95,
         "max": 119.95,
         "n": 29
       },
       "chains": {
-        "sok": {
-          "min": 38,
-          "p25": 42.25,
-          "median": 46.5,
-          "p75": 50.75,
-          "max": 55,
-          "n": 2,
-          "example": {
-            "title": "Anadolu Mutfağı Pilavlık Bulgur 1 Kg",
-            "store": "Trabzon Atapark Mağazası",
-            "packPrice": 38
-          }
-        },
         "bim": {
           "min": 34,
           "p25": 36,
@@ -197,7 +184,7 @@
           }
         },
         "a101": {
-          "min": 34,
+          "min": 38,
           "p25": 39.5,
           "median": 44.45,
           "p75": 49.38,
@@ -206,7 +193,20 @@
           "example": {
             "title": "Yöremce Pilavlık Bulgur 1 Kg",
             "store": "1 Nolu Erdoğdu Trabzon",
-            "packPrice": 34
+            "packPrice": 38
+          }
+        },
+        "sok": {
+          "min": 38,
+          "p25": 47.25,
+          "median": 56.5,
+          "p75": 65.75,
+          "max": 75,
+          "n": 2,
+          "example": {
+            "title": "Anadolu Mutfağı Pilavlık Bulgur 1 Kg",
+            "store": "Trabzon Atapark Mağazası",
+            "packPrice": 38
           }
         },
         "migros": {
@@ -236,7 +236,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "pasta": {
       "unit": "kg",
@@ -315,14 +315,14 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "flour": {
       "unit": "kg",
       "all": {
         "min": 21,
         "p25": 29.8,
-        "median": 34.38,
+        "median": 33.75,
         "p75": 51.04,
         "max": 92.95,
         "n": 18
@@ -332,8 +332,8 @@
           "min": 21,
           "p25": 22.4,
           "median": 24.5,
-          "p75": 29.9,
-          "max": 35,
+          "p75": 29.8,
+          "max": 33.75,
           "n": 7,
           "example": {
             "title": "Özde Buğday Unu 5 Kg",
@@ -381,7 +381,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "lentils": {
       "unit": "kg",
@@ -460,7 +460,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "chickpeas": {
       "unit": "kg",
@@ -539,43 +539,43 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "beans": {
       "unit": "kg",
       "all": {
         "min": 69.5,
-        "p25": 127.19,
-        "median": 196.95,
-        "p75": 253.46,
-        "max": 499.9,
-        "n": 20
+        "p25": 179.9,
+        "median": 198.75,
+        "p75": 259,
+        "max": 591.8,
+        "n": 21
       },
       "chains": {
         "migros": {
-          "min": 89.95,
-          "p25": 184.95,
-          "median": 196.95,
-          "p75": 272.95,
-          "max": 499.9,
-          "n": 11,
+          "min": 179.9,
+          "p25": 195.2,
+          "median": 230.91,
+          "p75": 313.56,
+          "max": 591.8,
+          "n": 12,
           "example": {
-            "title": "Migros Dermason Kuru Fasulye 1 Kg (pl2)",
+            "title": "Anadolu Lezzetleri Erzincan Fasulyesi 500 Gr",
             "store": "Mjet Yavuz Selim Blv Trabzon",
             "packPrice": 89.95
           }
         },
         "bim": {
-          "min": 89,
-          "p25": 131.25,
-          "median": 173.5,
-          "p75": 215.75,
+          "min": 79,
+          "p25": 123.75,
+          "median": 168.5,
+          "p75": 213.25,
           "max": 258,
           "n": 2,
           "example": {
             "title": "Saban Kuru Fasulye 1 Kg",
             "store": "Hacı Kasım  Trabzon",
-            "packPrice": 89
+            "packPrice": 79
           }
         },
         "sok": {
@@ -618,7 +618,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "milk": {
       "unit": "l",
@@ -671,17 +671,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "yogurt": {
       "unit": "kg",
       "all": {
         "min": 43,
-        "p25": 89.2,
-        "median": 106,
-        "p75": 159,
+        "p25": 81.3,
+        "median": 103,
+        "p75": 155.9,
         "max": 314.88,
-        "n": 17
+        "n": 18
       },
       "chains": {
         "a101": {
@@ -711,16 +711,16 @@
           }
         },
         "sok": {
-          "min": 89.2,
-          "p25": 103.23,
-          "median": 117.27,
-          "p75": 131.3,
+          "min": 65,
+          "p25": 77.1,
+          "median": 89.2,
+          "p75": 117.27,
           "max": 145.33,
-          "n": 2,
+          "n": 3,
           "example": {
-            "title": "Mis Tam Yağlı Homojenize Yoğurt 750 Gr",
-            "store": "Trabzon Cuma",
-            "packPrice": 66.9
+            "title": "Mis Yarım Yağlı Homojenize Yoğurt 1.5 Kg",
+            "store": "Trabzon Atapark Mağazası",
+            "packPrice": 97.5
           }
         },
         "tarim_kredi": {
@@ -750,30 +750,30 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "white_cheese": {
       "unit": "kg",
       "all": {
         "min": 199,
-        "p25": 304.12,
-        "median": 338.78,
-        "p75": 421.52,
+        "p25": 317.96,
+        "median": 365.33,
+        "p75": 426.67,
         "max": 685,
         "n": 24
       },
       "chains": {
         "a101": {
-          "min": 219.5,
+          "min": 239,
           "p25": 315.83,
           "median": 345.33,
-          "p75": 425,
+          "p75": 431.67,
           "max": 685,
           "n": 13,
           "example": {
-            "title": "Kaanlar Az Yağlı Beyaz Peynir 1 Kg",
-            "store": "1 Nolu Erdoğdu Trabzon",
-            "packPrice": 219.5
+            "title": "Bahçıvan Yarım Yağlı Süzme Beyaz Peynir 1 Kg",
+            "store": "Yeni Cuma Mah Ortahisar Trabzon",
+            "packPrice": 239
           }
         },
         "bim": {
@@ -790,25 +790,25 @@
           }
         },
         "sok": {
-          "min": 250,
-          "p25": 284.34,
-          "median": 318.67,
-          "p75": 352,
+          "min": 318.67,
+          "p25": 335.34,
+          "median": 352,
+          "p75": 368.67,
           "max": 385.33,
-          "n": 3,
+          "n": 2,
           "example": {
-            "title": "Mis Yarım Yağlı Süzme Beyaz Peynir 500 Gr",
+            "title": "Mis Tam Yağlı Beyaz Peynir 750 Gr",
             "store": "Trabzon Atapark Mağazası",
-            "packPrice": 125
+            "packPrice": 239
           }
         },
         "migros": {
           "min": 421.8,
-          "p25": 421.8,
-          "median": 421.8,
-          "p75": 421.8,
-          "max": 421.8,
-          "n": 1,
+          "p25": 428.83,
+          "median": 435.85,
+          "p75": 442.88,
+          "max": 449.9,
+          "n": 2,
           "example": {
             "title": "İçim Tam Yağlı Beyaz Peynir 500 Gr",
             "store": "Mjet Yavuz Selim Blv Trabzon",
@@ -816,15 +816,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "kashar": {
       "unit": "kg",
       "all": {
         "min": 427.14,
         "p25": 506.54,
-        "median": 533.75,
-        "p75": 625.63,
+        "median": 546.53,
+        "p75": 678.75,
         "max": 1090,
         "n": 20
       },
@@ -855,19 +855,6 @@
             "packPrice": 243.75
           }
         },
-        "a101": {
-          "min": 495,
-          "p25": 515.72,
-          "median": 525,
-          "p75": 549.17,
-          "max": 612.5,
-          "n": 6,
-          "example": {
-            "title": "Tarabya Kaşar Peyniri 1 Kg",
-            "store": "1 Nolu Erdoğdu Trabzon",
-            "packPrice": 495
-          }
-        },
         "sok": {
           "min": 720,
           "p25": 720,
@@ -879,6 +866,19 @@
             "title": "Sütaş Kaşar Peyniri 500 Gr",
             "store": "Trabzon Atapark Mağazası",
             "packPrice": 360
+          }
+        },
+        "a101": {
+          "min": 495,
+          "p25": 518.22,
+          "median": 542.78,
+          "p75": 598.27,
+          "max": 720,
+          "n": 6,
+          "example": {
+            "title": "Tarabya Kaşar Peyniri 1 Kg",
+            "store": "1 Nolu Erdoğdu Trabzon",
+            "packPrice": 495
           }
         },
         "tarim_kredi": {
@@ -895,26 +895,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "butter": {
       "unit": "kg",
       "all": {
-        "min": 478,
-        "p25": 835,
-        "median": 1039.6,
-        "p75": 1225,
+        "min": 469,
+        "p25": 795.75,
+        "median": 929.75,
+        "p75": 1134.7,
         "max": 1428.29,
-        "n": 25
+        "n": 28
       },
       "chains": {
         "tarim_kredi": {
           "min": 558,
-          "p25": 558,
-          "median": 558,
-          "p75": 558,
-          "max": 558,
-          "n": 1,
+          "p25": 646,
+          "median": 734,
+          "p75": 822,
+          "max": 910,
+          "n": 2,
           "example": {
             "title": "Tarsüt Tereyağı 500 Gr",
             "store": "Trabzon Ortahisar Bahçecik",
@@ -923,11 +923,11 @@
         },
         "migros": {
           "min": 835,
-          "p25": 999.95,
+          "p25": 1004.02,
           "median": 1129.93,
-          "p75": 1264.5,
+          "p75": 1271.75,
           "max": 1428.29,
-          "n": 17,
+          "n": 15,
           "example": {
             "title": "Sek Tereyağı 1 Kg",
             "store": "Mjet Yavuz Selim Blv Trabzon",
@@ -935,52 +935,52 @@
           }
         },
         "sok": {
-          "min": 478,
-          "p25": 607,
+          "min": 469,
+          "p25": 521,
           "median": 685,
-          "p75": 737.25,
-          "max": 789,
-          "n": 4,
+          "p75": 771.75,
+          "max": 890,
+          "n": 6,
           "example": {
-            "title": "Mis Tereyağı 500 Gr",
-            "store": "Trabzon Atapark Mağazası",
-            "packPrice": 239
+            "title": "Mis Tereyağı 1 Kg",
+            "store": "Trabzon Cuma",
+            "packPrice": 469
+          }
+        },
+        "a101": {
+          "min": 798,
+          "p25": 849,
+          "median": 900,
+          "p75": 980,
+          "max": 1060,
+          "n": 3,
+          "example": {
+            "title": "Kebir Tereyağı 500 Gr",
+            "store": "1 Nolu Erdoğdu Trabzon",
+            "packPrice": 399
           }
         },
         "bim": {
           "min": 527.14,
-          "p25": 527.14,
-          "median": 527.14,
-          "p75": 527.14,
-          "max": 527.14,
-          "n": 1,
+          "p25": 594.86,
+          "median": 662.57,
+          "p75": 730.29,
+          "max": 798,
+          "n": 2,
           "example": {
             "title": "Yörsan Tereyağı 700 Gr",
             "store": "Hacı Kasım  Trabzon",
             "packPrice": 369
           }
-        },
-        "a101": {
-          "min": 900,
-          "p25": 940,
-          "median": 980,
-          "p75": 1020,
-          "max": 1060,
-          "n": 2,
-          "example": {
-            "title": "Karlıdağ Tereyağı 1 Kg",
-            "store": "Yeni Cuma Mah Ortahisar Trabzon",
-            "packPrice": 900
-          }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "eggs": {
       "unit": "pcs",
       "all": {
         "min": 4.97,
-        "p25": 6.31,
+        "p25": 6.3,
         "median": 7.27,
         "p75": 9.5,
         "max": 11.49,
@@ -1040,45 +1040,32 @@
           }
         },
         "sok": {
-          "min": 6.3,
-          "p25": 6.79,
-          "median": 7.27,
-          "p75": 8.39,
+          "min": 5.99,
+          "p25": 6.15,
+          "median": 6.3,
+          "p75": 7.9,
           "max": 9.5,
           "n": 3,
           "example": {
-            "title": "Anadolu Çiftliği Yumurta 53-62 Gr 30 Adet",
+            "title": "Anadolu Çiftliği Yumurta 63-72 Gr 15 Adet",
             "store": "Trabzon Atapark Mağazası",
-            "packPrice": 189
+            "packPrice": 89.9
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "chicken": {
       "unit": "kg",
       "all": {
         "min": 79,
-        "p25": 117.25,
-        "median": 129.5,
-        "p75": 152.48,
+        "p25": 119.61,
+        "median": 132.25,
+        "p75": 153.74,
         "max": 349,
-        "n": 15
+        "n": 14
       },
       "chains": {
-        "migros": {
-          "min": 89.95,
-          "p25": 112.45,
-          "median": 134.95,
-          "p75": 154.95,
-          "max": 169.95,
-          "n": 4,
-          "example": {
-            "title": "Uzman Kasap Poşetli Bütün Piliç 1 Kg",
-            "store": "Mjet Yavuz Selim Blv Trabzon",
-            "packPrice": 89.95
-          }
-        },
         "bim": {
           "min": 79,
           "p25": 92.5,
@@ -1090,6 +1077,19 @@
             "title": "Erpiliç Donuk Bütün Piliç 1 Kg",
             "store": "Hacı Kasım  Trabzon",
             "packPrice": 79
+          }
+        },
+        "migros": {
+          "min": 119.95,
+          "p25": 134.95,
+          "median": 149.95,
+          "p75": 159.95,
+          "max": 169.95,
+          "n": 3,
+          "example": {
+            "title": "Banvit Fırınlık İri Piliç 1 Kg",
+            "store": "Trabzon Mmm Migros",
+            "packPrice": 119.95
           }
         },
         "sok": {
@@ -1132,17 +1132,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "beef_mince": {
       "unit": "kg",
       "all": {
         "min": 587.5,
-        "p25": 619,
-        "median": 649,
-        "p75": 812.5,
+        "p25": 609.5,
+        "median": 647,
+        "p75": 697.5,
         "max": 825,
-        "n": 11
+        "n": 10
       },
       "chains": {
         "a101": {
@@ -1159,16 +1159,16 @@
           }
         },
         "migros": {
-          "min": 800,
-          "p25": 806.25,
-          "median": 812.5,
-          "p75": 818.75,
-          "max": 825,
-          "n": 2,
+          "min": 697.5,
+          "p25": 697.5,
+          "median": 697.5,
+          "p75": 697.5,
+          "max": 697.5,
+          "n": 1,
           "example": {
-            "title": "Uzman Kasap Dana Kuzu Kıyma 400 Gr",
-            "store": "Trabzon Forum Mmm Migros",
-            "packPrice": 320
+            "title": "Uzman Kasap Dana Kıyma 400 Gr",
+            "store": "Merkez Boztepe Trabzon M",
+            "packPrice": 279
           }
         },
         "sok": {
@@ -1211,7 +1211,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "sunflower_oil": {
       "unit": "l",
@@ -1290,15 +1290,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "olive_oil": {
       "unit": "l",
       "all": {
         "min": 179.8,
         "p25": 244.25,
-        "median": 310,
-        "p75": 351.98,
+        "median": 299.99,
+        "p75": 337.45,
         "max": 639.95,
         "n": 27
       },
@@ -1318,11 +1318,11 @@
         },
         "migros": {
           "min": 232.98,
-          "p25": 304.99,
-          "median": 333.72,
-          "p75": 399.96,
+          "p25": 309.99,
+          "median": 329.95,
+          "p75": 389.97,
           "max": 639.95,
-          "n": 14,
+          "n": 15,
           "example": {
             "title": "Migros Riviera Zeytinyağı 2 Lt",
             "store": "Trabzon Mmm Migros",
@@ -1330,16 +1330,16 @@
           }
         },
         "a101": {
-          "min": 299.5,
-          "p25": 307.38,
-          "median": 317.5,
-          "p75": 333.5,
-          "max": 359,
-          "n": 4,
+          "min": 269,
+          "p25": 284.25,
+          "median": 299.5,
+          "p75": 312.25,
+          "max": 325,
+          "n": 3,
           "example": {
-            "title": "Yudum Egemden Riviera Zeytinyağı 1 Lt",
+            "title": "Zeo Sızma Zeytinyağı 1 Lt",
             "store": "1 Nolu Erdoğdu Trabzon",
-            "packPrice": 299.5
+            "packPrice": 269
           }
         },
         "sok": {
@@ -1356,25 +1356,25 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "sugar": {
       "unit": "kg",
       "all": {
         "min": 45,
-        "p25": 49.99,
-        "median": 52.5,
-        "p75": 57.99,
+        "p25": 49.8,
+        "median": 54.99,
+        "p75": 59.95,
         "max": 65,
         "n": 29
       },
       "chains": {
         "bim": {
           "min": 45,
-          "p25": 47.25,
-          "median": 51.25,
+          "p25": 47.95,
+          "median": 51,
           "p75": 52.5,
-          "max": 57.5,
+          "max": 60,
           "n": 8,
           "example": {
             "title": "Türkşeker Kristal Toz Şeker 5 Kg",
@@ -1384,7 +1384,7 @@
         },
         "a101": {
           "min": 47.8,
-          "p25": 51.9,
+          "p25": 55.9,
           "median": 57.5,
           "p75": 63.17,
           "max": 65,
@@ -1422,7 +1422,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "salt": {
       "unit": "kg",
@@ -1444,7 +1444,7 @@
           "n": 12,
           "example": {
             "title": "Salina İyotlu Sofra Tuzu 1.5 Kg",
-            "store": "Trabzon Forum Mmm Migros",
+            "store": "Trabzon Mmm Migros",
             "packPrice": 63.95
           }
         },
@@ -1475,7 +1475,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "tea": {
       "unit": "kg",
@@ -1515,13 +1515,13 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "tomato_paste": {
       "unit": "kg",
       "all": {
         "min": 59.64,
-        "p25": 83.53,
+        "p25": 83.98,
         "median": 107.07,
         "p75": 143.92,
         "max": 267.77,
@@ -1556,10 +1556,10 @@
         },
         "bim": {
           "min": 59.64,
-          "p25": 75.78,
-          "median": 83.23,
-          "p75": 90.34,
-          "max": 92.86,
+          "p25": 83.18,
+          "median": 88,
+          "p75": 92.81,
+          "max": 96.67,
           "n": 6,
           "example": {
             "title": "Sultan Gold Domates Salçası 830 Gr",
@@ -1581,7 +1581,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "olives": {
       "unit": "kg",
@@ -1660,7 +1660,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "tomatoes": {
       "unit": "kg",
@@ -1739,7 +1739,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "potatoes": {
       "unit": "kg",
@@ -1800,12 +1800,12 @@
           "n": 1,
           "example": {
             "title": "Patates 1 Kg",
-            "store": "Tanjant Trabzon",
+            "store": "1 Nolu Erdoğdu Trabzon",
             "packPrice": 39.9
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "onions": {
       "unit": "kg",
@@ -1813,8 +1813,8 @@
         "min": 29.5,
         "p25": 34.5,
         "median": 39.5,
-        "p75": 39.7,
-        "max": 39.9,
+        "p75": 39.5,
+        "max": 39.5,
         "n": 3
       },
       "chains": {
@@ -1845,20 +1845,20 @@
           }
         },
         "migros": {
-          "min": 39.9,
-          "p25": 39.9,
-          "median": 39.9,
-          "p75": 39.9,
-          "max": 39.9,
+          "min": 39.5,
+          "p25": 39.5,
+          "median": 39.5,
+          "p75": 39.5,
+          "max": 39.5,
           "n": 1,
           "example": {
             "title": "Kuru Soğan Dökme 1 Kg",
-            "store": "Erdoğdu Trabzon M Migros",
-            "packPrice": 39.9
+            "store": "Mjet Yavuz Selim Blv Trabzon",
+            "packPrice": 39.5
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "cucumbers": {
       "unit": "kg",
@@ -1924,7 +1924,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "peppers": {
       "unit": "kg",
@@ -1959,7 +1959,7 @@
           "n": 1,
           "example": {
             "title": "Sivri Biber 1 Kg",
-            "store": "Merkez Boztepe Trabzon M",
+            "store": "Trabzon Mmm Migros",
             "packPrice": 129.95
           }
         },
@@ -1977,16 +1977,16 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "apples": {
       "unit": "kg",
       "all": {
         "min": 35,
-        "p25": 59.13,
-        "median": 69.25,
-        "p75": 69.9,
-        "max": 79.9,
+        "p25": 56.68,
+        "median": 59.73,
+        "p75": 69,
+        "max": 79,
         "n": 14
       },
       "chains": {
@@ -2001,6 +2001,19 @@
             "title": "Ekonomik Elma 1 Kg",
             "store": "Hacı Kasım  Trabzon",
             "packPrice": 35
+          }
+        },
+        "sok": {
+          "min": 55.9,
+          "p25": 55.9,
+          "median": 55.9,
+          "p75": 59.9,
+          "max": 63.9,
+          "n": 3,
+          "example": {
+            "title": "Golden Elma 1 Kg",
+            "store": "Trabzon Atapark Mağazası",
+            "packPrice": 55.9
           }
         },
         "tarim_kredi": {
@@ -2029,41 +2042,28 @@
             "packPrice": 59.5
           }
         },
-        "sok": {
-          "min": 69.9,
-          "p25": 69.9,
-          "median": 69.9,
-          "p75": 74.9,
-          "max": 79.9,
-          "n": 3,
-          "example": {
-            "title": "Golden Elma 1 Kg",
-            "store": "Trabzon Atapark Mağazası",
-            "packPrice": 69.9
-          }
-        },
         "migros": {
-          "min": 69.95,
-          "p25": 69.95,
-          "median": 69.95,
-          "p75": 69.95,
-          "max": 69.95,
+          "min": 59.95,
+          "p25": 59.95,
+          "median": 59.95,
+          "p75": 59.95,
+          "max": 59.95,
           "n": 1,
           "example": {
             "title": "Starking Elma 1 Kg",
             "store": "Mjet Yavuz Selim Blv Trabzon",
-            "packPrice": 69.95
+            "packPrice": 59.95
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "bananas": {
       "unit": "kg",
       "all": {
         "min": 79.9,
-        "p25": 96.38,
-        "median": 104.48,
+        "p25": 87,
+        "median": 99.73,
         "p75": 113.13,
         "max": 139.95,
         "n": 8
@@ -2080,6 +2080,19 @@
             "title": "Yerli Muz 1 Kg",
             "store": "Trabzon Ortahisar Bahçecik",
             "packPrice": 79.9
+          }
+        },
+        "sok": {
+          "min": 87,
+          "p25": 87,
+          "median": 87,
+          "p75": 87,
+          "max": 87,
+          "n": 1,
+          "example": {
+            "title": "Yerli Muz 1 Kg",
+            "store": "Trabzon Atapark Mağazası",
+            "packPrice": 87
           }
         },
         "bim": {
@@ -2120,22 +2133,9 @@
             "store": "Erdoğdu Trabzon M Migros",
             "packPrice": 99.95
           }
-        },
-        "sok": {
-          "min": 109,
-          "p25": 109,
-          "median": 109,
-          "p75": 109,
-          "max": 109,
-          "n": 1,
-          "example": {
-            "title": "Yerli Muz 1 Kg",
-            "store": "Trabzon Atapark Mağazası",
-            "packPrice": 109
-          }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "oranges": {
       "unit": "kg",
@@ -2143,8 +2143,8 @@
         "min": 29,
         "p25": 29,
         "median": 29.5,
-        "p75": 34.5,
-        "max": 44.9,
+        "p75": 32.7,
+        "max": 39.95,
         "n": 7
       },
       "chains": {
@@ -2187,34 +2187,34 @@
             "packPrice": 29.5
           }
         },
-        "migros": {
-          "min": 39.5,
-          "p25": 39.5,
-          "median": 39.5,
-          "p75": 39.5,
-          "max": 39.5,
-          "n": 1,
-          "example": {
-            "title": "Portakal 1 Kg",
-            "store": "Mjet Yavuz Selim Blv Trabzon",
-            "packPrice": 39.5
-          }
-        },
         "sok": {
-          "min": 44.9,
-          "p25": 44.9,
-          "median": 44.9,
-          "p75": 44.9,
-          "max": 44.9,
+          "min": 35.9,
+          "p25": 35.9,
+          "median": 35.9,
+          "p75": 35.9,
+          "max": 35.9,
           "n": 1,
           "example": {
             "title": "Portakal 1 Kg",
             "store": "Trabzon Cuma",
-            "packPrice": 44.9
+            "packPrice": 35.9
+          }
+        },
+        "migros": {
+          "min": 39.95,
+          "p25": 39.95,
+          "median": 39.95,
+          "p75": 39.95,
+          "max": 39.95,
+          "n": 1,
+          "example": {
+            "title": "Portakal 1 Kg",
+            "store": "Mjet Yavuz Selim Blv Trabzon",
+            "packPrice": 39.95
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "water": {
       "unit": "l",
@@ -2293,7 +2293,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "toilet_paper": {
       "unit": "pcs",
@@ -2301,7 +2301,7 @@
         "min": 5.88,
         "p25": 7.6,
         "median": 8.52,
-        "p75": 16.87,
+        "p75": 18.04,
         "max": 23.75,
         "n": 28
       },
@@ -2321,11 +2321,11 @@
         },
         "migros": {
           "min": 7.97,
-          "p25": 14.38,
-          "median": 18.28,
-          "p75": 20.21,
+          "p25": 14.53,
+          "median": 18.75,
+          "p75": 20.42,
           "max": 23.75,
-          "n": 12,
+          "n": 11,
           "example": {
             "title": "Viva Tuvalet Kağıdı 16 Adet",
             "store": "Trabzon Mmm Migros",
@@ -2347,11 +2347,11 @@
         },
         "a101": {
           "min": 6.81,
-          "p25": 7.31,
-          "median": 7.54,
-          "p75": 7.97,
-          "max": 9.06,
-          "n": 4,
+          "p25": 7.47,
+          "median": 7.6,
+          "p75": 9.06,
+          "max": 20.42,
+          "n": 5,
           "example": {
             "title": "Mistral 2 Katlı Doğa Dostu Tuvalet Kağıdı 16 Adet",
             "store": "1 Nolu Erdoğdu Trabzon",
@@ -2372,17 +2372,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "laundry": {
       "unit": "kg",
       "all": {
         "min": 38.12,
-        "p25": 44.88,
-        "median": 55.62,
-        "p75": 71.16,
+        "p25": 44.33,
+        "median": 56.24,
+        "p75": 74.99,
         "max": 94.99,
-        "n": 14
+        "n": 13
       },
       "chains": {
         "tarim_kredi": {
@@ -2412,16 +2412,16 @@
           }
         },
         "a101": {
-          "min": 46.53,
-          "p25": 56.39,
+          "min": 59.67,
+          "p25": 59.67,
           "median": 59.67,
-          "p75": 66.78,
+          "p75": 73.9,
           "max": 88.12,
-          "n": 4,
+          "n": 3,
           "example": {
-            "title": "Omo Sık Yıkananlar Toz Çamaşır Deterjanı 7.5 Kg",
-            "store": "Moloz Ortahisar Trabzon",
-            "packPrice": 349
+            "title": "Ariel Oxi Beyazlar Toz Çamaşır Deterjanı 3 Kg",
+            "store": "Hacıkasım Ortahisar Trabzon",
+            "packPrice": 179
           }
         },
         "bim": {
@@ -2438,7 +2438,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "dish_soap": {
       "unit": "l",
@@ -2451,19 +2451,6 @@
         "n": 30
       },
       "chains": {
-        "migros": {
-          "min": 34.99,
-          "p25": 89.27,
-          "median": 133.96,
-          "p75": 147.45,
-          "max": 235.31,
-          "n": 15,
-          "example": {
-            "title": "Migros Limon Kokulu Sıvı Bulaşık Deterjanı 4 Lt",
-            "store": "Mjet Yavuz Selim Blv Trabzon",
-            "packPrice": 139.95
-          }
-        },
         "bim": {
           "min": 34.75,
           "p25": 51.78,
@@ -2475,6 +2462,19 @@
             "title": "Senfoni Sıvı Bulaşık Deterjanı 4 Lt",
             "store": "Hacı Kasım  Trabzon",
             "packPrice": 139
+          }
+        },
+        "migros": {
+          "min": 34.99,
+          "p25": 89.27,
+          "median": 133.96,
+          "p75": 147.45,
+          "max": 235.31,
+          "n": 15,
+          "example": {
+            "title": "Migros Limon Kokulu Sıvı Bulaşık Deterjanı 4 Lt",
+            "store": "Mjet Yavuz Selim Blv Trabzon",
+            "packPrice": 139.95
           }
         },
         "tarim_kredi": {
@@ -2492,10 +2492,10 @@
         },
         "a101": {
           "min": 78.67,
-          "p25": 116.31,
-          "median": 153.95,
-          "p75": 191.59,
-          "max": 229.23,
+          "p25": 97.08,
+          "median": 115.49,
+          "p75": 133.9,
+          "max": 152.31,
           "n": 2,
           "example": {
             "title": "All Natura Sıvı Bulaşık Deterjanı 750 Ml",
@@ -2517,51 +2517,25 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "shampoo": {
       "unit": "l",
       "all": {
         "min": 158,
-        "p25": 261.25,
-        "median": 399.9,
-        "p75": 547.5,
-        "max": 1111,
+        "p25": 234.12,
+        "median": 373.75,
+        "p75": 499.87,
+        "max": 754.55,
         "n": 29
       },
       "chains": {
-        "migros": {
-          "min": 199.92,
-          "p25": 219.9,
-          "median": 423.42,
-          "p75": 499.87,
-          "max": 1111,
-          "n": 8,
-          "example": {
-            "title": "Migros 2si1 Arada Şampuan 600 Ml",
-            "store": "Mjet Yavuz Selim Blv Trabzon",
-            "packPrice": 119.95
-          }
-        },
-        "a101": {
-          "min": 276.67,
-          "p25": 403.8,
-          "median": 484.34,
-          "p75": 572.29,
-          "max": 647.5,
-          "n": 6,
-          "example": {
-            "title": "Bioblas Keratin & Hyaluron Şampuan 900 Ml",
-            "store": "1 Nolu Erdoğdu Trabzon",
-            "packPrice": 249
-          }
-        },
         "bim": {
           "min": 158,
-          "p25": 260.22,
-          "median": 472.75,
-          "p75": 670.45,
-          "max": 754.55,
+          "p25": 202.82,
+          "median": 295.02,
+          "p75": 392.07,
+          "max": 511.43,
           "n": 6,
           "example": {
             "title": "A Plus Şampuan 500 Ml",
@@ -2569,13 +2543,39 @@
             "packPrice": 79
           }
         },
+        "migros": {
+          "min": 199.92,
+          "p25": 219.9,
+          "median": 446.94,
+          "p75": 666.53,
+          "max": 687.38,
+          "n": 9,
+          "example": {
+            "title": "Migros 2si1 Arada Şampuan 600 Ml",
+            "store": "Mjet Yavuz Selim Blv Trabzon",
+            "packPrice": 119.95
+          }
+        },
+        "a101": {
+          "min": 199,
+          "p25": 244.76,
+          "median": 303.34,
+          "p75": 362.81,
+          "max": 580.56,
+          "n": 6,
+          "example": {
+            "title": "Blendax Yasemin Şampuan 500 Ml",
+            "store": "1 Nolu Erdoğdu Trabzon",
+            "packPrice": 99.5
+          }
+        },
         "tarim_kredi": {
           "min": 238,
-          "p25": 261.25,
+          "p25": 255.44,
           "median": 291.88,
-          "p75": 380.44,
-          "max": 423.94,
-          "n": 6,
+          "p75": 341.81,
+          "max": 399.75,
+          "n": 4,
           "example": {
             "title": "Blendax Şampuan Çeşitleri 500 Ml",
             "store": "Trabzon Ortahisar Erdoğdu",
@@ -2583,28 +2583,28 @@
           }
         },
         "sok": {
-          "min": 398,
-          "p25": 522.75,
-          "median": 647.5,
-          "p75": 701.03,
+          "min": 247.92,
+          "p25": 360.48,
+          "median": 522.75,
+          "p75": 674.26,
           "max": 754.55,
-          "n": 3,
+          "n": 4,
           "example": {
-            "title": "Blendax Yasemin Özlü Şampuan 500 Ml",
+            "title": "İpek Yağ Hazinesi Şampuan 480 Ml",
             "store": "Trabzon Atapark Mağazası",
-            "packPrice": 199
+            "packPrice": 119
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     },
     "diapers": {
       "unit": "pcs",
       "all": {
         "min": 3.08,
-        "p25": 4.38,
-        "median": 5.51,
-        "p75": 7.65,
+        "p25": 4.34,
+        "median": 5.47,
+        "p75": 7.4,
         "max": 12.5,
         "n": 23
       },
@@ -2625,8 +2625,8 @@
         "tarim_kredi": {
           "min": 3.08,
           "p25": 3.39,
-          "median": 4.16,
-          "p75": 5.23,
+          "median": 4.12,
+          "p75": 4.35,
           "max": 9.48,
           "n": 6,
           "example": {
@@ -2649,20 +2649,20 @@
           }
         },
         "a101": {
-          "min": 9.48,
-          "p25": 9.48,
-          "median": 9.48,
-          "p75": 9.48,
-          "max": 9.48,
+          "min": 6.65,
+          "p25": 6.65,
+          "median": 6.65,
+          "p75": 6.65,
+          "max": 6.65,
           "n": 1,
           "example": {
             "title": "Molfix 3D 5 Numara Junior Fırsat Paketi Bebek Bezi 48 Adet",
             "store": "Tanjant Trabzon",
-            "packPrice": 455
+            "packPrice": 319
           }
         }
       },
-      "fetched_at": "2026-12-25T09:32:11.542Z"
+      "fetched_at": "2026-12-26T08:48:51.152Z"
     }
   }
 }

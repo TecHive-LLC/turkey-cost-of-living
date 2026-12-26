@@ -5,7 +5,7 @@
   },
   "city": "kocaeli",
   "label": "Kocaeli (İzmit) (1 × 6 km)",
-  "fetched_at": "2026-12-25T09:24:57.062Z",
+  "fetched_at": "2026-12-26T08:41:39.832Z",
   "stores": {
     "migros": 10,
     "bim": 10,
@@ -20,20 +20,20 @@
       "unit": "kg",
       "all": {
         "min": 100,
-        "p25": 143.76,
-        "median": 227.35,
-        "p75": 264.77,
+        "p25": 128.68,
+        "median": 205.13,
+        "p75": 263.03,
         "max": 477.22,
         "n": 16
       },
       "chains": {
         "sok": {
           "min": 100,
-          "p25": 114.95,
-          "median": 129.9,
-          "p75": 139.14,
+          "p25": 108.44,
+          "median": 120.58,
+          "p75": 134.52,
           "max": 148.38,
-          "n": 3,
+          "n": 4,
           "example": {
             "title": "Ekmek 1 Adet",
             "store": "Izmit Güvercin Sokak",
@@ -68,11 +68,11 @@
         },
         "migros": {
           "min": 158.98,
-          "p25": 239.88,
+          "p25": 230.01,
           "median": 263.03,
-          "p75": 299.97,
+          "p75": 269.02,
           "max": 477.22,
-          "n": 8,
+          "n": 7,
           "example": {
             "title": "Baget Ekmek Sade 245 Gr 1 Adet",
             "store": "41 Burda Avm Kocaeli Mmm",
@@ -93,7 +93,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "rice": {
       "unit": "kg",
@@ -185,7 +185,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "bulgur": {
       "unit": "kg",
@@ -211,22 +211,9 @@
             "packPrice": 85
           }
         },
-        "sok": {
-          "min": 38,
-          "p25": 42.25,
-          "median": 46.5,
-          "p75": 50.75,
-          "max": 55,
-          "n": 2,
-          "example": {
-            "title": "Anadolu Mutfağı Pilavlık Bulgur 1 Kg",
-            "store": "Izmit Güvercin Sokak",
-            "packPrice": 38
-          }
-        },
         "a101": {
           "min": 31.8,
-          "p25": 35.38,
+          "p25": 38.38,
           "median": 40.45,
           "p75": 45.98,
           "max": 69.5,
@@ -235,6 +222,19 @@
             "title": "Torku Pilavlık Bulgur 2.5 Kg",
             "store": "Vilayet Izmit Kocaeli",
             "packPrice": 79.5
+          }
+        },
+        "sok": {
+          "min": 38,
+          "p25": 47.25,
+          "median": 56.5,
+          "p75": 65.75,
+          "max": 75,
+          "n": 2,
+          "example": {
+            "title": "Anadolu Mutfağı Pilavlık Bulgur 1 Kg",
+            "store": "Izmit Güvercin Sokak",
+            "packPrice": 38
           }
         },
         "migros": {
@@ -290,7 +290,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "pasta": {
       "unit": "kg",
@@ -395,7 +395,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "flour": {
       "unit": "kg",
@@ -404,7 +404,7 @@
         "p25": 29.8,
         "median": 33.75,
         "p75": 47.43,
-        "max": 69.95,
+        "max": 92.95,
         "n": 19
       },
       "chains": {
@@ -413,7 +413,7 @@
           "p25": 22.1,
           "median": 23.75,
           "p75": 28.48,
-          "max": 30,
+          "max": 33.75,
           "n": 6,
           "example": {
             "title": "Özde Buğday Unu 5 Kg",
@@ -436,11 +436,11 @@
         },
         "carrefour": {
           "min": 29.99,
-          "p25": 34.25,
-          "median": 39.5,
-          "p75": 54.95,
-          "max": 69.95,
-          "n": 5,
+          "p25": 33.19,
+          "median": 36.88,
+          "p75": 43.36,
+          "max": 54.95,
+          "n": 4,
           "example": {
             "title": "Carrefour Buğday Unu 5 Kg",
             "store": "Izmıt Ovacık Süper",
@@ -449,11 +449,11 @@
         },
         "migros": {
           "min": 67.95,
-          "p25": 67.95,
-          "median": 67.95,
-          "p75": 67.95,
-          "max": 67.95,
-          "n": 1,
+          "p25": 74.2,
+          "median": 80.45,
+          "p75": 86.7,
+          "max": 92.95,
+          "n": 2,
           "example": {
             "title": "Söke Buğday Unu 1 Kg",
             "store": "Dolphin Avm Izmit M Migros",
@@ -461,17 +461,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "lentils": {
       "unit": "kg",
       "all": {
         "min": 43.6,
-        "p25": 70.03,
-        "median": 89.73,
-        "p75": 117.34,
+        "p25": 69.5,
+        "median": 89.5,
+        "p75": 109.5,
         "max": 235.95,
-        "n": 26
+        "n": 25
       },
       "chains": {
         "bim": {
@@ -541,11 +541,11 @@
         },
         "carrefour": {
           "min": 49.95,
-          "p25": 79.95,
-          "median": 104.95,
-          "p75": 142.45,
-          "max": 209.95,
-          "n": 4,
+          "p25": 69.95,
+          "median": 89.95,
+          "p75": 104.95,
+          "max": 119.95,
+          "n": 3,
           "example": {
             "title": "Carrefour Kırmızı Mercimek 1 Kg",
             "store": "Izmıt Ovacık Süper",
@@ -566,17 +566,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "chickpeas": {
       "unit": "kg",
       "all": {
         "min": 52.75,
-        "p25": 62.61,
-        "median": 96.75,
-        "p75": 120.96,
-        "max": 194.95,
-        "n": 18
+        "p25": 62.73,
+        "median": 99,
+        "p75": 124.95,
+        "max": 200.95,
+        "n": 19
       },
       "chains": {
         "bim": {
@@ -633,11 +633,11 @@
         },
         "migros": {
           "min": 124.95,
-          "p25": 152.45,
-          "median": 179.95,
-          "p75": 187.45,
-          "max": 194.95,
-          "n": 3,
+          "p25": 166.2,
+          "median": 187.45,
+          "p75": 196.45,
+          "max": 200.95,
+          "n": 4,
           "example": {
             "title": "Duru Yerli Koçbaşı Nohut 1 Kg",
             "store": "Izmit Outlet Center Mmm Migros",
@@ -671,12 +671,12 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "beans": {
       "unit": "kg",
       "all": {
-        "min": 89,
+        "min": 79,
         "p25": 119.78,
         "median": 198.75,
         "p75": 261.48,
@@ -685,16 +685,16 @@
       },
       "chains": {
         "migros": {
-          "min": 99.95,
+          "min": 89.95,
           "p25": 196.95,
           "median": 251.95,
           "p75": 481.54,
           "max": 591.8,
           "n": 9,
           "example": {
-            "title": "Migros İri Dermason Fasulye 1 Kg",
+            "title": "Migros Dermason Kuru Fasulye 1 Kg",
             "store": "Dolphin Avm Izmit M Migros",
-            "packPrice": 99.95
+            "packPrice": 89.95
           }
         },
         "carrefour": {
@@ -711,16 +711,16 @@
           }
         },
         "bim": {
-          "min": 89,
-          "p25": 131.25,
-          "median": 173.5,
-          "p75": 215.75,
+          "min": 79,
+          "p25": 123.75,
+          "median": 168.5,
+          "p75": 213.25,
           "max": 258,
           "n": 2,
           "example": {
             "title": "Saban Kuru Fasulye 1 Kg",
             "store": "Milli Irade  Izmit  Kocaeli",
-            "packPrice": 89
+            "packPrice": 79
           }
         },
         "sok": {
@@ -776,7 +776,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "milk": {
       "unit": "l",
@@ -868,17 +868,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "yogurt": {
       "unit": "kg",
       "all": {
         "min": 43,
-        "p25": 73.33,
+        "p25": 69.99,
         "median": 119.87,
-        "p75": 167.9,
+        "p75": 163.45,
         "max": 314.88,
-        "n": 17
+        "n": 19
       },
       "chains": {
         "a101": {
@@ -896,11 +896,11 @@
         },
         "migros": {
           "min": 119.87,
-          "p25": 167.9,
-          "median": 199.9,
-          "p75": 203.57,
+          "p25": 151.93,
+          "median": 183.9,
+          "p75": 202.65,
           "max": 314.88,
-          "n": 5,
+          "n": 6,
           "example": {
             "title": "İçim Laktozsuz Yoğurt 750 Gr",
             "store": "Izmit Merkez M Migros",
@@ -921,16 +921,16 @@
           }
         },
         "sok": {
-          "min": 89.2,
-          "p25": 103.23,
-          "median": 117.27,
-          "p75": 131.3,
+          "min": 65,
+          "p25": 77.1,
+          "median": 89.2,
+          "p75": 117.27,
           "max": 145.33,
-          "n": 2,
+          "n": 3,
           "example": {
-            "title": "Mis Tam Yağlı Homojenize Yoğurt 750 Gr",
+            "title": "Mis Yarım Yağlı Homojenize Yoğurt 1.5 Kg",
             "store": "Izmit Güvercin Sokak",
-            "packPrice": 66.9
+            "packPrice": 97.5
           }
         },
         "hakmar": {
@@ -973,37 +973,37 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "white_cheese": {
       "unit": "kg",
       "all": {
         "min": 199,
         "p25": 318.67,
-        "median": 401.88,
-        "p75": 509.52,
+        "median": 419,
+        "p75": 489.12,
         "max": 874.75,
-        "n": 26
+        "n": 27
       },
       "chains": {
         "a101": {
-          "min": 219.5,
-          "p25": 280.71,
+          "min": 239,
+          "p25": 296.08,
           "median": 325.45,
-          "p75": 414.51,
+          "p75": 441.92,
           "max": 685,
           "n": 10,
           "example": {
-            "title": "Kaanlar Az Yağlı Beyaz Peynir 1 Kg",
+            "title": "Bahçıvan Yarım Yağlı Süzme Beyaz Peynir 1 Kg",
             "store": "Halit Molla Sokak Izmit Kocaeli",
-            "packPrice": 219.5
+            "packPrice": 239
           }
         },
         "carrefour": {
           "min": 429.9,
-          "p25": 526.58,
-          "median": 533.27,
-          "p75": 737,
+          "p25": 519.9,
+          "median": 526.58,
+          "p75": 533.27,
           "max": 839.8,
           "n": 5,
           "example": {
@@ -1050,41 +1050,54 @@
             "store": "Izmit Outlet Center Mmm Migros",
             "packPrice": 210.9
           }
+        },
+        "hakmar": {
+          "min": 430,
+          "p25": 430,
+          "median": 430,
+          "p75": 430,
+          "max": 430,
+          "n": 1,
+          "example": {
+            "title": "Ekici Beyaz Peynir 500 Gr",
+            "store": "Karabaş  Izmit",
+            "packPrice": 215
+          }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "kashar": {
       "unit": "kg",
       "all": {
-        "min": 485,
-        "p25": 515,
-        "median": 624.88,
-        "p75": 666.22,
+        "min": 427.14,
+        "p25": 509.47,
+        "median": 577.07,
+        "p75": 661.1,
         "max": 1090,
-        "n": 21
+        "n": 20
       },
       "chains": {
         "bim": {
-          "min": 598.57,
-          "p25": 598.57,
-          "median": 598.57,
-          "p75": 598.57,
+          "min": 427.14,
+          "p25": 436.04,
+          "median": 444,
+          "p75": 486.39,
           "max": 598.57,
-          "n": 1,
+          "n": 4,
           "example": {
-            "title": "Teksüt Kaşar Peyniri 700 Gr",
+            "title": "Pınar Tam Yağlı Taze Kaşar Peyniri 700 Gr",
             "store": "Milli Irade  Izmit  Kocaeli",
-            "packPrice": 419
+            "packPrice": 299
           }
         },
         "hakmar": {
           "min": 485,
-          "p25": 514.29,
-          "median": 522.5,
-          "p75": 641.43,
+          "p25": 513.13,
+          "median": 581.96,
+          "p75": 642.95,
           "max": 647.5,
-          "n": 5,
+          "n": 4,
           "example": {
             "title": "Haktat Kaşar Peyniri 1 Kg",
             "store": "Karabaş  Izmit",
@@ -1093,11 +1106,11 @@
         },
         "carrefour": {
           "min": 659.8,
-          "p25": 664.62,
-          "median": 677.99,
-          "p75": 711.04,
-          "max": 774.92,
-          "n": 4,
+          "p25": 667.29,
+          "median": 674.78,
+          "p75": 682.26,
+          "max": 689.75,
+          "n": 2,
           "example": {
             "title": "Carrefour Kaşar Peyniri 500 Gr",
             "store": "Izmıt Ovacık Süper",
@@ -1131,30 +1144,30 @@
           }
         },
         "tarim_kredi": {
-          "min": 509,
-          "p25": 510.5,
-          "median": 512,
-          "p75": 513.5,
+          "min": 515,
+          "p25": 515,
+          "median": 515,
+          "p75": 515,
           "max": 515,
-          "n": 2,
+          "n": 1,
           "example": {
-            "title": "Tarsüt Kaşar Peyniri 1 Kg",
-            "store": "Kocaeli Izmit Kadıköy",
-            "packPrice": 509
+            "title": "Onur Kaşar Peyniri 600 Gr",
+            "store": "Kocaeli Izmit Fatih",
+            "packPrice": 309
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "butter": {
       "unit": "kg",
       "all": {
-        "min": 469,
-        "p25": 709.65,
-        "median": 924.75,
-        "p75": 1217.31,
-        "max": 1428.29,
-        "n": 28
+        "min": 478,
+        "p25": 720,
+        "median": 949.5,
+        "p75": 1225,
+        "max": 1497.5,
+        "n": 29
       },
       "chains": {
         "hakmar": {
@@ -1198,11 +1211,11 @@
         },
         "migros": {
           "min": 850,
-          "p25": 1024.69,
+          "p25": 974.56,
           "median": 1160.63,
-          "p75": 1279.05,
-          "max": 1428.29,
-          "n": 12,
+          "p75": 1279.15,
+          "max": 1497.5,
+          "n": 14,
           "example": {
             "title": "Güneşoğlu Tereyağı 500 Gr",
             "store": "Izmit Merkez M Migros",
@@ -1236,20 +1249,20 @@
           }
         },
         "a101": {
-          "min": 469,
-          "p25": 649.5,
-          "median": 830,
-          "p75": 865,
+          "min": 830,
+          "p25": 847.5,
+          "median": 865,
+          "p75": 882.5,
           "max": 900,
-          "n": 3,
+          "n": 2,
           "example": {
-            "title": "Milkten Tereyağı 1 Kg",
-            "store": "Tertip Sokak Izmit Kocaeli",
-            "packPrice": 469
+            "title": "Kaanlar Tereyağı 500 Gr",
+            "store": "Halit Molla Sokak Izmit Kocaeli",
+            "packPrice": 415
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "eggs": {
       "unit": "pcs",
@@ -1288,19 +1301,6 @@
             "packPrice": 109
           }
         },
-        "tarim_kredi": {
-          "min": 4.83,
-          "p25": 5.67,
-          "median": 6.3,
-          "p75": 7.27,
-          "max": 9.47,
-          "n": 5,
-          "example": {
-            "title": "Abalıoğlu M Boy Yumurta 30 Adet",
-            "store": "Kocaeli Izmit Kadıköy",
-            "packPrice": 145
-          }
-        },
         "hakmar": {
           "min": 10.33,
           "p25": 10.33,
@@ -1312,6 +1312,19 @@
             "title": "Kandırabirlik Yumurta Gezen Tavuk 53-62 Gr 15 Adet",
             "store": "Karabaş  Izmit",
             "packPrice": 155
+          }
+        },
+        "tarim_kredi": {
+          "min": 4.83,
+          "p25": 5.67,
+          "median": 6.3,
+          "p75": 7.27,
+          "max": 9.47,
+          "n": 5,
+          "example": {
+            "title": "Abalıoğlu M Boy Yumurta 30 Adet",
+            "store": "Kocaeli Izmit Kadıköy",
+            "packPrice": 145
           }
         },
         "migros": {
@@ -1328,17 +1341,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "chicken": {
       "unit": "kg",
       "all": {
         "min": 79,
-        "p25": 118.38,
-        "median": 129.5,
-        "p75": 142.45,
+        "p25": 119.95,
+        "median": 134.95,
+        "p75": 149.95,
         "max": 349,
-        "n": 16
+        "n": 17
       },
       "chains": {
         "bim": {
@@ -1381,16 +1394,16 @@
           }
         },
         "migros": {
-          "min": 89.95,
-          "p25": 104.95,
-          "median": 119.95,
-          "p75": 134.95,
-          "max": 149.95,
-          "n": 3,
+          "min": 119.95,
+          "p25": 131.2,
+          "median": 142.45,
+          "p75": 169.95,
+          "max": 229.95,
+          "n": 4,
           "example": {
-            "title": "Uzman Kasap Poşetli Bütün Piliç 1 Kg",
-            "store": "41 Burda Avm Kocaeli Mmm",
-            "packPrice": 89.95
+            "title": "Banvit Fırınlık İri Piliç 1 Kg",
+            "store": "Dolphin Avm Izmit M Migros",
+            "packPrice": 119.95
           }
         },
         "tarim_kredi": {
@@ -1420,17 +1433,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "beef_mince": {
       "unit": "kg",
       "all": {
         "min": 587.5,
-        "p25": 643.25,
-        "median": 678.75,
-        "p75": 833.75,
+        "p25": 645,
+        "median": 697.5,
+        "p75": 851.25,
         "max": 1039.88,
-        "n": 16
+        "n": 18
       },
       "chains": {
         "a101": {
@@ -1442,21 +1455,21 @@
           "n": 2,
           "example": {
             "title": "Kombinet Dana Kıyma 400 Gr",
-            "store": "Gülvatan Izmit Kocaeli",
+            "store": "Halit Molla Sokak Izmit Kocaeli",
             "packPrice": 239
           }
         },
         "migros": {
-          "min": 825,
-          "p25": 878.72,
-          "median": 932.44,
-          "p75": 986.16,
+          "min": 697.5,
+          "p25": 774.38,
+          "median": 869.94,
+          "p75": 964.88,
           "max": 1039.88,
-          "n": 2,
+          "n": 4,
           "example": {
             "title": "Uzman Kasap Dana Kıyma 400 Gr",
             "store": "Dolphin Avm Izmit M Migros",
-            "packPrice": 330
+            "packPrice": 279
           }
         },
         "sok": {
@@ -1485,19 +1498,6 @@
             "packPrice": 235
           }
         },
-        "bim": {
-          "min": 638,
-          "p25": 643.25,
-          "median": 647,
-          "p75": 661.13,
-          "max": 697.5,
-          "n": 4,
-          "example": {
-            "title": "Bonfilet Dondurulmuş Dana Kuzu Kıyma 500 Gr",
-            "store": "Milli Irade  Izmit  Kocaeli",
-            "packPrice": 319
-          }
-        },
         "hakmar": {
           "min": 860,
           "p25": 860,
@@ -1510,19 +1510,32 @@
             "store": "Karabaş  Izmit",
             "packPrice": 430
           }
+        },
+        "bim": {
+          "min": 638,
+          "p25": 643.25,
+          "median": 647,
+          "p75": 661.13,
+          "max": 697.5,
+          "n": 4,
+          "example": {
+            "title": "Bonfilet Dondurulmuş Dana Kuzu Kıyma 500 Gr",
+            "store": "Milli Irade  Izmit  Kocaeli",
+            "packPrice": 319
+          }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "sunflower_oil": {
       "unit": "l",
       "all": {
         "min": 85.8,
-        "p25": 103.14,
-        "median": 119.99,
-        "p75": 147.46,
-        "max": 253.27,
-        "n": 31
+        "p25": 102.24,
+        "median": 118.35,
+        "p75": 138,
+        "max": 209.95,
+        "n": 30
       },
       "chains": {
         "hakmar": {
@@ -1540,11 +1553,11 @@
         },
         "carrefour": {
           "min": 117.97,
-          "p25": 119.68,
-          "median": 139.96,
-          "p75": 151.22,
-          "max": 253.27,
-          "n": 8,
+          "p25": 119.37,
+          "median": 134.98,
+          "p75": 147.46,
+          "max": 154.95,
+          "n": 7,
           "example": {
             "title": "Carrefour Ayçiçek Yağı 2 Lt",
             "store": "Izmıt Ovacık Süper",
@@ -1579,11 +1592,11 @@
         },
         "migros": {
           "min": 101.99,
-          "p25": 118.48,
-          "median": 147.48,
-          "p75": 201.21,
-          "max": 253.27,
-          "n": 6,
+          "p25": 117.97,
+          "median": 119.99,
+          "p75": 174.98,
+          "max": 209.95,
+          "n": 5,
           "example": {
             "title": "Abalı Ayçiçek Yağı 5 Lt",
             "store": "41 Burda Avm Kocaeli Mmm",
@@ -1604,27 +1617,27 @@
           }
         },
         "tarim_kredi": {
-          "min": 116.5,
-          "p25": 118.38,
-          "median": 120.25,
-          "p75": 122.13,
+          "min": 89.8,
+          "p25": 103.15,
+          "median": 116.5,
+          "p75": 120.25,
           "max": 124,
-          "n": 2,
+          "n": 3,
           "example": {
-            "title": "Tarım Kredi Anadolu Ayçiçek Yağı 2 Lt",
+            "title": "TMO Ayçiçek Yağı Dar Ağızlı Pet 5 Lt",
             "store": "Kocaeli Izmit Kadıköy",
-            "packPrice": 233
+            "packPrice": 449
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "olive_oil": {
       "unit": "l",
       "all": {
         "min": 179.8,
         "p25": 234.61,
-        "median": 310,
+        "median": 304.75,
         "p75": 363.7,
         "max": 639.95,
         "n": 30
@@ -1670,16 +1683,16 @@
           }
         },
         "a101": {
-          "min": 255,
-          "p25": 277.25,
-          "median": 299.5,
-          "p75": 304.75,
-          "max": 310,
+          "min": 239.5,
+          "p25": 254.25,
+          "median": 269,
+          "p75": 284.25,
+          "max": 299.5,
           "n": 3,
           "example": {
             "title": "Zeo Riviera Zeytinyağı 2 Lt",
             "store": "Halit Molla Sokak Izmit Kocaeli",
-            "packPrice": 510
+            "packPrice": 479
           }
         },
         "sok": {
@@ -1709,25 +1722,25 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "sugar": {
       "unit": "kg",
       "all": {
         "min": 45,
         "p25": 49.35,
-        "median": 53.25,
-        "p75": 57.5,
+        "median": 54.97,
+        "p75": 57.62,
         "max": 65,
         "n": 28
       },
       "chains": {
         "bim": {
           "min": 45,
-          "p25": 45,
+          "p25": 47.8,
           "median": 48,
-          "p75": 50,
-          "max": 52.5,
+          "p75": 52.5,
+          "max": 60,
           "n": 5,
           "example": {
             "title": "Türkşeker Kristal Toz Şeker 5 Kg",
@@ -1737,8 +1750,8 @@
         },
         "a101": {
           "min": 47.8,
-          "p25": 50.88,
-          "median": 54.7,
+          "p25": 53.88,
+          "median": 56.7,
           "p75": 59.38,
           "max": 65,
           "n": 4,
@@ -1801,17 +1814,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "salt": {
       "unit": "kg",
       "all": {
         "min": 42.63,
-        "p25": 125,
-        "median": 171.85,
-        "p75": 227.09,
+        "p25": 91.82,
+        "median": 159.9,
+        "p75": 226.05,
         "max": 338.25,
-        "n": 14
+        "n": 15
       },
       "chains": {
         "migros": {
@@ -1865,9 +1878,22 @@
             "store": "Izmıt Armada Kent Mını",
             "packPrice": 202.95
           }
+        },
+        "hakmar": {
+          "min": 51.67,
+          "p25": 51.67,
+          "median": 51.67,
+          "p75": 51.67,
+          "max": 51.67,
+          "n": 1,
+          "example": {
+            "title": "Billur Tuz 1.5 Kg",
+            "store": "Karabaş  Izmit",
+            "packPrice": 77.5
+          }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "tea": {
       "unit": "kg",
@@ -1933,26 +1959,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "tomato_paste": {
       "unit": "kg",
       "all": {
         "min": 59.64,
-        "p25": 83.43,
-        "median": 107.45,
+        "p25": 88.8,
+        "median": 108.81,
         "p75": 145.42,
         "max": 267.77,
-        "n": 38
+        "n": 40
       },
       "chains": {
         "migros": {
           "min": 83.07,
-          "p25": 111.78,
-          "median": 141.18,
-          "p75": 170.7,
+          "p25": 111.74,
+          "median": 131.7,
+          "p75": 169.53,
           "max": 267.77,
-          "n": 14,
+          "n": 16,
           "example": {
             "title": "Migros Domates Salçası 830 Gr",
             "store": "Dolphin Avm Izmit M Migros",
@@ -1961,11 +1987,11 @@
         },
         "carrefour": {
           "min": 83.07,
-          "p25": 100.05,
-          "median": 145.42,
-          "p75": 170.69,
+          "p25": 88.8,
+          "median": 127.6,
+          "p75": 158.87,
           "max": 267.77,
-          "n": 7,
+          "n": 8,
           "example": {
             "title": "Carrefour Domates Salçası Teneke 830 Gr",
             "store": "Izmıt Ovacık Süper",
@@ -1987,10 +2013,10 @@
         },
         "bim": {
           "min": 59.64,
-          "p25": 75.78,
-          "median": 83.23,
-          "p75": 90.34,
-          "max": 92.86,
+          "p25": 83.18,
+          "median": 88,
+          "p75": 92.81,
+          "max": 96.67,
           "n": 6,
           "example": {
             "title": "Sultan Gold Domates Salçası 830 Gr",
@@ -1999,25 +2025,25 @@
           }
         },
         "sok": {
-          "min": 76.51,
-          "p25": 78.92,
-          "median": 81.33,
-          "p75": 82.78,
+          "min": 84.22,
+          "p25": 84.22,
+          "median": 84.22,
+          "p75": 84.22,
           "max": 84.22,
-          "n": 3,
+          "n": 1,
           "example": {
-            "title": "Bizim Vatan Domates Salçası 4.3 Kg",
+            "title": "Tat Domates Salçası 830 Gr",
             "store": "Izmit Güvercin Sokak",
-            "packPrice": 329
+            "packPrice": 69.9
           }
         },
         "hakmar": {
           "min": 81.33,
-          "p25": 94.58,
-          "median": 107.83,
-          "p75": 116.07,
+          "p25": 97.14,
+          "median": 105.12,
+          "p75": 111.95,
           "max": 124.31,
-          "n": 3,
+          "n": 4,
           "example": {
             "title": "Yurda Domates Salçası 830 Gr",
             "store": "Karabaş  Izmit",
@@ -2025,7 +2051,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "olives": {
       "unit": "kg",
@@ -2130,15 +2156,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "tomatoes": {
       "unit": "kg",
       "all": {
         "min": 79.9,
         "p25": 99,
-        "median": 99.95,
-        "p75": 122.45,
+        "median": 109.48,
+        "p75": 134.71,
         "max": 191.8,
         "n": 16
       },
@@ -2204,16 +2230,16 @@
           "n": 3,
           "example": {
             "title": "Domates 1 Kg",
-            "store": "Gülvatan Izmit Kocaeli",
+            "store": "Halit Molla Sokak Izmit Kocaeli",
             "packPrice": 99.5
           }
         },
         "hakmar": {
           "min": 99.95,
-          "p25": 99.95,
-          "median": 99.95,
-          "p75": 109.95,
-          "max": 119.95,
+          "p25": 114.95,
+          "median": 129.95,
+          "p75": 139.95,
+          "max": 149.95,
           "n": 3,
           "example": {
             "title": "Domates Pembe 1 Kg",
@@ -2235,7 +2261,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "potatoes": {
       "unit": "kg",
@@ -2314,7 +2340,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "onions": {
       "unit": "kg",
@@ -2380,7 +2406,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "cucumbers": {
       "unit": "kg",
@@ -2433,12 +2459,12 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "peppers": {
       "unit": "kg",
       "all": {
-        "min": 99.95,
+        "min": 89.95,
         "p25": 99.95,
         "median": 109,
         "p75": 119.95,
@@ -2446,6 +2472,19 @@
         "n": 5
       },
       "chains": {
+        "migros": {
+          "min": 89.95,
+          "p25": 89.95,
+          "median": 89.95,
+          "p75": 89.95,
+          "max": 89.95,
+          "n": 1,
+          "example": {
+            "title": "Sivri Biber 1 Kg",
+            "store": "41 Burda Avm Kocaeli Mmm",
+            "packPrice": 89.95
+          }
+        },
         "hakmar": {
           "min": 99.95,
           "p25": 99.95,
@@ -2456,19 +2495,6 @@
           "example": {
             "title": "Sivri Biber 1 Kg",
             "store": "Karabaş  Izmit",
-            "packPrice": 99.95
-          }
-        },
-        "migros": {
-          "min": 99.95,
-          "p25": 99.95,
-          "median": 99.95,
-          "p75": 99.95,
-          "max": 99.95,
-          "n": 1,
-          "example": {
-            "title": "Sivri Biber 1 Kg",
-            "store": "41 Burda Avm Kocaeli Mmm",
             "packPrice": 99.95
           }
         },
@@ -2512,15 +2538,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "apples": {
       "unit": "kg",
       "all": {
         "min": 35,
-        "p25": 59.73,
+        "p25": 57.45,
         "median": 59.95,
-        "p75": 69.9,
+        "p75": 69.25,
         "max": 79.95,
         "n": 23
       },
@@ -2551,6 +2577,19 @@
             "packPrice": 59.95
           }
         },
+        "sok": {
+          "min": 55.9,
+          "p25": 55.9,
+          "median": 55.9,
+          "p75": 59.9,
+          "max": 63.9,
+          "n": 3,
+          "example": {
+            "title": "Golden Elma 1 Kg",
+            "store": "Izmit Güvercin Sokak",
+            "packPrice": 55.9
+          }
+        },
         "tarim_kredi": {
           "min": 49,
           "p25": 54,
@@ -2577,21 +2616,8 @@
             "packPrice": 59.5
           }
         },
-        "sok": {
-          "min": 69.9,
-          "p25": 69.9,
-          "median": 69.9,
-          "p75": 74.9,
-          "max": 79.9,
-          "n": 3,
-          "example": {
-            "title": "Golden Elma 1 Kg",
-            "store": "Izmit Güvercin Sokak",
-            "packPrice": 69.9
-          }
-        },
         "carrefour": {
-          "min": 59.95,
+          "min": 54.95,
           "p25": 59.95,
           "median": 69.95,
           "p75": 69.95,
@@ -2600,7 +2626,7 @@
           "example": {
             "title": "Pink Lady Elma 1 Kg",
             "store": "Izmıt Ovacık Süper",
-            "packPrice": 59.95
+            "packPrice": 54.95
           }
         },
         "migros": {
@@ -2612,18 +2638,18 @@
           "n": 1,
           "example": {
             "title": "Starking Elma 1 Kg",
-            "store": "41 Burda Avm Kocaeli Mmm",
+            "store": "Dolphin Avm Izmit M Migros",
             "packPrice": 59.95
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "bananas": {
       "unit": "kg",
       "all": {
         "min": 79.9,
-        "p25": 99.95,
+        "p25": 87,
         "median": 109.5,
         "p75": 139.95,
         "max": 149.95,
@@ -2656,6 +2682,19 @@
             "packPrice": 87
           }
         },
+        "sok": {
+          "min": 87,
+          "p25": 87,
+          "median": 87,
+          "p75": 87,
+          "max": 87,
+          "n": 1,
+          "example": {
+            "title": "Yerli Muz 1 Kg",
+            "store": "Izmit Güvercin Sokak",
+            "packPrice": 87
+          }
+        },
         "migros": {
           "min": 99.95,
           "p25": 109.95,
@@ -2665,21 +2704,8 @@
           "n": 2,
           "example": {
             "title": "Yerli Muz 1 Kg",
-            "store": "Dolphin Avm Izmit M Migros",
+            "store": "Izmit Outlet Center Mmm Migros",
             "packPrice": 99.95
-          }
-        },
-        "sok": {
-          "min": 109,
-          "p25": 109,
-          "median": 109,
-          "p75": 109,
-          "max": 109,
-          "n": 1,
-          "example": {
-            "title": "Yerli Muz 1 Kg",
-            "store": "Izmit Güvercin Sokak",
-            "packPrice": 109
           }
         },
         "a101": {
@@ -2691,7 +2717,7 @@
           "n": 1,
           "example": {
             "title": "İthal Muz 1 Kg",
-            "store": "Gülvatan Izmit Kocaeli",
+            "store": "Halit Molla Sokak Izmit Kocaeli",
             "packPrice": 109.5
           }
         },
@@ -2722,17 +2748,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "oranges": {
       "unit": "kg",
       "all": {
         "min": 29,
-        "p25": 29.13,
-        "median": 29.73,
-        "p75": 39.34,
-        "max": 44.9,
-        "n": 10
+        "p25": 29.25,
+        "median": 29.95,
+        "p75": 37.9,
+        "max": 42.95,
+        "n": 11
       },
       "chains": {
         "bim": {
@@ -2774,30 +2800,30 @@
             "packPrice": 29.5
           }
         },
+        "sok": {
+          "min": 31.9,
+          "p25": 32.9,
+          "median": 33.9,
+          "p75": 34.9,
+          "max": 35.9,
+          "n": 2,
+          "example": {
+            "title": "Portakal Sıkmalık 1 Kg",
+            "store": "Izmit Güvercin Sokak",
+            "packPrice": 31.9
+          }
+        },
         "migros": {
-          "min": 37.5,
-          "p25": 37.5,
-          "median": 37.5,
-          "p75": 37.5,
-          "max": 37.5,
+          "min": 39.9,
+          "p25": 39.9,
+          "median": 39.9,
+          "p75": 39.9,
+          "max": 39.9,
           "n": 1,
           "example": {
             "title": "Portakal 1 Kg",
             "store": "41 Burda Avm Kocaeli Mmm",
-            "packPrice": 37.5
-          }
-        },
-        "sok": {
-          "min": 44.9,
-          "p25": 44.9,
-          "median": 44.9,
-          "p75": 44.9,
-          "max": 44.9,
-          "n": 1,
-          "example": {
-            "title": "Portakal 1 Kg",
-            "store": "Izmit Güvercin Sokak",
-            "packPrice": 44.9
+            "packPrice": 39.9
           }
         },
         "hakmar": {
@@ -2827,7 +2853,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "water": {
       "unit": "l",
@@ -2932,14 +2958,14 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "toilet_paper": {
       "unit": "pcs",
       "all": {
         "min": 6.62,
         "p25": 7.79,
-        "median": 11.59,
+        "median": 12.46,
         "p75": 18.75,
         "max": 23.75,
         "n": 28
@@ -2974,8 +3000,8 @@
         "carrefour": {
           "min": 7.5,
           "p25": 8.05,
-          "median": 9,
-          "p75": 16.38,
+          "median": 12.63,
+          "p75": 18.19,
           "max": 18.75,
           "n": 6,
           "example": {
@@ -3019,12 +3045,12 @@
           "n": 1,
           "example": {
             "title": "Mistral 2 Katlı Doğa Dostu Tuvalet Kağıdı 16 Adet",
-            "store": "Vilayet Izmit Kocaeli",
+            "store": "Halit Molla Sokak Izmit Kocaeli",
             "packPrice": 109
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "laundry": {
       "unit": "kg",
@@ -3116,32 +3142,19 @@
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "dish_soap": {
       "unit": "l",
       "all": {
         "min": 43.56,
         "p25": 83.33,
-        "median": 110.8,
-        "p75": 152.66,
-        "max": 235.31,
+        "median": 110.96,
+        "p75": 149.16,
+        "max": 230.69,
         "n": 32
       },
       "chains": {
-        "migros": {
-          "min": 68.29,
-          "p25": 89.27,
-          "median": 137.75,
-          "p75": 148.11,
-          "max": 230.69,
-          "n": 13,
-          "example": {
-            "title": "Peros Limon Sıvı Bulaşık Deterjanı 3.88 Lt",
-            "store": "Kent Konut Kocaeli Mm Migros",
-            "packPrice": 264.95
-          }
-        },
         "bim": {
           "min": 43.56,
           "p25": 65.83,
@@ -3153,6 +3166,19 @@
             "title": "Peros Limon Sıvı Bulaşık Deterjanı 3.88 Lt",
             "store": "Milli Irade  Izmit  Kocaeli",
             "packPrice": 169
+          }
+        },
+        "migros": {
+          "min": 68.29,
+          "p25": 93.6,
+          "median": 135.86,
+          "p75": 147.78,
+          "max": 230.69,
+          "n": 14,
+          "example": {
+            "title": "Peros Limon Sıvı Bulaşık Deterjanı 3.88 Lt",
+            "store": "Kent Konut Kocaeli Mm Migros",
+            "packPrice": 264.95
           }
         },
         "hakmar": {
@@ -3181,30 +3207,17 @@
             "packPrice": 62
           }
         },
-        "a101": {
-          "min": 115,
-          "p25": 143.56,
-          "median": 172.12,
-          "p75": 200.67,
-          "max": 229.23,
-          "n": 2,
-          "example": {
-            "title": "Bingo Limon Sıvı Bulaşık Deterjanı 2.6 Lt",
-            "store": "Halit Molla Sokak Izmit Kocaeli",
-            "packPrice": 299
-          }
-        },
         "carrefour": {
-          "min": 137.75,
-          "p25": 179.97,
-          "median": 222.19,
-          "p75": 228.75,
-          "max": 235.31,
+          "min": 115.31,
+          "p25": 126.53,
+          "median": 137.75,
+          "p75": 179.97,
+          "max": 222.19,
           "n": 3,
           "example": {
-            "title": "Pril Limon Kokulu Sıvı Bulaşık Deterjanı 653 Ml",
+            "title": "Fairy Sıvı Bulaşık Deterjanı Limon 650 Ml",
             "store": "Izmıt Ovacık Süper",
-            "packPrice": 89.95
+            "packPrice": 74.95
           }
         },
         "sok": {
@@ -3219,71 +3232,84 @@
             "store": "Izmit Güvercin Sokak",
             "packPrice": 59.9
           }
+        },
+        "a101": {
+          "min": 152.31,
+          "p25": 152.31,
+          "median": 152.31,
+          "p75": 152.31,
+          "max": 152.31,
+          "n": 1,
+          "example": {
+            "title": "Fairy Sıvı Bulaşık Deterjanı Limon 650 Ml",
+            "store": "Halit Molla Sokak Izmit Kocaeli",
+            "packPrice": 99
+          }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "shampoo": {
       "unit": "l",
       "all": {
         "min": 158,
-        "p25": 255.44,
-        "median": 398.88,
-        "p75": 547.5,
-        "max": 1111,
-        "n": 28
+        "p25": 251.25,
+        "median": 386.63,
+        "p75": 487.78,
+        "max": 754.55,
+        "n": 30
       },
       "chains": {
-        "migros": {
-          "min": 199.92,
-          "p25": 309.9,
-          "median": 446.94,
-          "p75": 499.87,
-          "max": 1111,
-          "n": 7,
-          "example": {
-            "title": "Migros 2si1 Arada Şampuan 600 Ml",
-            "store": "Dolphin Avm Izmit M Migros",
-            "packPrice": 119.95
-          }
-        },
-        "a101": {
-          "min": 276.67,
-          "p25": 398,
-          "median": 547.5,
-          "p75": 580.56,
-          "max": 647.5,
+        "bim": {
+          "min": 158,
+          "p25": 199,
+          "median": 375.76,
+          "p75": 397.5,
+          "max": 511.43,
           "n": 5,
           "example": {
-            "title": "Bioblas Keratin & Hyaluron Şampuan 900 Ml",
-            "store": "Halit Molla Sokak Izmit Kocaeli",
-            "packPrice": 249
+            "title": "A Plus Şampuan 500 Ml",
+            "store": "Milli Irade  Izmit  Kocaeli",
+            "packPrice": 79
           }
         },
         "hakmar": {
           "min": 207.29,
-          "p25": 230.32,
-          "median": 317.75,
-          "p75": 411.01,
-          "max": 451.52,
-          "n": 4,
+          "p25": 271.63,
+          "median": 385,
+          "p75": 438.02,
+          "max": 511.43,
+          "n": 6,
           "example": {
             "title": "İpek Şampuan 480 Ml",
             "store": "Karabaş  Izmit",
             "packPrice": 99.5
           }
         },
-        "bim": {
-          "min": 158,
-          "p25": 214.29,
-          "median": 398,
-          "p75": 547.5,
-          "max": 754.55,
+        "migros": {
+          "min": 219.9,
+          "p25": 411.66,
+          "median": 473.41,
+          "p75": 624.87,
+          "max": 687.38,
+          "n": 6,
+          "example": {
+            "title": "Restorex Şampuan 500 Ml",
+            "store": "41 Burda Avm Kocaeli Mmm",
+            "packPrice": 109.95
+          }
+        },
+        "a101": {
+          "min": 199,
+          "p25": 276.67,
+          "median": 330,
+          "p75": 373.75,
+          "max": 580.56,
           "n": 5,
           "example": {
-            "title": "A Plus Şampuan 500 Ml",
-            "store": "Milli Irade  Izmit  Kocaeli",
-            "packPrice": 79
+            "title": "Blendax Yasemin Şampuan 500 Ml",
+            "store": "Halit Molla Sokak Izmit Kocaeli",
+            "packPrice": 99.5
           }
         },
         "tarim_kredi": {
@@ -3300,26 +3326,26 @@
           }
         },
         "sok": {
-          "min": 398,
-          "p25": 522.75,
-          "median": 647.5,
-          "p75": 701.03,
+          "min": 247.92,
+          "p25": 360.48,
+          "median": 522.75,
+          "p75": 674.26,
           "max": 754.55,
-          "n": 3,
+          "n": 4,
           "example": {
-            "title": "Blendax Yasemin Özlü Şampuan 500 Ml",
+            "title": "İpek Yağ Hazinesi Şampuan 480 Ml",
             "store": "Izmit Güvercin Sokak",
-            "packPrice": 199
+            "packPrice": 119
           }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     },
     "diapers": {
       "unit": "pcs",
       "all": {
         "min": 3.08,
-        "p25": 4.38,
+        "p25": 4.37,
         "median": 5.35,
         "p75": 6.21,
         "max": 8.42,
@@ -3342,9 +3368,9 @@
         "tarim_kredi": {
           "min": 3.08,
           "p25": 3.39,
-          "median": 4.16,
-          "p75": 4.65,
-          "max": 5.51,
+          "median": 4.12,
+          "p75": 4.35,
+          "max": 4.74,
           "n": 6,
           "example": {
             "title": "Baby Turco Doğadan Ultra Maxi Bebek Bezi 104 Adet",
@@ -3366,20 +3392,33 @@
           }
         },
         "hakmar": {
-          "min": 5.19,
-          "p25": 5.71,
-          "median": 6.22,
-          "p75": 6.71,
+          "min": 6.22,
+          "p25": 6.46,
+          "median": 6.71,
+          "p75": 6.95,
           "max": 7.19,
-          "n": 3,
+          "n": 2,
           "example": {
-            "title": "Confy Premium Bebek Bezi Maxi 4 No 48 Adet",
+            "title": "Confy Premium Bebek Bezi Junior 5 No 40 Adet",
             "store": "Karabaş  Izmit",
             "packPrice": 249
           }
+        },
+        "a101": {
+          "min": 6.15,
+          "p25": 6.15,
+          "median": 6.15,
+          "p75": 6.15,
+          "max": 6.15,
+          "n": 1,
+          "example": {
+            "title": "Sleepy Natural Double Soft Ultra Junior Bebek Bezi 78 Adet",
+            "store": "Tertip Sokak Izmit Kocaeli",
+            "packPrice": 480
+          }
         }
       },
-      "fetched_at": "2026-12-25T09:24:57.062Z"
+      "fetched_at": "2026-12-26T08:41:39.832Z"
     }
   }
 }
