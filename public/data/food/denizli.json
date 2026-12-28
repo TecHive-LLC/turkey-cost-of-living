@@ -5,7 +5,7 @@
   },
   "city": "denizli",
   "label": "Denizli (1 × 6 km)",
-  "fetched_at": "2026-12-27T08:58:49.501Z",
+  "fetched_at": "2026-12-28T10:05:49.666Z",
   "stores": {
     "a101": 10,
     "sok": 10,
@@ -18,60 +18,73 @@
     "bread": {
       "unit": "kg",
       "all": {
-        "min": 87.5,
-        "p25": 210.31,
-        "median": 244.44,
-        "p75": 265.21,
+        "min": 85,
+        "p25": 111.25,
+        "median": 188.33,
+        "p75": 247.1,
         "max": 299.29,
-        "n": 15
+        "n": 19
       },
       "chains": {
         "migros": {
           "min": 111.25,
-          "p25": 210.26,
-          "median": 210.35,
-          "p75": 249.75,
+          "p25": 204.78,
+          "median": 223.95,
+          "p75": 253.07,
           "max": 299.29,
-          "n": 9,
+          "n": 8,
           "example": {
             "title": "Ekmek Dünyası Favori Kepekli Ekmek 400 Gr",
             "store": "5m Horizon Garden Avm Denizli",
             "packPrice": 44.5
           }
         },
-        "a101": {
+        "sok": {
           "min": 87.5,
-          "p25": 126.74,
-          "median": 165.97,
-          "p75": 205.21,
-          "max": 244.44,
-          "n": 2,
+          "p25": 95,
+          "median": 111.25,
+          "p75": 148.38,
+          "max": 150,
+          "n": 5,
           "example": {
             "title": "Ekmek 1 Adet",
-            "store": "Milli Eğitim Merkezefendi Denizli",
+            "store": "Denizli 15 Mayıs Ds",
             "packPrice": 17.5
           }
         },
+        "a101": {
+          "min": 85,
+          "p25": 86.25,
+          "median": 87.5,
+          "p75": 165.97,
+          "max": 244.44,
+          "n": 3,
+          "example": {
+            "title": "Nimet Yöresel Ekmek 500 Gr",
+            "store": "Kayalık Pamukkale Denizli",
+            "packPrice": 42.5
+          }
+        },
         "tarim_kredi": {
-          "min": 260.42,
-          "p25": 262.82,
-          "median": 265.21,
-          "p75": 267.61,
-          "max": 270,
+          "min": 150,
+          "p25": 177.61,
+          "median": 205.21,
+          "p75": 232.82,
+          "max": 260.42,
           "n": 2,
           "example": {
-            "title": "Untad Otantik Çavdarlı Ekmek 480 Gr",
-            "store": "Denizli Istiklal Market",
-            "packPrice": 125
+            "title": "Bagetta Çavdar Unlu Ekmek 1 Adet",
+            "store": "Denizli Merkezefendi Yeşilköy",
+            "packPrice": 45
           }
         },
         "carrefour": {
           "min": 260.42,
-          "p25": 262.82,
-          "median": 265.21,
-          "p75": 267.61,
-          "max": 270,
-          "n": 2,
+          "p25": 260.42,
+          "median": 260.42,
+          "p75": 260.42,
+          "max": 260.42,
+          "n": 1,
           "example": {
             "title": "Untad Otantik Çavdarlı Ekmek 480 Gr",
             "store": "Denızlı Evora Süper",
@@ -79,15 +92,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "rice": {
       "unit": "kg",
       "all": {
         "min": 73.8,
-        "p25": 91.86,
+        "p25": 97.11,
         "median": 152.46,
-        "p75": 176.21,
+        "p75": 174.8,
         "max": 219.95,
         "n": 32
       },
@@ -120,24 +133,37 @@
         },
         "migros": {
           "min": 99.95,
-          "p25": 155.58,
-          "median": 164.95,
-          "p75": 183.73,
+          "p25": 152.46,
+          "median": 159.98,
+          "p75": 177.46,
           "max": 219.95,
-          "n": 14,
+          "n": 15,
           "example": {
             "title": "Anadolu Lezzetleri İpsala Baldo Pirinç 1 Kg",
             "store": "Denizli Mm Migros",
             "packPrice": 99.95
           }
         },
+        "sok": {
+          "min": 81,
+          "p25": 81,
+          "median": 81,
+          "p75": 81,
+          "max": 81,
+          "n": 1,
+          "example": {
+            "title": "Anadolu Mutfağı Baldo Pirinç 1 Kg",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 81
+          }
+        },
         "tarim_kredi": {
           "min": 87.8,
-          "p25": 90.15,
-          "median": 92.5,
-          "p75": 110.7,
-          "max": 128.9,
-          "n": 3,
+          "p25": 99.48,
+          "median": 111.15,
+          "p75": 122.83,
+          "max": 134.5,
+          "n": 2,
           "example": {
             "title": "Tarım Kredi Anadolu Baldo Pirinç 5 Kg",
             "store": "Denizli Pamukkale",
@@ -145,30 +171,30 @@
           }
         },
         "bim": {
-          "min": 73.8,
-          "p25": 77.1,
-          "median": 80.4,
-          "p75": 83.7,
+          "min": 87,
+          "p25": 87,
+          "median": 87,
+          "p75": 87,
           "max": 87,
-          "n": 2,
+          "n": 1,
           "example": {
-            "title": "Efsane Baldo Pirinç 5 Kg",
+            "title": "Efsane Baldo Pirinç 1 Kg",
             "store": "15 Mayıs Mahpamukkaledenizli",
-            "packPrice": 369
+            "packPrice": 87
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "bulgur": {
       "unit": "kg",
       "all": {
         "min": 31.8,
-        "p25": 41.04,
-        "median": 52.49,
-        "p75": 74.86,
+        "p25": 39.95,
+        "median": 49.97,
+        "p75": 75,
         "max": 94.95,
-        "n": 32
+        "n": 33
       },
       "chains": {
         "bim": {
@@ -187,14 +213,27 @@
         "a101": {
           "min": 31.8,
           "p25": 39.5,
-          "median": 44.45,
-          "p75": 53.13,
+          "median": 41.4,
+          "p75": 47.5,
           "max": 69.95,
-          "n": 10,
+          "n": 9,
           "example": {
             "title": "Torku Pilavlık Bulgur 2.5 Kg",
             "store": "Çınar Pamukkale Denizli",
             "packPrice": 79.5
+          }
+        },
+        "sok": {
+          "min": 38,
+          "p25": 39.45,
+          "median": 40.9,
+          "p75": 57.95,
+          "max": 75,
+          "n": 3,
+          "example": {
+            "title": "Anadolu Mutfağı Pilavlık Bulgur 1 Kg",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 38
           }
         },
         "migros": {
@@ -224,39 +263,39 @@
           }
         },
         "tarim_kredi": {
-          "min": 43.96,
-          "p25": 44.48,
-          "median": 45,
-          "p75": 47.45,
+          "min": 45,
+          "p25": 46.23,
+          "median": 47.45,
+          "p75": 48.68,
           "max": 49.9,
-          "n": 3,
+          "n": 2,
           "example": {
-            "title": "Tarım Kredi Pilavlık Bulgur 2.5 Kg",
+            "title": "Tarım Kredi Pilavlık Bulgur 5 Kg",
             "store": "Denizli Pamukkale",
-            "packPrice": 109.9
+            "packPrice": 225
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "pasta": {
       "unit": "kg",
       "all": {
         "min": 36,
-        "p25": 45.75,
-        "median": 61.75,
-        "p75": 83.9,
-        "max": 145.9,
-        "n": 34
+        "p25": 44,
+        "median": 73.9,
+        "p75": 86.45,
+        "max": 218,
+        "n": 31
       },
       "chains": {
         "migros": {
           "min": 36,
-          "p25": 80.72,
-          "median": 94.9,
-          "p75": 109.54,
-          "max": 111.9,
-          "n": 8,
+          "p25": 78.9,
+          "median": 83.9,
+          "p75": 109.42,
+          "max": 159.9,
+          "n": 11,
           "example": {
             "title": "Migros Spagetti Makarna 500 Gr",
             "store": "5m Horizon Garden Avm Denizli",
@@ -266,26 +305,39 @@
         "bim": {
           "min": 37,
           "p25": 39.5,
-          "median": 49.5,
-          "p75": 59.5,
-          "max": 59.5,
+          "median": 49,
+          "p75": 49.5,
+          "max": 218,
           "n": 9,
           "example": {
-            "title": "Cardella Mantı Makarna 500 Gr",
+            "title": "Cardella Bukle Makarna 500 Gr",
             "store": "15 Mayıs Mahpamukkaledenizli",
             "packPrice": 18.5
           }
         },
         "a101": {
           "min": 39.5,
-          "p25": 40.38,
-          "median": 50,
-          "p75": 67.75,
+          "p25": 39.5,
+          "median": 45.75,
+          "p75": 59.25,
           "max": 81,
-          "n": 10,
+          "n": 4,
           "example": {
             "title": "Bendo Arpa Şehriye Makarna 500 Gr",
             "store": "Gürcan  Pamukkale De",
+            "packPrice": 19.75
+          }
+        },
+        "sok": {
+          "min": 39.5,
+          "p25": 39.5,
+          "median": 39.5,
+          "p75": 39.5,
+          "max": 39.5,
+          "n": 1,
+          "example": {
+            "title": "Piyale Burgu Makarna 500 Gr",
+            "store": "Denizli Horoz Meydanı",
             "packPrice": 19.75
           }
         },
@@ -304,29 +356,29 @@
         },
         "carrefour": {
           "min": 73.9,
-          "p25": 83.9,
+          "p25": 73.9,
           "median": 83.9,
           "p75": 83.9,
           "max": 145.9,
-          "n": 6,
+          "n": 5,
           "example": {
-            "title": "Mutlu Yüksük Makarna 500 Gr",
+            "title": "Mutlu Mantı Makarna 500 Gr",
             "store": "Denızlı Acıpayam Blv Süper",
             "packPrice": 36.95
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "flour": {
       "unit": "kg",
       "all": {
         "min": 21,
         "p25": 29.8,
-        "median": 34,
-        "p75": 43.66,
+        "median": 33.75,
+        "p75": 39.7,
         "max": 92.95,
-        "n": 20
+        "n": 19
       },
       "chains": {
         "bim": {
@@ -370,11 +422,11 @@
         },
         "migros": {
           "min": 67.95,
-          "p25": 80.45,
-          "median": 92.95,
-          "p75": 92.95,
+          "p25": 74.2,
+          "median": 80.45,
+          "p75": 86.7,
           "max": 92.95,
-          "n": 3,
+          "n": 2,
           "example": {
             "title": "Söke Buğday Unu 1 Kg",
             "store": "5m Horizon Garden Avm Denizli",
@@ -382,16 +434,16 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "lentils": {
       "unit": "kg",
       "all": {
         "min": 43.6,
-        "p25": 78.08,
-        "median": 93.98,
-        "p75": 134.24,
-        "max": 269.95,
+        "p25": 70.03,
+        "median": 89.95,
+        "p75": 119.7,
+        "max": 235.95,
         "n": 26
       },
       "chains": {
@@ -408,19 +460,6 @@
             "packPrice": 109
           }
         },
-        "migros": {
-          "min": 74.95,
-          "p25": 89.95,
-          "median": 135.45,
-          "p75": 199.95,
-          "max": 269.95,
-          "n": 10,
-          "example": {
-            "title": "Yayla Kırmızı Mercimek 1 Kg",
-            "store": "5m Horizon Garden Avm Denizli",
-            "packPrice": 74.95
-          }
-        },
         "a101": {
           "min": 69.5,
           "p25": 84.5,
@@ -432,6 +471,19 @@
             "title": "Tat Kırmızı Mercimek 1 Kg",
             "store": "Gürcan  Pamukkale De",
             "packPrice": 69.5
+          }
+        },
+        "migros": {
+          "min": 74.95,
+          "p25": 89.95,
+          "median": 118.95,
+          "p75": 169.95,
+          "max": 235.95,
+          "n": 9,
+          "example": {
+            "title": "Yayla Kırmızı Mercimek 1 Kg",
+            "store": "5m Horizon Garden Avm Denizli",
+            "packPrice": 74.95
           }
         },
         "tarim_kredi": {
@@ -449,29 +501,42 @@
         },
         "carrefour": {
           "min": 49.95,
-          "p25": 63.7,
-          "median": 94.98,
-          "p75": 114.96,
+          "p25": 54.95,
+          "median": 89.95,
+          "p75": 119.95,
           "max": 222.95,
-          "n": 6,
+          "n": 5,
           "example": {
             "title": "Carrefour Kırmızı Mercimek 1 Kg",
             "store": "Denızlı Servergazı Süper",
             "packPrice": 49.95
           }
+        },
+        "sok": {
+          "min": 47.8,
+          "p25": 48.22,
+          "median": 48.65,
+          "p75": 49.08,
+          "max": 49.5,
+          "n": 2,
+          "example": {
+            "title": "Anadolu Mutfağı Kırmızı Mercimek 5 Kg",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 239
+          }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "chickpeas": {
       "unit": "kg",
       "all": {
         "min": 52.75,
-        "p25": 82,
-        "median": 124.95,
-        "p75": 155.95,
-        "max": 328.94,
-        "n": 20
+        "p25": 65.13,
+        "median": 99,
+        "p75": 147.2,
+        "max": 200.95,
+        "n": 18
       },
       "chains": {
         "bim": {
@@ -485,6 +550,19 @@
             "title": "Saban Nohut 1 Kg",
             "store": "15 Mayıs Mahpamukkaledenizli",
             "packPrice": 52.75
+          }
+        },
+        "sok": {
+          "min": 52.9,
+          "p25": 52.9,
+          "median": 52.9,
+          "p75": 52.9,
+          "max": 52.9,
+          "n": 1,
+          "example": {
+            "title": "Anadolu Mutfağı Nohut 1 Kg",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 52.9
           }
         },
         "a101": {
@@ -502,11 +580,11 @@
         },
         "migros": {
           "min": 124.95,
-          "p25": 140.2,
-          "median": 163.95,
-          "p75": 196.45,
-          "max": 328.94,
-          "n": 8,
+          "p25": 147.95,
+          "median": 179.95,
+          "p75": 194.95,
+          "max": 200.95,
+          "n": 5,
           "example": {
             "title": "Duru Yerli Koçbaşı Nohut 1 Kg",
             "store": "5m Horizon Garden Avm Denizli",
@@ -535,31 +613,31 @@
           "n": 3,
           "example": {
             "title": "Duru Yerli Koçbaşı Nohut 1 Kg",
-            "store": "Denızlı Servergazı Süper",
+            "store": "Denızlı Acıpayam Blv Süper",
             "packPrice": 124.95
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "beans": {
       "unit": "kg",
       "all": {
-        "min": 80,
-        "p25": 160.86,
-        "median": 243.98,
-        "p75": 310.4,
-        "max": 679.8,
-        "n": 28
+        "min": 79,
+        "p25": 102.36,
+        "median": 204.31,
+        "p75": 258.75,
+        "max": 619.8,
+        "n": 26
       },
       "chains": {
         "migros": {
           "min": 89.95,
-          "p25": 184.2,
-          "median": 250.95,
-          "p75": 451.11,
-          "max": 679.8,
-          "n": 14,
+          "p25": 188.45,
+          "median": 249.95,
+          "p75": 420.67,
+          "max": 591.8,
+          "n": 11,
           "example": {
             "title": "Migros Dermason Kuru Fasulye 1 Kg",
             "store": "5m Horizon Garden Avm Denizli",
@@ -568,15 +646,41 @@
         },
         "carrefour": {
           "min": 80,
-          "p25": 83.75,
-          "median": 223.95,
-          "p75": 302.19,
+          "p25": 82.5,
+          "median": 197.95,
+          "p75": 256.45,
           "max": 619.8,
-          "n": 8,
+          "n": 7,
           "example": {
             "title": "Carrefour Dermason Kuru Fasulye 1 Kg",
             "store": "Denızlı Servergazı Süper",
             "packPrice": 80
+          }
+        },
+        "bim": {
+          "min": 79,
+          "p25": 123.75,
+          "median": 168.5,
+          "p75": 213.25,
+          "max": 258,
+          "n": 2,
+          "example": {
+            "title": "Saban Kuru Fasulye 1 Kg",
+            "store": "15 Mayıs Mahpamukkaledenizli",
+            "packPrice": 79
+          }
+        },
+        "sok": {
+          "min": 89,
+          "p25": 89,
+          "median": 89,
+          "p75": 89,
+          "max": 89,
+          "n": 1,
+          "example": {
+            "title": "Anadolu Mutfağı Kuru Fasulye 1 Kg",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 89
           }
         },
         "a101": {
@@ -604,41 +708,28 @@
             "store": "Denizli Merkezefendi Yeşilköy",
             "packPrice": 349
           }
-        },
-        "bim": {
-          "min": 258,
-          "p25": 258,
-          "median": 258,
-          "p75": 258,
-          "max": 258,
-          "n": 1,
-          "example": {
-            "title": "Hasata Şeker Fasulye 500 Gr",
-            "store": "15 Mayıs Mahpamukkaledenizli",
-            "packPrice": 129
-          }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "milk": {
       "unit": "l",
       "all": {
-        "min": 36,
-        "p25": 55.5,
+        "min": 35,
+        "p25": 59.2,
         "median": 72.95,
-        "p75": 82.73,
+        "p75": 91.25,
         "max": 127.95,
         "n": 31
       },
       "chains": {
         "a101": {
           "min": 36,
-          "p25": 48.25,
-          "median": 55.5,
-          "p75": 62.86,
+          "p25": 54,
+          "median": 59,
+          "p75": 69.59,
           "max": 99.5,
-          "n": 8,
+          "n": 6,
           "example": {
             "title": "Birşah Yağsız Süt 1 Lt",
             "store": "Gürcan  Pamukkale De",
@@ -647,11 +738,11 @@
         },
         "migros": {
           "min": 69,
-          "p25": 74.5,
-          "median": 81.95,
+          "p25": 74.11,
+          "median": 82.73,
           "p75": 99.95,
           "max": 125,
-          "n": 9,
+          "n": 8,
           "example": {
             "title": "İçim Light Süt 1 Lt",
             "store": "5m Horizon Garden Avm Denizli",
@@ -671,31 +762,44 @@
             "packPrice": 58.9
           }
         },
-        "bim": {
-          "min": 42.5,
-          "p25": 42.5,
-          "median": 43.5,
-          "p75": 45.5,
-          "max": 48.5,
-          "n": 4,
+        "sok": {
+          "min": 64.9,
+          "p25": 73.43,
+          "median": 81.95,
+          "p75": 90.48,
+          "max": 99,
+          "n": 2,
           "example": {
-            "title": "Dost %0.5 Yağlı Süt 1 Lt",
+            "title": "İçim Süt 1 Lt",
+            "store": "Denizli Delikli Çınar",
+            "packPrice": 64.9
+          }
+        },
+        "bim": {
+          "min": 35,
+          "p25": 38,
+          "median": 42.5,
+          "p75": 52.5,
+          "max": 65,
+          "n": 5,
+          "example": {
+            "title": "Aytaç %0.5 Yağlı Süt 1 Lt",
             "store": "15 Mayıs Mahpamukkaledenizli",
-            "packPrice": 42.5
+            "packPrice": 35
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "yogurt": {
       "unit": "kg",
       "all": {
         "min": 53,
-        "p25": 99.67,
-        "median": 146.6,
-        "p75": 184.9,
+        "p25": 97.19,
+        "median": 145.97,
+        "p75": 188.65,
         "max": 314.88,
-        "n": 17
+        "n": 20
       },
       "chains": {
         "migros": {
@@ -726,15 +830,28 @@
         },
         "carrefour": {
           "min": 66.65,
-          "p25": 93.29,
-          "median": 119.93,
-          "p75": 159.92,
-          "max": 199.9,
-          "n": 3,
+          "p25": 106.61,
+          "median": 159.92,
+          "p75": 228.65,
+          "max": 314.88,
+          "n": 4,
           "example": {
             "title": "Yörüksüt Yarım Yağlı Yoğurt 3 Kg",
             "store": "Denızlı Evora Süper",
             "packPrice": 199.95
+          }
+        },
+        "sok": {
+          "min": 89.2,
+          "p25": 103.23,
+          "median": 117.27,
+          "p75": 131.3,
+          "max": 145.33,
+          "n": 2,
+          "example": {
+            "title": "Mis Tam Yağlı Homojenize Yoğurt 750 Gr",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 66.9
           }
         },
         "bim": {
@@ -764,7 +881,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "white_cheese": {
       "unit": "kg",
@@ -772,9 +889,9 @@
         "min": 199,
         "p25": 318.67,
         "median": 419,
-        "p75": 453.54,
+        "p75": 458.33,
         "max": 874.75,
-        "n": 27
+        "n": 25
       },
       "chains": {
         "a101": {
@@ -790,57 +907,70 @@
             "packPrice": 239
           }
         },
+        "carrefour": {
+          "min": 429.9,
+          "p25": 502.41,
+          "median": 529.92,
+          "p75": 609.9,
+          "max": 839.8,
+          "n": 4,
+          "example": {
+            "title": "İçim Tam Yağlı Beyaz Peynir 500 Gr",
+            "store": "Denızlı Servergazı Süper",
+            "packPrice": 214.95
+          }
+        },
         "bim": {
           "min": 199,
-          "p25": 268.34,
-          "median": 332.22,
-          "p75": 414.5,
+          "p25": 322.06,
+          "median": 371.11,
+          "p75": 416.75,
           "max": 458.33,
-          "n": 7,
+          "n": 6,
           "example": {
             "title": "Aknaz Az Yağlı Beyaz Peynir 1 Kg",
             "store": "15 Mayıs Mahpamukkaledenizli",
             "packPrice": 199
           }
         },
-        "carrefour": {
-          "min": 374.75,
-          "p25": 433.52,
-          "median": 485.49,
-          "p75": 531.6,
-          "max": 839.8,
-          "n": 6,
+        "sok": {
+          "min": 318.67,
+          "p25": 335.34,
+          "median": 352,
+          "p75": 368.67,
+          "max": 385.33,
+          "n": 2,
           "example": {
-            "title": "Carrefour Taze Beyaz Peynir 200 Gr",
-            "store": "Denızlı Acıpayam Blv Süper",
-            "packPrice": 74.95
+            "title": "Mis Tam Yağlı Beyaz Peynir 750 Gr",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 239
           }
         },
         "migros": {
-          "min": 333.22,
-          "p25": 398.22,
-          "median": 420.85,
-          "p75": 535.04,
+          "min": 419.89,
+          "p25": 420.85,
+          "median": 421.8,
+          "p75": 648.28,
           "max": 874.75,
-          "n": 4,
+          "n": 3,
           "example": {
-            "title": "Torku Tam Yağlı Taze Beyaz Peynir 900 Gr",
+            "title": "Teksüt Tam Yağlı Beyaz Peynir 900 Gr",
             "store": "5m Horizon Garden Avm Denizli",
-            "packPrice": 299.9
+            "packPrice": 377.9
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "kashar": {
       "unit": "kg",
       "all": {
         "min": 427.14,
-        "p25": 512.97,
-        "median": 566.44,
-        "p75": 665.31,
+        "p25": 514.29,
+        "median": 577.33,
+        "p75": 666.22,
         "max": 822.5,
-        "n": 20
+        "n": 21
       },
       "chains": {
         "bim": {
@@ -882,17 +1012,17 @@
             "packPrice": 495
           }
         },
-        "tarim_kredi": {
-          "min": 509,
-          "p25": 510.5,
-          "median": 512,
-          "p75": 513.5,
-          "max": 515,
-          "n": 2,
+        "sok": {
+          "min": 720,
+          "p25": 720,
+          "median": 720,
+          "p75": 720,
+          "max": 720,
+          "n": 1,
           "example": {
-            "title": "Tarsüt Kaşar Peyniri 1 Kg",
-            "store": "Denizli Pamukkale",
-            "packPrice": 509
+            "title": "Sütaş Kaşar Peyniri 500 Gr",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 360
           }
         },
         "migros": {
@@ -907,28 +1037,41 @@
             "store": "5m Horizon Garden Avm Denizli",
             "packPrice": 129.9
           }
+        },
+        "tarim_kredi": {
+          "min": 509,
+          "p25": 510.5,
+          "median": 512,
+          "p75": 513.5,
+          "max": 515,
+          "n": 2,
+          "example": {
+            "title": "Tarsüt Kaşar Peyniri 1 Kg",
+            "store": "Denizli Pamukkale",
+            "packPrice": 509
+          }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "butter": {
       "unit": "kg",
       "all": {
-        "min": 499.95,
-        "p25": 852.25,
-        "median": 1009.1,
-        "p75": 1222.44,
+        "min": 478,
+        "p25": 720,
+        "median": 949.95,
+        "p75": 1214.75,
         "max": 1428.29,
-        "n": 30
+        "n": 29
       },
       "chains": {
         "carrefour": {
           "min": 679.8,
-          "p25": 749.8,
-          "median": 919.95,
-          "p75": 1109.75,
+          "p25": 739.73,
+          "median": 949.95,
+          "p75": 1144.75,
           "max": 1279.6,
-          "n": 8,
+          "n": 7,
           "example": {
             "title": "Carrefour Tereyağı 500 Gr",
             "store": "Denızlı Servergazı Süper",
@@ -951,14 +1094,27 @@
         "migros": {
           "min": 499.95,
           "p25": 949.5,
-          "median": 1096.25,
-          "p75": 1270.15,
+          "median": 1101.63,
+          "p75": 1268.13,
           "max": 1428.29,
-          "n": 19,
+          "n": 16,
           "example": {
             "title": "Migros Tereyağı 1 Kg",
             "store": "5m Horizon Garden Avm Denizli",
             "packPrice": 499.95
+          }
+        },
+        "sok": {
+          "min": 478,
+          "p25": 564,
+          "median": 650,
+          "p75": 685,
+          "max": 720,
+          "n": 3,
+          "example": {
+            "title": "Mis Tereyağı 500 Gr",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 239
           }
         },
         "bim": {
@@ -988,17 +1144,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "eggs": {
       "unit": "pcs",
       "all": {
-        "min": 5.67,
+        "min": 5.07,
         "p25": 7.27,
-        "median": 8.16,
-        "p75": 9.5,
+        "median": 8.63,
+        "p75": 10.11,
         "max": 16.49,
-        "n": 10
+        "n": 12
       },
       "chains": {
         "bim": {
@@ -1015,59 +1171,72 @@
           }
         },
         "carrefour": {
-          "min": 9.5,
-          "p25": 11.05,
+          "min": 7.75,
+          "p25": 10.18,
           "median": 12.6,
           "p75": 14.54,
           "max": 16.49,
           "n": 3,
           "example": {
             "title": "Carrefour Kafessiz Yumurta 20 Adet",
-            "store": "Denızlı Servergazı Süper",
-            "packPrice": 189.95
-          }
-        },
-        "migros": {
-          "min": 7.33,
-          "p25": 7.75,
-          "median": 8.16,
-          "p75": 8.57,
-          "max": 8.99,
-          "n": 2,
-          "example": {
-            "title": "Güres Yumurta 63-72 Gr 15 Adet",
-            "store": "5m Horizon Garden Avm Denizli",
-            "packPrice": 109.95
+            "store": "Denızlı Acıpayam Blv Süper",
+            "packPrice": 154.95
           }
         },
         "tarim_kredi": {
-          "min": 6.3,
-          "p25": 6.54,
-          "median": 6.79,
-          "p75": 7.03,
+          "min": 5.07,
+          "p25": 5.62,
+          "median": 6.17,
+          "p75": 6.72,
           "max": 7.27,
           "n": 2,
           "example": {
             "title": "Seltav Yumurta M Boy 30 Adet",
-            "store": "Denizli Pamukkale",
-            "packPrice": 189
+            "store": "Denizli Akkonak Market",
+            "packPrice": 152
           }
         },
         "a101": {
-          "min": 5.67,
-          "p25": 5.67,
-          "median": 5.67,
-          "p75": 5.67,
-          "max": 5.67,
-          "n": 1,
+          "min": 7.27,
+          "p25": 8.07,
+          "median": 8.86,
+          "p75": 9.65,
+          "max": 10.45,
+          "n": 2,
           "example": {
             "title": "Yumurta L Boy 63-72 Gr 15 Adet",
             "store": "Topraklık Mahdenizli",
-            "packPrice": 85
+            "packPrice": 109
+          }
+        },
+        "sok": {
+          "min": 5.99,
+          "p25": 6.87,
+          "median": 7.75,
+          "p75": 8.62,
+          "max": 9.5,
+          "n": 2,
+          "example": {
+            "title": "Anadolu Çiftliği Yumurta 63-72 Gr 15 Adet",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 89.9
+          }
+        },
+        "migros": {
+          "min": 9.99,
+          "p25": 9.99,
+          "median": 9.99,
+          "p75": 9.99,
+          "max": 9.99,
+          "n": 1,
+          "example": {
+            "title": "Güres Yumurta 53-62 Gr 6 Adet",
+            "store": "Demokrasi Meydanı Denizli M",
+            "packPrice": 59.95
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "chicken": {
       "unit": "kg",
@@ -1075,7 +1244,7 @@
         "min": 79,
         "p25": 122.21,
         "median": 134.98,
-        "p75": 186.24,
+        "p75": 158.71,
         "max": 349,
         "n": 18
       },
@@ -1093,32 +1262,6 @@
             "packPrice": 79
           }
         },
-        "carrefour": {
-          "min": 119.95,
-          "p25": 119.95,
-          "median": 119.95,
-          "p75": 119.95,
-          "max": 119.95,
-          "n": 1,
-          "example": {
-            "title": "Banvit Poşetli Bütün Piliç 1 Kg",
-            "store": "Denızlı Acıpayam Blv Süper",
-            "packPrice": 119.95
-          }
-        },
-        "migros": {
-          "min": 119.95,
-          "p25": 142.45,
-          "median": 159.95,
-          "p75": 224.95,
-          "max": 326,
-          "n": 7,
-          "example": {
-            "title": "Banvit Fırınlık İri Piliç 1 Kg",
-            "store": "5m Horizon Garden Avm Denizli",
-            "packPrice": 119.95
-          }
-        },
         "a101": {
           "min": 129.5,
           "p25": 129.5,
@@ -1130,6 +1273,32 @@
             "title": "Keskinoğlu Dondurulmuş Poşetli Bütün Piliç 1 Kg",
             "store": "Gürcan  Pamukkale De",
             "packPrice": 129.5
+          }
+        },
+        "carrefour": {
+          "min": 119.95,
+          "p25": 119.95,
+          "median": 119.95,
+          "p75": 119.95,
+          "max": 119.95,
+          "n": 1,
+          "example": {
+            "title": "Banvit Poşetli Bütün Piliç 1 Kg",
+            "store": "Denızlı Servergazı Süper",
+            "packPrice": 119.95
+          }
+        },
+        "migros": {
+          "min": 119.95,
+          "p25": 138.7,
+          "median": 154.95,
+          "p75": 204.95,
+          "max": 229.95,
+          "n": 6,
+          "example": {
+            "title": "Banvit Fırınlık İri Piliç 1 Kg",
+            "store": "5m Horizon Garden Avm Denizli",
+            "packPrice": 119.95
           }
         },
         "tarim_kredi": {
@@ -1144,41 +1313,67 @@
             "store": "Denizli Istiklal Market",
             "packPrice": 129
           }
+        },
+        "sok": {
+          "min": 135,
+          "p25": 135,
+          "median": 135,
+          "p75": 135,
+          "max": 135,
+          "n": 1,
+          "example": {
+            "title": "Lezita Bütün Piliç 1 Kg",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 135
+          }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "beef_mince": {
       "unit": "kg",
       "all": {
         "min": 587.5,
         "p25": 645,
-        "median": 697.5,
-        "p75": 1039.88,
+        "median": 800,
+        "p75": 939.88,
         "max": 1303.8,
         "n": 17
       },
       "chains": {
         "a101": {
-          "min": 597.5,
-          "p25": 609.38,
-          "median": 621.25,
-          "p75": 633.13,
-          "max": 645,
+          "min": 645,
+          "p25": 690,
+          "median": 735,
+          "p75": 780,
+          "max": 825,
           "n": 2,
           "example": {
-            "title": "Kombinet Dana Kıyma 400 Gr",
-            "store": "Gürcan  Pamukkale De",
-            "packPrice": 239
+            "title": "Ettat Dondurulmuş Dana Kıyma 1 Kg",
+            "store": "Çınar Pamukkale Denizli",
+            "packPrice": 645
+          }
+        },
+        "sok": {
+          "min": 825,
+          "p25": 825,
+          "median": 825,
+          "p75": 825,
+          "max": 825,
+          "n": 1,
+          "example": {
+            "title": "Lezzetlim Dana Kıyma 400 Gr",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 330
           }
         },
         "migros": {
           "min": 697.5,
-          "p25": 904.91,
-          "median": 1045.89,
-          "p75": 1134.83,
+          "p25": 869.94,
+          "median": 1039.88,
+          "p75": 1175.9,
           "max": 1303.8,
-          "n": 8,
+          "n": 7,
           "example": {
             "title": "Uzman Kasap Dana Kıyma 400 Gr",
             "store": "5m Horizon Garden Avm Denizli",
@@ -1212,30 +1407,30 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "sunflower_oil": {
       "unit": "l",
       "all": {
         "min": 85.8,
-        "p25": 99.99,
+        "p25": 94.44,
         "median": 117.97,
-        "p75": 134.97,
+        "p75": 124.75,
         "max": 253.27,
-        "n": 31
+        "n": 30
       },
       "chains": {
         "carrefour": {
-          "min": 99.99,
+          "min": 93.99,
           "p25": 118.35,
           "median": 118.99,
           "p75": 132.47,
           "max": 253.27,
           "n": 7,
           "example": {
-            "title": "Yudum Ayçiçek Yağı Pet 4 Lt",
+            "title": "Orkide Ayçiçek Yağı Pet 5 Lt",
             "store": "Denızlı Servergazı Süper",
-            "packPrice": 399.95
+            "packPrice": 469.95
           }
         },
         "bim": {
@@ -1251,26 +1446,39 @@
             "packPrice": 429
           }
         },
-        "migros": {
-          "min": 99.99,
-          "p25": 117.98,
-          "median": 122.49,
-          "p75": 171.23,
-          "max": 253.27,
-          "n": 10,
+        "sok": {
+          "min": 125,
+          "p25": 125,
+          "median": 125,
+          "p75": 125,
+          "max": 125,
+          "n": 1,
           "example": {
-            "title": "Komili Ayçiçek Yağı Pet 5 Lt",
-            "store": "5m Horizon Garden Avm Denizli",
-            "packPrice": 499.95
+            "title": "Evin Ayçiçek Yağı 1 Lt",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 125
+          }
+        },
+        "migros": {
+          "min": 101.99,
+          "p25": 117.98,
+          "median": 119.99,
+          "p75": 192.46,
+          "max": 253.27,
+          "n": 7,
+          "example": {
+            "title": "Abalı Ayçiçek Yağı 5 Lt",
+            "store": "Çamlık Forum Denizli Mmm",
+            "packPrice": 509.95
           }
         },
         "a101": {
           "min": 85.8,
-          "p25": 92.57,
-          "median": 110.29,
-          "p75": 160.39,
+          "p25": 92.4,
+          "median": 95.8,
+          "p75": 139.01,
           "max": 180,
-          "n": 6,
+          "n": 7,
           "example": {
             "title": "Safya Ayçiçek Yağı Pet 5 Lt",
             "store": "Gürcan  Pamukkale De",
@@ -1291,26 +1499,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "olive_oil": {
       "unit": "l",
       "all": {
         "min": 179.8,
-        "p25": 244.91,
-        "median": 321.24,
-        "p75": 409.95,
-        "max": 959.93,
-        "n": 30
+        "p25": 239.5,
+        "median": 299.99,
+        "p75": 344.95,
+        "max": 492.48,
+        "n": 29
       },
       "chains": {
         "carrefour": {
           "min": 239.9,
-          "p25": 275.58,
-          "median": 326.22,
-          "p75": 451.85,
-          "max": 639.95,
-          "n": 6,
+          "p25": 259.95,
+          "median": 322.48,
+          "p75": 329.95,
+          "max": 492.48,
+          "n": 5,
           "example": {
             "title": "Komili Riviera Zeytinyağı 500 Ml",
             "store": "Denızlı Evora Süper",
@@ -1333,10 +1541,10 @@
         "migros": {
           "min": 232.98,
           "p25": 319.99,
-          "median": 369.97,
-          "p75": 431.64,
-          "max": 959.93,
-          "n": 16,
+          "median": 357.45,
+          "p75": 409.95,
+          "max": 466.6,
+          "n": 12,
           "example": {
             "title": "Migros Riviera Zeytinyağı 2 Lt",
             "store": "5m Horizon Garden Avm Denizli",
@@ -1355,28 +1563,41 @@
             "store": "Turan Güneş Caddesi Pamukkale Deniz",
             "packPrice": 699
           }
+        },
+        "sok": {
+          "min": 224.5,
+          "p25": 242.88,
+          "median": 273.25,
+          "p75": 300.63,
+          "max": 310,
+          "n": 4,
+          "example": {
+            "title": "Lio Riviera Zeytinyağı 2 Lt",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 449
+          }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "sugar": {
       "unit": "kg",
       "all": {
         "min": 45,
-        "p25": 49.8,
-        "median": 53.99,
-        "p75": 57.99,
+        "p25": 49.58,
+        "median": 54.47,
+        "p75": 57.87,
         "max": 65,
-        "n": 29
+        "n": 26
       },
       "chains": {
         "bim": {
           "min": 45,
-          "p25": 47.9,
-          "median": 49.5,
-          "p75": 52.5,
+          "p25": 47.85,
+          "median": 48.75,
+          "p75": 51.75,
           "max": 60,
-          "n": 7,
+          "n": 6,
           "example": {
             "title": "Türkşeker Kristal Toz Şeker 5 Kg",
             "store": "15 Mayıs Mahpamukkaledenizli",
@@ -1385,11 +1606,11 @@
         },
         "a101": {
           "min": 47.8,
-          "p25": 48.83,
-          "median": 54.7,
-          "p75": 61.75,
+          "p25": 47.8,
+          "median": 57.5,
+          "p75": 63.17,
           "max": 65,
-          "n": 6,
+          "n": 5,
           "example": {
             "title": "Türkşeker Kristal Toz Şeker 5 Kg",
             "store": "15 Mayıs Mah Denizli",
@@ -1411,11 +1632,11 @@
         },
         "migros": {
           "min": 49.99,
-          "p25": 54.99,
-          "median": 57.99,
-          "p75": 63.32,
+          "p25": 54.74,
+          "median": 56.49,
+          "p75": 60.79,
           "max": 64.95,
-          "n": 9,
+          "n": 8,
           "example": {
             "title": "Türkşeker Kristal Toz Şeker 5 Kg",
             "store": "5m Horizon Garden Avm Denizli",
@@ -1436,70 +1657,83 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "salt": {
       "unit": "kg",
       "all": {
         "min": 42.63,
-        "p25": 59.93,
-        "median": 135.9,
-        "p75": 223.95,
+        "p25": 109.55,
+        "median": 137.9,
+        "p75": 225,
         "max": 338.25,
-        "n": 17
+        "n": 16
       },
       "chains": {
         "migros": {
           "min": 42.63,
-          "p25": 59.61,
-          "median": 149.9,
-          "p75": 225,
+          "p25": 94.27,
+          "median": 159.9,
+          "p75": 226.05,
           "max": 325.9,
-          "n": 12,
+          "n": 11,
           "example": {
             "title": "Salina İyotlu Sofra Tuzu 1.5 Kg",
-            "store": "5m Horizon Garden Avm Denizli",
+            "store": "Çamlık Forum Denizli Mmm",
             "packPrice": 63.95
           }
         },
         "a101": {
-          "min": 56.67,
-          "p25": 73.75,
-          "median": 90.84,
-          "p75": 107.92,
+          "min": 125,
+          "p25": 125,
+          "median": 125,
+          "p75": 125,
+          "max": 125,
+          "n": 1,
+          "example": {
+            "title": "Billur Tuz İyotlu Sofra Tuzu Pet 500 Gr",
+            "store": "Gürcan  Pamukkale De",
+            "packPrice": 62.5
+          }
+        },
+        "sok": {
+          "min": 63.2,
+          "p25": 78.65,
+          "median": 94.1,
+          "p75": 109.55,
           "max": 125,
           "n": 2,
           "example": {
-            "title": "Billur Tuz İyotlu 750 Gr",
-            "store": "Gürcan  Pamukkale De",
-            "packPrice": 42.5
+            "title": "Anadolu Mutfağı İyotlu Tuz 125 Gr",
+            "store": "Denizli Kayalık",
+            "packPrice": 7.9
           }
         },
         "carrefour": {
-          "min": 62.6,
-          "p25": 99.25,
-          "median": 135.9,
-          "p75": 237.08,
+          "min": 135.9,
+          "p25": 186.49,
+          "median": 237.08,
+          "p75": 287.66,
           "max": 338.25,
-          "n": 3,
+          "n": 2,
           "example": {
-            "title": "Billur Tuz İyotlu 750 Gr",
+            "title": "Billur Tuz İyotlu Sofra Tuzu Pet 500 Gr",
             "store": "Denızlı Servergazı Süper",
-            "packPrice": 46.95
+            "packPrice": 67.95
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "tea": {
       "unit": "kg",
       "all": {
         "min": 1799.88,
         "p25": 1799.88,
-        "median": 1799.88,
+        "median": 1897.44,
         "p75": 1999.75,
         "max": 1999.75,
-        "n": 7
+        "n": 8
       },
       "chains": {
         "migros": {
@@ -1510,23 +1744,36 @@
           "max": 1999.75,
           "n": 7,
           "example": {
-            "title": "Ahmad Tea Earl Grey Dökme Çay 400 Gr",
-            "store": "5m Horizon Garden Avm Denizli",
+            "title": "Ahmad Tea English Breakfast Dökme Çay 400 Gr",
+            "store": "Denizli Mm Migros",
             "packPrice": 719.95
+          }
+        },
+        "sok": {
+          "min": 1995,
+          "p25": 1995,
+          "median": 1995,
+          "p75": 1995,
+          "max": 1995,
+          "n": 1,
+          "example": {
+            "title": "Ahmad Tea English Breakfast Siyah Dökme Çay 200 Gr",
+            "store": "Denizli Saltak Cadde",
+            "packPrice": 399
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "tomato_paste": {
       "unit": "kg",
       "all": {
         "min": 59.64,
         "p25": 92.63,
-        "median": 111.99,
-        "p75": 154.92,
+        "median": 111.48,
+        "p75": 152.54,
         "max": 267.77,
-        "n": 37
+        "n": 38
       },
       "chains": {
         "migros": {
@@ -1580,28 +1827,41 @@
             "store": "15 Mayıs Mahpamukkaledenizli",
             "packPrice": 49.5
           }
+        },
+        "sok": {
+          "min": 84.22,
+          "p25": 84.22,
+          "median": 84.22,
+          "p75": 84.22,
+          "max": 84.22,
+          "n": 1,
+          "example": {
+            "title": "Tat Domates Salçası 830 Gr",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 69.9
+          }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "olives": {
       "unit": "kg",
       "all": {
         "min": 124.5,
-        "p25": 215,
+        "p25": 220,
         "median": 298.57,
         "p75": 485.57,
-        "max": 650,
+        "max": 686.25,
         "n": 25
       },
       "chains": {
         "migros": {
           "min": 220,
-          "p25": 305.27,
-          "median": 444.5,
-          "p75": 615.47,
-          "max": 650,
-          "n": 8,
+          "p25": 264.28,
+          "median": 350,
+          "p75": 616.65,
+          "max": 686.25,
+          "n": 11,
           "example": {
             "title": "Gürağaç Doğal Siyah Zeytin 500 Gr",
             "store": "Demokrasi Meydanı Denizli M",
@@ -1610,15 +1870,28 @@
         },
         "a101": {
           "min": 124.5,
-          "p25": 202.64,
-          "median": 227.19,
-          "p75": 286.85,
+          "p25": 215,
+          "median": 224.38,
+          "p75": 349.38,
           "max": 477.78,
-          "n": 8,
+          "n": 5,
           "example": {
             "title": "Zeo 2XS-3XS Salamura Siyah Zeytin 2 Kg",
             "store": "Gürcan  Pamukkale De",
             "packPrice": 249
+          }
+        },
+        "sok": {
+          "min": 149.5,
+          "p25": 176.63,
+          "median": 203.75,
+          "p75": 230.88,
+          "max": 258,
+          "n": 2,
+          "example": {
+            "title": "Lio Salamura Siyah Zeytin 381-460 2 Kg",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 299
           }
         },
         "bim": {
@@ -1648,30 +1921,30 @@
           }
         },
         "tarim_kredi": {
-          "min": 161.25,
-          "p25": 199.29,
+          "min": 199.29,
+          "p25": 214.15,
           "median": 229,
-          "p75": 329,
-          "max": 562.5,
-          "n": 5,
+          "p75": 279,
+          "max": 329,
+          "n": 3,
           "example": {
-            "title": "Marmarabirlik Lüks Salamura Siyah Zeytin 3XS 800 Gr",
-            "store": "Denizli Merkezefendi Yeşilköy",
-            "packPrice": 129
+            "title": "Marmarabirlik Siyah Zeytin 4XS 1.4 Kg",
+            "store": "Denizli Pamukkale",
+            "packPrice": 279
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "tomatoes": {
       "unit": "kg",
       "all": {
         "min": 79.9,
-        "p25": 94,
+        "p25": 99,
         "median": 99,
-        "p75": 109.73,
+        "p75": 119.71,
         "max": 191.8,
-        "n": 11
+        "n": 14
       },
       "chains": {
         "bim": {
@@ -1698,6 +1971,19 @@
             "title": "Salkım Domates 1 Kg",
             "store": "Denızlı Acıpayam Blv Süper",
             "packPrice": 82.95
+          }
+        },
+        "sok": {
+          "min": 99,
+          "p25": 109,
+          "median": 119,
+          "p75": 134,
+          "max": 149,
+          "n": 3,
+          "example": {
+            "title": "Domates 1 Kg",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 99
           }
         },
         "migros": {
@@ -1740,19 +2026,32 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "potatoes": {
       "unit": "kg",
       "all": {
-        "min": 34.5,
-        "p25": 37,
-        "median": 39.5,
-        "p75": 39.7,
+        "min": 32.5,
+        "p25": 34,
+        "median": 37,
+        "p75": 39.6,
         "max": 39.9,
-        "n": 3
+        "n": 4
       },
       "chains": {
+        "sok": {
+          "min": 32.5,
+          "p25": 32.5,
+          "median": 32.5,
+          "p75": 32.5,
+          "max": 32.5,
+          "n": 1,
+          "example": {
+            "title": "Patates 1 Kg",
+            "store": "Denizli Saltak Cadde",
+            "packPrice": 32.5
+          }
+        },
         "tarim_kredi": {
           "min": 34.5,
           "p25": 34.5,
@@ -1793,17 +2092,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "onions": {
       "unit": "kg",
       "all": {
         "min": 29.5,
-        "p25": 33.5,
-        "median": 37.5,
-        "p75": 39.73,
+        "p25": 35.5,
+        "median": 38.5,
+        "p75": 40.11,
         "max": 41.95,
-        "n": 3
+        "n": 4
       },
       "chains": {
         "tarim_kredi": {
@@ -1832,6 +2131,19 @@
             "packPrice": 37.5
           }
         },
+        "sok": {
+          "min": 39.5,
+          "p25": 39.5,
+          "median": 39.5,
+          "p75": 39.5,
+          "max": 39.5,
+          "n": 1,
+          "example": {
+            "title": "Kuru Soğan Dökme 1 Kg",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 39.5
+          }
+        },
         "carrefour": {
           "min": 41.95,
           "p25": 41.95,
@@ -1846,30 +2158,43 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "cucumbers": {
       "unit": "kg",
       "all": {
-        "min": 99,
-        "p25": 99.5,
-        "median": 139.9,
-        "p75": 169,
+        "min": 139.9,
+        "p25": 146.73,
+        "median": 159,
+        "p75": 171.5,
         "max": 179,
-        "n": 5
+        "n": 4
       },
       "chains": {
-        "bim": {
-          "min": 99,
-          "p25": 116.5,
-          "median": 134,
-          "p75": 151.5,
-          "max": 169,
-          "n": 2,
+        "sok": {
+          "min": 149,
+          "p25": 149,
+          "median": 149,
+          "p75": 149,
+          "max": 149,
+          "n": 1,
           "example": {
-            "title": "Salatalık 1 Kg",
+            "title": "Çengelköy Salatalık 1 Kg",
+            "store": "Denizli 15 Mayıs Ds",
+            "packPrice": 149
+          }
+        },
+        "bim": {
+          "min": 169,
+          "p25": 169,
+          "median": 169,
+          "p75": 169,
+          "max": 169,
+          "n": 1,
+          "example": {
+            "title": "Çengelköy Salatalık 1 Kg",
             "store": "15 Mayıs Mahpamukkaledenizli",
-            "packPrice": 99
+            "packPrice": 169
           }
         },
         "carrefour": {
@@ -1886,30 +2211,30 @@
           }
         },
         "a101": {
-          "min": 99.5,
-          "p25": 119.38,
-          "median": 139.25,
-          "p75": 159.13,
+          "min": 179,
+          "p25": 179,
+          "median": 179,
+          "p75": 179,
           "max": 179,
-          "n": 2,
+          "n": 1,
           "example": {
-            "title": "Salatalık 1 Kg",
+            "title": "Çengelköy Salatalık 500 Gr",
             "store": "Gürcan  Pamukkale De",
-            "packPrice": 99.5
+            "packPrice": 89.5
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "peppers": {
       "unit": "kg",
       "all": {
         "min": 89.95,
-        "p25": 104.95,
-        "median": 119.95,
-        "p75": 151.48,
+        "p25": 104.24,
+        "median": 114.48,
+        "p75": 135.71,
         "max": 183,
-        "n": 3
+        "n": 4
       },
       "chains": {
         "migros": {
@@ -1923,6 +2248,19 @@
             "title": "Sivri Biber 1 Kg",
             "store": "5m Horizon Garden Avm Denizli",
             "packPrice": 89.95
+          }
+        },
+        "sok": {
+          "min": 109,
+          "p25": 109,
+          "median": 109,
+          "p75": 109,
+          "max": 109,
+          "n": 1,
+          "example": {
+            "title": "Sivri Biber 1 Kg",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 109
           }
         },
         "carrefour": {
@@ -1952,17 +2290,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "apples": {
       "unit": "kg",
       "all": {
         "min": 35,
-        "p25": 59,
+        "p25": 56.68,
         "median": 59.95,
-        "p75": 69.5,
+        "p75": 69.38,
         "max": 99.95,
-        "n": 15
+        "n": 18
       },
       "chains": {
         "bim": {
@@ -1976,6 +2314,19 @@
             "title": "Ekonomik Elma 1 Kg",
             "store": "15 Mayıs Mahpamukkaledenizli",
             "packPrice": 35
+          }
+        },
+        "sok": {
+          "min": 55.9,
+          "p25": 55.9,
+          "median": 55.9,
+          "p75": 59.9,
+          "max": 63.9,
+          "n": 3,
+          "example": {
+            "title": "Golden Elma 1 Kg",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 55.9
           }
         },
         "tarim_kredi": {
@@ -2031,17 +2382,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "bananas": {
       "unit": "kg",
       "all": {
         "min": 79.9,
-        "p25": 89.21,
-        "median": 99.73,
-        "p75": 113.13,
+        "p25": 87,
+        "median": 99.5,
+        "p75": 109.5,
         "max": 139.95,
-        "n": 8
+        "n": 9
       },
       "chains": {
         "tarim_kredi": {
@@ -2055,6 +2406,19 @@
             "title": "Yerli Muz 1 Kg",
             "store": "Denizli Pamukkale",
             "packPrice": 79.9
+          }
+        },
+        "sok": {
+          "min": 87,
+          "p25": 87,
+          "median": 87,
+          "p75": 87,
+          "max": 87,
+          "n": 1,
+          "example": {
+            "title": "Yerli Muz 1 Kg",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 87
           }
         },
         "bim": {
@@ -2110,17 +2474,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "oranges": {
       "unit": "kg",
       "all": {
         "min": 29,
-        "p25": 29,
-        "median": 29.5,
-        "p75": 32.44,
+        "p25": 29.13,
+        "median": 29.73,
+        "p75": 34.9,
         "max": 45.95,
-        "n": 8
+        "n": 10
       },
       "chains": {
         "bim": {
@@ -2162,6 +2526,19 @@
             "packPrice": 29.5
           }
         },
+        "sok": {
+          "min": 31.9,
+          "p25": 32.9,
+          "median": 33.9,
+          "p75": 34.9,
+          "max": 35.9,
+          "n": 2,
+          "example": {
+            "title": "Portakal Sıkmalık 1 Kg",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 31.9
+          }
+        },
         "migros": {
           "min": 39.9,
           "p25": 39.9,
@@ -2189,17 +2566,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "water": {
       "unit": "l",
       "all": {
         "min": 7.2,
-        "p25": 7.82,
-        "median": 9.79,
-        "p75": 11.58,
+        "p25": 7.47,
+        "median": 8.99,
+        "p75": 11.37,
         "max": 14.99,
-        "n": 12
+        "n": 14
       },
       "chains": {
         "a101": {
@@ -2254,6 +2631,19 @@
             "packPrice": 36.5
           }
         },
+        "sok": {
+          "min": 7.2,
+          "p25": 7.63,
+          "median": 8.05,
+          "p75": 8.48,
+          "max": 8.9,
+          "n": 2,
+          "example": {
+            "title": "Nazlı Su 5 Lt",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 36
+          }
+        },
         "tarim_kredi": {
           "min": 8.98,
           "p25": 8.98,
@@ -2268,52 +2658,65 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "toilet_paper": {
       "unit": "pcs",
       "all": {
         "min": 6.62,
-        "p25": 7.85,
-        "median": 12.49,
+        "p25": 7.72,
+        "median": 9.06,
         "p75": 18.75,
         "max": 23.75,
-        "n": 30
+        "n": 29
       },
       "chains": {
         "migros": {
           "min": 7.97,
-          "p25": 12.5,
+          "p25": 14.53,
           "median": 18.75,
-          "p75": 20.83,
+          "p75": 20.42,
           "max": 23.75,
-          "n": 13,
+          "n": 11,
           "example": {
             "title": "Viva Tuvalet Kağıdı 16 Adet",
             "store": "5m Horizon Garden Avm Denizli",
             "packPrice": 127.5
           }
         },
+        "sok": {
+          "min": 7.94,
+          "p25": 7.94,
+          "median": 7.94,
+          "p75": 8.5,
+          "max": 9.06,
+          "n": 3,
+          "example": {
+            "title": "Confort Tuvalet Kağıdı 16 Adet",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 127
+          }
+        },
         "carrefour": {
           "min": 7.5,
-          "p25": 8.05,
-          "median": 12.63,
-          "p75": 18.19,
+          "p25": 7.65,
+          "median": 8.75,
+          "p75": 17.63,
           "max": 18.75,
-          "n": 6,
+          "n": 7,
           "example": {
-            "title": "Carrefour Eco Planet Tuvalet Kağıdı 32'li",
-            "store": "Denızlı Evora Süper",
-            "packPrice": 239.95
+            "title": "Solo Bambu Tuvalet Kağıdı 40 Adet",
+            "store": "Denızlı Servergazı Süper",
+            "packPrice": 299.95
           }
         },
         "bim": {
           "min": 6.62,
-          "p25": 7.32,
-          "median": 7.46,
-          "p75": 7.6,
-          "max": 12.42,
-          "n": 5,
+          "p25": 7.15,
+          "median": 7.39,
+          "p75": 7.5,
+          "max": 7.6,
+          "n": 4,
           "example": {
             "title": "Maylo Bambu 3 Katlı Tuvalet Kağıdı 40 Adet",
             "store": "15 Mayıs Mahpamukkaledenizli",
@@ -2322,11 +2725,11 @@
         },
         "tarim_kredi": {
           "min": 7.72,
-          "p25": 10.11,
-          "median": 12.49,
-          "p75": 12.49,
+          "p25": 8.91,
+          "median": 10.11,
+          "p75": 11.3,
           "max": 12.49,
-          "n": 3,
+          "n": 2,
           "example": {
             "title": "Maylo Bambu 3 Katlı Tuvalet Kağıdı 40 Adet",
             "store": "Denizli Istiklal Market",
@@ -2335,11 +2738,11 @@
         },
         "a101": {
           "min": 6.81,
-          "p25": 7.94,
-          "median": 9.06,
-          "p75": 13.88,
-          "max": 18.69,
-          "n": 3,
+          "p25": 7.37,
+          "median": 7.94,
+          "p75": 8.5,
+          "max": 9.06,
+          "n": 2,
           "example": {
             "title": "Mistral 2 Katlı Doğa Dostu Tuvalet Kağıdı 16 Adet",
             "store": "Gürcan  Pamukkale De",
@@ -2347,7 +2750,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "laundry": {
       "unit": "kg",
@@ -2408,7 +2811,7 @@
           "n": 2,
           "example": {
             "title": "Omo Sık Yıkananlar Toz Çamaşır Deterjanı 7.5 Kg",
-            "store": "Denızlı Servergazı Süper",
+            "store": "Denızlı Acıpayam Blv Süper",
             "packPrice": 529.95
           }
         },
@@ -2426,26 +2829,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "dish_soap": {
       "unit": "l",
       "all": {
         "min": 43.56,
-        "p25": 89.27,
-        "median": 115.97,
-        "p75": 147.12,
+        "p25": 86.3,
+        "median": 115.31,
+        "p75": 150.21,
         "max": 235.31,
-        "n": 36
+        "n": 31
       },
       "chains": {
         "migros": {
           "min": 68.29,
-          "p25": 99.96,
-          "median": 133.96,
-          "p75": 146.79,
+          "p25": 93.6,
+          "median": 135.86,
+          "p75": 147.78,
           "max": 230.69,
-          "n": 17,
+          "n": 14,
           "example": {
             "title": "Peros Limon Sıvı Bulaşık Deterjanı 3.88 Lt",
             "store": "5m Horizon Garden Avm Denizli",
@@ -2467,11 +2870,11 @@
         },
         "tarim_kredi": {
           "min": 82.67,
-          "p25": 101.86,
-          "median": 115.59,
-          "p75": 140.04,
+          "p25": 109.86,
+          "median": 137.04,
+          "p75": 164.23,
           "max": 191.42,
-          "n": 4,
+          "n": 2,
           "example": {
             "title": "Elit Sıvı Bulaşık Deterjanı 750 Ml",
             "store": "Denizli Pamukkale",
@@ -2480,11 +2883,11 @@
         },
         "a101": {
           "min": 78.67,
-          "p25": 78.92,
-          "median": 79.17,
-          "p75": 115.74,
+          "p25": 97.08,
+          "median": 115.49,
+          "p75": 133.9,
           "max": 152.31,
-          "n": 3,
+          "n": 2,
           "example": {
             "title": "All Natura Sıvı Bulaşık Deterjanı 750 Ml",
             "store": "Barış Caddesi Pamukkale Denizli",
@@ -2493,29 +2896,42 @@
         },
         "carrefour": {
           "min": 115.31,
-          "p25": 118.71,
-          "median": 131.35,
-          "p75": 201.08,
+          "p25": 132.14,
+          "median": 179.97,
+          "p75": 225.47,
           "max": 235.31,
-          "n": 6,
+          "n": 4,
           "example": {
             "title": "Fairy Sıvı Bulaşık Deterjanı Limon 650 Ml",
             "store": "Denızlı Servergazı Süper",
             "packPrice": 74.95
           }
+        },
+        "sok": {
+          "min": 79.87,
+          "p25": 81.6,
+          "median": 83.33,
+          "p75": 94,
+          "max": 104.67,
+          "n": 3,
+          "example": {
+            "title": "Mintax Sıvı Bulaşık Deterjanı Losyon 750 Ml",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 59.9
+          }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "shampoo": {
       "unit": "l",
       "all": {
         "min": 158,
-        "p25": 233.48,
-        "median": 351.88,
-        "p75": 454.42,
-        "max": 687.38,
-        "n": 28
+        "p25": 236.06,
+        "median": 375.76,
+        "p75": 503.01,
+        "max": 754.55,
+        "n": 31
       },
       "chains": {
         "bim": {
@@ -2533,15 +2949,28 @@
         },
         "migros": {
           "min": 199.92,
-          "p25": 247.39,
-          "median": 399.9,
-          "p75": 488.36,
+          "p25": 219.9,
+          "median": 446.94,
+          "p75": 499.87,
           "max": 687.38,
-          "n": 11,
+          "n": 9,
           "example": {
             "title": "Migros 2si1 Arada Şampuan 600 Ml",
             "store": "5m Horizon Garden Avm Denizli",
             "packPrice": 119.95
+          }
+        },
+        "a101": {
+          "min": 199,
+          "p25": 255.4,
+          "median": 330,
+          "p75": 439.95,
+          "max": 580.56,
+          "n": 7,
+          "example": {
+            "title": "Blendax Yasemin Şampuan 500 Ml",
+            "store": "Çınar Pamukkale Denizli",
+            "packPrice": 99.5
           }
         },
         "tarim_kredi": {
@@ -2557,40 +2986,40 @@
             "packPrice": 119
           }
         },
-        "a101": {
-          "min": 199,
-          "p25": 262.71,
-          "median": 330,
-          "p75": 439.95,
-          "max": 580.56,
-          "n": 7,
+        "sok": {
+          "min": 247.92,
+          "p25": 398,
+          "median": 536.92,
+          "p75": 647.5,
+          "max": 754.55,
+          "n": 5,
           "example": {
-            "title": "Blendax Yasemin Şampuan 500 Ml",
-            "store": "Gürcan  Pamukkale De",
-            "packPrice": 99.5
+            "title": "İpek Yağ Hazinesi Şampuan 480 Ml",
+            "store": "Denizli Horoz Meydanı",
+            "packPrice": 119
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     },
     "diapers": {
       "unit": "pcs",
       "all": {
-        "min": 3.5,
-        "p25": 4.54,
-        "median": 6.13,
-        "p75": 7.3,
+        "min": 3.15,
+        "p25": 4.38,
+        "median": 6.06,
+        "p75": 7.13,
         "max": 18.21,
-        "n": 23
+        "n": 22
       },
       "chains": {
         "bim": {
           "min": 4.29,
-          "p25": 5.09,
-          "median": 5.73,
-          "p75": 6.53,
+          "p25": 4.96,
+          "median": 5.99,
+          "p75": 6.79,
           "max": 8.42,
-          "n": 12,
+          "n": 11,
           "example": {
             "title": "Jenny & Willy Maxi Bebek Bezi 100 Adet",
             "store": "15 Mayıs Mahpamukkaledenizli",
@@ -2636,13 +3065,26 @@
             "packPrice": 480
           }
         },
+        "sok": {
+          "min": 3.15,
+          "p25": 3.15,
+          "median": 3.15,
+          "p75": 3.15,
+          "max": 3.15,
+          "n": 1,
+          "example": {
+            "title": "Sleepy Natural Jumbo Maxi Bebek Bezi 27 Adet",
+            "store": "Denizli Sırakapılar",
+            "packPrice": 85
+          }
+        },
         "migros": {
           "min": 3.5,
-          "p25": 5.65,
-          "median": 7.81,
-          "p75": 13.01,
+          "p25": 7.18,
+          "median": 10.86,
+          "p75": 14.53,
           "max": 18.21,
-          "n": 3,
+          "n": 2,
           "example": {
             "title": "Minies Bebek Bezi Mini 2 Beden 3-6 Kg 60 Adet",
             "store": "Denizli Mm Migros",
@@ -2650,7 +3092,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:58:49.501Z"
+      "fetched_at": "2026-12-28T10:05:49.666Z"
     }
   }
 }

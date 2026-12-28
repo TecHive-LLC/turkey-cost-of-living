@@ -5,7 +5,7 @@
   },
   "city": "adana",
   "label": "Adana (1 × 6 km)",
-  "fetched_at": "2026-12-27T08:44:25.009Z",
+  "fetched_at": "2026-12-28T09:50:53.933Z",
   "stores": {
     "sok": 10,
     "a101": 10,
@@ -19,13 +19,26 @@
       "unit": "kg",
       "all": {
         "min": 90,
-        "p25": 210.33,
-        "median": 233.53,
-        "p75": 264.77,
+        "p25": 112.5,
+        "median": 148.38,
+        "p75": 200,
         "max": 299.29,
-        "n": 16
+        "n": 17
       },
       "chains": {
+        "sok": {
+          "min": 90,
+          "p25": 116.52,
+          "median": 130,
+          "p75": 159.94,
+          "max": 200,
+          "n": 10,
+          "example": {
+            "title": "Ekmek 1 Adet",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 18
+          }
+        },
         "a101": {
           "min": 90,
           "p25": 100.63,
@@ -41,52 +54,26 @@
         },
         "migros": {
           "min": 199.75,
-          "p25": 210.35,
-          "median": 228.9,
-          "p75": 256.66,
+          "p25": 222.06,
+          "median": 233.53,
+          "p75": 252.99,
           "max": 299.29,
-          "n": 10,
+          "n": 4,
           "example": {
             "title": "Umut Çavdarlı Ekmek 400 Gr",
             "store": "Yeni Vilayet M Migros",
             "packPrice": 79.9
           }
-        },
-        "carrefour": {
-          "min": 270,
-          "p25": 270,
-          "median": 270,
-          "p75": 270,
-          "max": 270,
-          "n": 1,
-          "example": {
-            "title": "Untad Light Hafif Ekmek 500 Gr",
-            "store": "Adana Seyhan Çınarlı",
-            "packPrice": 135
-          }
-        },
-        "tarim_kredi": {
-          "min": 260.42,
-          "p25": 262.82,
-          "median": 265.21,
-          "p75": 267.61,
-          "max": 270,
-          "n": 2,
-          "example": {
-            "title": "Untad Otantik Çavdarlı Ekmek 480 Gr",
-            "store": "Adana Seyhan Ibo Osman",
-            "packPrice": 125
-          }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "rice": {
       "unit": "kg",
       "all": {
         "min": 73.8,
-        "p25": 90.59,
-        "median": 137.48,
+        "p25": 89.95,
+        "median": 139.75,
         "p75": 164.95,
         "max": 219.95,
         "n": 30
@@ -131,13 +118,26 @@
             "packPrice": 389.95
           }
         },
+        "sok": {
+          "min": 81,
+          "p25": 81,
+          "median": 81,
+          "p75": 81,
+          "max": 81,
+          "n": 1,
+          "example": {
+            "title": "Anadolu Mutfağı Baldo Pirinç 1 Kg",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 81
+          }
+        },
         "tarim_kredi": {
           "min": 87.8,
-          "p25": 90.15,
-          "median": 92.5,
-          "p75": 110.7,
-          "max": 128.9,
-          "n": 3,
+          "p25": 99.48,
+          "median": 111.15,
+          "p75": 122.83,
+          "max": 134.5,
+          "n": 2,
           "example": {
             "title": "Tarım Kredi Anadolu Baldo Pirinç 5 Kg",
             "store": "Adana Seyhan Döşeme",
@@ -158,17 +158,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "bulgur": {
       "unit": "kg",
       "all": {
         "min": 33.99,
         "p25": 39.5,
-        "median": 48.7,
-        "p75": 68.84,
+        "median": 49.9,
+        "p75": 74.5,
         "max": 119.95,
-        "n": 28
+        "n": 29
       },
       "chains": {
         "bim": {
@@ -182,6 +182,19 @@
             "title": "Saban Pilavlık Bulgur 2.5 Kg",
             "store": "Çifte Minareseyhanadana",
             "packPrice": 85
+          }
+        },
+        "sok": {
+          "min": 38,
+          "p25": 39.45,
+          "median": 40.9,
+          "p75": 57.95,
+          "max": 75,
+          "n": 3,
+          "example": {
+            "title": "Anadolu Mutfağı Pilavlık Bulgur 1 Kg",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 38
           }
         },
         "migros": {
@@ -199,11 +212,11 @@
         },
         "carrefour": {
           "min": 37.98,
-          "p25": 39.92,
-          "median": 50,
-          "p75": 71.45,
+          "p25": 41.71,
+          "median": 58.48,
+          "p75": 73.7,
           "max": 119.95,
-          "n": 7,
+          "n": 6,
           "example": {
             "title": "Carrefour Pilavlık Bulgur 2.5 Kg",
             "store": "Adana Pınarkent",
@@ -211,16 +224,16 @@
           }
         },
         "tarim_kredi": {
-          "min": 43.96,
-          "p25": 44.48,
-          "median": 45,
-          "p75": 47.45,
+          "min": 45,
+          "p25": 46.23,
+          "median": 47.45,
+          "p75": 48.68,
           "max": 49.9,
-          "n": 3,
+          "n": 2,
           "example": {
-            "title": "Tarım Kredi Pilavlık Bulgur 2.5 Kg",
+            "title": "Tarım Kredi Pilavlık Bulgur 5 Kg",
             "store": "Adana Seyhan Döşeme",
-            "packPrice": 109.9
+            "packPrice": 225
           }
         },
         "a101": {
@@ -237,26 +250,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "pasta": {
       "unit": "kg",
       "all": {
         "min": 36,
-        "p25": 44.5,
-        "median": 59.5,
-        "p75": 83.23,
-        "max": 145.9,
-        "n": 32
+        "p25": 40.38,
+        "median": 62.95,
+        "p75": 83.9,
+        "max": 218,
+        "n": 30
       },
       "chains": {
         "migros": {
           "min": 36,
-          "p25": 64.43,
-          "median": 83.45,
-          "p75": 106.78,
+          "p25": 73.9,
+          "median": 83.9,
+          "p75": 108.54,
           "max": 109.9,
-          "n": 8,
+          "n": 10,
           "example": {
             "title": "Migros Spagetti Makarna 500 Gr",
             "store": "Sular Adana M",
@@ -266,26 +279,39 @@
         "bim": {
           "min": 37,
           "p25": 39.5,
-          "median": 49.5,
-          "p75": 59.5,
-          "max": 59.5,
+          "median": 49,
+          "p75": 49.5,
+          "max": 218,
           "n": 9,
           "example": {
-            "title": "Cardella Mantı Makarna 500 Gr",
+            "title": "Cardella Bukle Makarna 500 Gr",
             "store": "Çifte Minareseyhanadana",
             "packPrice": 18.5
           }
         },
         "a101": {
           "min": 39.5,
-          "p25": 43,
-          "median": 52,
-          "p75": 69,
+          "p25": 39.5,
+          "median": 48,
+          "p75": 52,
           "max": 81,
-          "n": 9,
+          "n": 5,
           "example": {
             "title": "Bendo Arpa Şehriye Makarna 500 Gr",
             "store": "Ethem Ekin Seyhan Adana",
+            "packPrice": 19.75
+          }
+        },
+        "sok": {
+          "min": 39.5,
+          "p25": 39.5,
+          "median": 39.5,
+          "p75": 39.5,
+          "max": 39.5,
+          "n": 1,
+          "example": {
+            "title": "Piyale Burgu Makarna 500 Gr",
+            "store": "Adana Seyhan Sular",
             "packPrice": 19.75
           }
         },
@@ -304,19 +330,19 @@
         },
         "carrefour": {
           "min": 73.9,
-          "p25": 83.9,
-          "median": 83.9,
-          "p75": 83.9,
+          "p25": 73.9,
+          "median": 78.9,
+          "p75": 99.4,
           "max": 145.9,
-          "n": 5,
+          "n": 4,
           "example": {
-            "title": "Mutlu Yüksük Makarna 500 Gr",
-            "store": "Adana Pınarkent",
+            "title": "Mutlu Mantı Makarna 500 Gr",
+            "store": "Adana Yenı Baraj Süper",
             "packPrice": 36.95
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "flour": {
       "unit": "kg",
@@ -324,9 +350,9 @@
         "min": 21,
         "p25": 29.8,
         "median": 33.75,
-        "p75": 50.59,
+        "p75": 43.66,
         "max": 92.95,
-        "n": 21
+        "n": 20
       },
       "chains": {
         "bim": {
@@ -357,11 +383,11 @@
         },
         "carrefour": {
           "min": 29.99,
-          "p25": 34.25,
-          "median": 39.5,
-          "p75": 50.59,
+          "p25": 33.19,
+          "median": 36.88,
+          "p75": 43.36,
           "max": 54.95,
-          "n": 5,
+          "n": 4,
           "example": {
             "title": "Carrefour Buğday Unu 5 Kg",
             "store": "Adana Gazıpaşa Mını",
@@ -382,17 +408,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "lentils": {
       "unit": "kg",
       "all": {
         "min": 43.6,
-        "p25": 69.5,
-        "median": 89.95,
-        "p75": 119.95,
-        "max": 269.84,
-        "n": 25
+        "p25": 72.44,
+        "median": 93.98,
+        "p75": 148.71,
+        "max": 269.95,
+        "n": 26
       },
       "chains": {
         "bim": {
@@ -409,16 +435,16 @@
           }
         },
         "a101": {
-          "min": 49.5,
-          "p25": 57.72,
-          "median": 79.5,
-          "p75": 104.5,
+          "min": 69.5,
+          "p25": 84.5,
+          "median": 99.5,
+          "p75": 116.88,
           "max": 139,
-          "n": 6,
+          "n": 4,
           "example": {
-            "title": "Yöremce Kırmızı Top Tane Mercimek 1 Kg",
+            "title": "Tat Kırmızı Mercimek 1 Kg",
             "store": "Ethem Ekin Seyhan Adana",
-            "packPrice": 49.5
+            "packPrice": 69.5
           }
         },
         "tarim_kredi": {
@@ -437,10 +463,10 @@
         "migros": {
           "min": 74.95,
           "p25": 89.95,
-          "median": 160.95,
-          "p75": 216.45,
-          "max": 269.84,
-          "n": 8,
+          "median": 169.95,
+          "p75": 235.95,
+          "max": 269.95,
+          "n": 9,
           "example": {
             "title": "Yayla Kırmızı Mercimek 1 Kg",
             "store": "Sular Adana M",
@@ -449,28 +475,41 @@
         },
         "carrefour": {
           "min": 49.95,
-          "p25": 79.95,
-          "median": 94.98,
-          "p75": 104.99,
-          "max": 119.95,
-          "n": 4,
+          "p25": 89.95,
+          "median": 100,
+          "p75": 119.95,
+          "max": 152.95,
+          "n": 5,
           "example": {
             "title": "Carrefour Kırmızı Mercimek 1 Kg",
             "store": "Adana Gazıpaşa Mını",
             "packPrice": 49.95
           }
+        },
+        "sok": {
+          "min": 49.5,
+          "p25": 49.5,
+          "median": 49.5,
+          "p75": 49.5,
+          "max": 49.5,
+          "n": 1,
+          "example": {
+            "title": "Anadolu Mutfağı Kırmızı Mercimek 1 Kg",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 49.5
+          }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "chickpeas": {
       "unit": "kg",
       "all": {
         "min": 52.75,
-        "p25": 68.2,
-        "median": 92.25,
-        "p75": 130.7,
-        "max": 200.95,
+        "p25": 62.84,
+        "median": 87.5,
+        "p75": 129.95,
+        "max": 231.6,
         "n": 20
       },
       "chains": {
@@ -487,17 +526,17 @@
             "packPrice": 52.75
           }
         },
-        "migros": {
-          "min": 124.95,
-          "p25": 130.7,
-          "median": 162.45,
-          "p75": 191.2,
-          "max": 200.95,
-          "n": 6,
+        "sok": {
+          "min": 52.9,
+          "p25": 97.57,
+          "median": 142.25,
+          "p75": 186.93,
+          "max": 231.6,
+          "n": 2,
           "example": {
-            "title": "Duru Yerli Koçbaşı Nohut 1 Kg",
-            "store": "Yeni Vilayet M Migros",
-            "packPrice": 124.95
+            "title": "Anadolu Mutfağı Nohut 1 Kg",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 52.9
           }
         },
         "a101": {
@@ -511,6 +550,19 @@
             "title": "Yöremce Koçbaşı Nohut 1 Kg",
             "store": "Ethem Ekin Seyhan Adana",
             "packPrice": 62.5
+          }
+        },
+        "migros": {
+          "min": 124.95,
+          "p25": 166.2,
+          "median": 187.45,
+          "p75": 196.45,
+          "max": 200.95,
+          "n": 4,
+          "example": {
+            "title": "Duru Yerli Koçbaşı Nohut 1 Kg",
+            "store": "Yeni Vilayet M Migros",
+            "packPrice": 124.95
           }
         },
         "tarim_kredi": {
@@ -540,15 +592,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "beans": {
       "unit": "kg",
       "all": {
         "min": 62,
         "p25": 86,
-        "median": 117.48,
-        "p75": 207.09,
+        "median": 110,
+        "p75": 198.3,
         "max": 359.8,
         "n": 22
       },
@@ -605,13 +657,26 @@
             "packPrice": 62
           }
         },
+        "sok": {
+          "min": 89,
+          "p25": 89,
+          "median": 89,
+          "p75": 89,
+          "max": 89,
+          "n": 1,
+          "example": {
+            "title": "Anadolu Mutfağı Kuru Fasulye 1 Kg",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 89
+          }
+        },
         "a101": {
           "min": 89,
-          "p25": 143.88,
-          "median": 198.75,
-          "p75": 218.38,
-          "max": 238,
-          "n": 3,
+          "p25": 116.44,
+          "median": 143.88,
+          "p75": 171.31,
+          "max": 198.75,
+          "n": 2,
           "example": {
             "title": "Yöremce Dermason Fasulye 1 Kg",
             "store": "Ethem Ekin Seyhan Adana",
@@ -619,26 +684,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "milk": {
       "unit": "l",
       "all": {
-        "min": 36,
-        "p25": 53.5,
-        "median": 72.95,
-        "p75": 82.73,
+        "min": 35,
+        "p25": 58.6,
+        "median": 71.45,
+        "p75": 95.13,
         "max": 125,
-        "n": 23
+        "n": 22
       },
       "chains": {
         "a101": {
           "min": 36,
-          "p25": 48.5,
+          "p25": 47.25,
           "median": 58.5,
-          "p75": 72.95,
+          "p75": 79,
           "max": 99.5,
-          "n": 5,
+          "n": 3,
           "example": {
             "title": "Birşah Yağsız Süt 1 Lt",
             "store": "Ethem Ekin Seyhan Adana",
@@ -647,11 +712,11 @@
         },
         "migros": {
           "min": 69,
-          "p25": 74.11,
-          "median": 82.73,
+          "p25": 78.22,
+          "median": 83.5,
           "p75": 99.95,
           "max": 125,
-          "n": 8,
+          "n": 7,
           "example": {
             "title": "İçim Light Süt 1 Lt",
             "store": "Yeni Vilayet M Migros",
@@ -660,8 +725,8 @@
         },
         "carrefour": {
           "min": 58.9,
-          "p25": 69.2,
-          "median": 72.95,
+          "p25": 68.45,
+          "median": 71.45,
           "p75": 78.2,
           "max": 99.95,
           "n": 6,
@@ -672,30 +737,43 @@
           }
         },
         "bim": {
-          "min": 42.5,
-          "p25": 42.5,
-          "median": 43.5,
-          "p75": 45.5,
-          "max": 48.5,
-          "n": 4,
+          "min": 35,
+          "p25": 38,
+          "median": 42.5,
+          "p75": 52.5,
+          "max": 65,
+          "n": 5,
           "example": {
-            "title": "Dost %0.5 Yağlı Süt 1 Lt",
+            "title": "Aytaç %0.5 Yağlı Süt 1 Lt",
             "store": "Çifte Minareseyhanadana",
-            "packPrice": 42.5
+            "packPrice": 35
+          }
+        },
+        "sok": {
+          "min": 99,
+          "p25": 99,
+          "median": 99,
+          "p75": 99,
+          "max": 99,
+          "n": 1,
+          "example": {
+            "title": "İçim Organik Süt 1 Lt",
+            "store": "Seyhan Ziyapaşa Bul",
+            "packPrice": 99
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "yogurt": {
       "unit": "kg",
       "all": {
         "min": 43,
-        "p25": 73.91,
+        "p25": 69.66,
         "median": 98.84,
-        "p75": 155.7,
+        "p75": 146.28,
         "max": 314.88,
-        "n": 16
+        "n": 18
       },
       "chains": {
         "migros": {
@@ -737,6 +815,19 @@
             "packPrice": 199.95
           }
         },
+        "sok": {
+          "min": 65,
+          "p25": 77.1,
+          "median": 89.2,
+          "p75": 117.27,
+          "max": 145.33,
+          "n": 3,
+          "example": {
+            "title": "Mis Yarım Yağlı Homojenize Yoğurt 1.5 Kg",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 97.5
+          }
+        },
         "tarim_kredi": {
           "min": 61.67,
           "p25": 92,
@@ -752,11 +843,11 @@
         },
         "bim": {
           "min": 43,
-          "p25": 48,
-          "median": 53,
-          "p75": 64.66,
-          "max": 76.33,
-          "n": 3,
+          "p25": 45.5,
+          "median": 48,
+          "p75": 50.5,
+          "max": 53,
+          "n": 2,
           "example": {
             "title": "Dost %0.6 Az Yağlı Yoğurt 3 Kg",
             "store": "Çifte Minareseyhanadana",
@@ -764,7 +855,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "white_cheese": {
       "unit": "kg",
@@ -772,7 +863,7 @@
         "min": 199,
         "p25": 318.67,
         "median": 419,
-        "p75": 492.46,
+        "p75": 489.12,
         "max": 839.8,
         "n": 27
       },
@@ -790,43 +881,56 @@
             "packPrice": 239
           }
         },
-        "bim": {
-          "min": 199,
-          "p25": 268.34,
-          "median": 332.22,
-          "p75": 414.5,
-          "max": 458.33,
-          "n": 7,
-          "example": {
-            "title": "Aknaz Az Yağlı Beyaz Peynir 1 Kg",
-            "store": "Çifte Minareseyhanadana",
-            "packPrice": 199
-          }
-        },
         "carrefour": {
           "min": 429.9,
-          "p25": 485.49,
-          "median": 533.27,
-          "p75": 654.15,
+          "p25": 521.57,
+          "median": 529.92,
+          "p75": 561.79,
           "max": 839.8,
-          "n": 7,
+          "n": 6,
           "example": {
             "title": "İçim Tam Yağlı Beyaz Peynir 500 Gr",
             "store": "Adana Gazıpaşa Mını",
             "packPrice": 214.95
           }
         },
-        "migros": {
-          "min": 333.22,
-          "p25": 355.37,
-          "median": 377.51,
-          "p75": 399.66,
-          "max": 421.8,
+        "bim": {
+          "min": 199,
+          "p25": 322.06,
+          "median": 371.11,
+          "p75": 416.75,
+          "max": 458.33,
+          "n": 6,
+          "example": {
+            "title": "Aknaz Az Yağlı Beyaz Peynir 1 Kg",
+            "store": "Çifte Minareseyhanadana",
+            "packPrice": 199
+          }
+        },
+        "sok": {
+          "min": 318.67,
+          "p25": 335.34,
+          "median": 352,
+          "p75": 368.67,
+          "max": 385.33,
           "n": 2,
           "example": {
-            "title": "Torku Tam Yağlı Taze Beyaz Peynir 900 Gr",
+            "title": "Mis Tam Yağlı Beyaz Peynir 750 Gr",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 239
+          }
+        },
+        "migros": {
+          "min": 421.8,
+          "p25": 426.3,
+          "median": 430.8,
+          "p75": 435.3,
+          "max": 439.8,
+          "n": 2,
+          "example": {
+            "title": "İçim Tam Yağlı Beyaz Peynir 500 Gr",
             "store": "Yeni Vilayet M Migros",
-            "packPrice": 299.9
+            "packPrice": 210.9
           }
         },
         "tarim_kredi": {
@@ -843,17 +947,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "kashar": {
       "unit": "kg",
       "all": {
         "min": 427.14,
-        "p25": 511.65,
-        "median": 555.56,
-        "p75": 665.61,
+        "p25": 512.97,
+        "median": 577.07,
+        "p75": 672.1,
         "max": 822.5,
-        "n": 19
+        "n": 20
       },
       "chains": {
         "bim": {
@@ -895,17 +999,17 @@
             "packPrice": 495
           }
         },
-        "tarim_kredi": {
-          "min": 509,
-          "p25": 510.5,
-          "median": 512,
-          "p75": 513.5,
-          "max": 515,
-          "n": 2,
+        "sok": {
+          "min": 720,
+          "p25": 720,
+          "median": 720,
+          "p75": 720,
+          "max": 720,
+          "n": 1,
           "example": {
-            "title": "Tarsüt Kaşar Peyniri 1 Kg",
-            "store": "Adana Seyhan Döşeme",
-            "packPrice": 509
+            "title": "Sütaş Kaşar Peyniri 500 Gr",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 360
           }
         },
         "migros": {
@@ -920,28 +1024,41 @@
             "store": "Sular Adana M",
             "packPrice": 399
           }
+        },
+        "tarim_kredi": {
+          "min": 509,
+          "p25": 510.5,
+          "median": 512,
+          "p75": 513.5,
+          "max": 515,
+          "n": 2,
+          "example": {
+            "title": "Tarsüt Kaşar Peyniri 1 Kg",
+            "store": "Adana Seyhan Döşeme",
+            "packPrice": 509
+          }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "butter": {
       "unit": "kg",
       "all": {
-        "min": 527.14,
-        "p25": 838.75,
-        "median": 1004.02,
-        "p75": 1222.44,
+        "min": 478,
+        "p25": 759.86,
+        "median": 949.95,
+        "p75": 1225,
         "max": 1428.29,
-        "n": 30
+        "n": 29
       },
       "chains": {
         "carrefour": {
           "min": 679.8,
-          "p25": 749.8,
-          "median": 919.95,
-          "p75": 1109.75,
+          "p25": 739.73,
+          "median": 949.95,
+          "p75": 1144.75,
           "max": 1279.6,
-          "n": 8,
+          "n": 7,
           "example": {
             "title": "Carrefour Tereyağı 500 Gr",
             "store": "Adana Seyhan Çınarlı",
@@ -963,15 +1080,28 @@
         },
         "migros": {
           "min": 799,
-          "p25": 954.24,
-          "median": 1111.41,
-          "p75": 1275.38,
+          "p25": 999.63,
+          "median": 1149,
+          "p75": 1279.1,
           "max": 1428.29,
-          "n": 18,
+          "n": 15,
           "example": {
             "title": "Yörüksüt Tereyağı 1 Kg",
             "store": "Yeni Vilayet M Migros",
             "packPrice": 799
+          }
+        },
+        "sok": {
+          "min": 478,
+          "p25": 564,
+          "median": 650,
+          "p75": 685,
+          "max": 720,
+          "n": 3,
+          "example": {
+            "title": "Mis Tereyağı 500 Gr",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 239
           }
         },
         "bim": {
@@ -1001,26 +1131,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "eggs": {
       "unit": "pcs",
       "all": {
-        "min": 5.3,
-        "p25": 7.03,
-        "median": 7.3,
+        "min": 6.3,
+        "p25": 7.27,
+        "median": 7.33,
         "p75": 9.5,
         "max": 12.65,
-        "n": 12
+        "n": 13
       },
       "chains": {
         "migros": {
           "min": 6.33,
-          "p25": 7.03,
-          "median": 7.3,
-          "p75": 8.2,
+          "p25": 7.26,
+          "median": 7.33,
+          "p75": 9.99,
           "max": 10.82,
-          "n": 4,
+          "n": 5,
           "example": {
             "title": "Bilken Beyaz Yumurta M Boy 30 Adet",
             "store": "Sular Adana M",
@@ -1054,82 +1184,69 @@
           }
         },
         "tarim_kredi": {
-          "min": 5.3,
-          "p25": 6.29,
-          "median": 7.27,
-          "p75": 8.39,
-          "max": 9.5,
-          "n": 3,
+          "min": 6.3,
+          "p25": 6.54,
+          "median": 6.79,
+          "p75": 7.03,
+          "max": 7.27,
+          "n": 2,
           "example": {
             "title": "Nurtav Yumurta M Boy 30 Adet",
-            "store": "Adana Yüreğir",
-            "packPrice": 159
+            "store": "Adana Seyhan Döşeme",
+            "packPrice": 189
           }
         },
         "a101": {
-          "min": 5.67,
-          "p25": 5.67,
-          "median": 5.67,
-          "p75": 5.67,
-          "max": 5.67,
+          "min": 7.27,
+          "p25": 7.27,
+          "median": 7.27,
+          "p75": 7.27,
+          "max": 7.27,
           "n": 1,
           "example": {
             "title": "Yumurta L Boy 63-72 Gr 15 Adet",
             "store": "Ismet Inönü Seyhan Adana",
-            "packPrice": 85
+            "packPrice": 109
+          }
+        },
+        "sok": {
+          "min": 9.5,
+          "p25": 9.5,
+          "median": 9.5,
+          "p75": 9.5,
+          "max": 9.5,
+          "n": 1,
+          "example": {
+            "title": "Anadolu Çiftliği Gezen Tavuk Yumurta M Boy 10 Adet",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 95
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "chicken": {
       "unit": "kg",
       "all": {
         "min": 79,
         "p25": 119.95,
-        "median": 134.95,
-        "p75": 195,
+        "median": 129.5,
+        "p75": 142.48,
         "max": 349,
-        "n": 17
+        "n": 15
       },
       "chains": {
         "bim": {
           "min": 79,
-          "p25": 100,
-          "median": 155,
-          "p75": 255.84,
+          "p25": 92.5,
+          "median": 135,
+          "p75": 185,
           "max": 349,
-          "n": 7,
+          "n": 6,
           "example": {
             "title": "Erpiliç Donuk Bütün Piliç 1 Kg",
             "store": "Çifte Minareseyhanadana",
             "packPrice": 79
-          }
-        },
-        "migros": {
-          "min": 119.95,
-          "p25": 131.2,
-          "median": 142.45,
-          "p75": 193.96,
-          "max": 326,
-          "n": 4,
-          "example": {
-            "title": "Banvit Fırınlık İri Piliç 1 Kg",
-            "store": "Sular Adana M",
-            "packPrice": 119.95
-          }
-        },
-        "a101": {
-          "min": 129.5,
-          "p25": 129.5,
-          "median": 129.5,
-          "p75": 214.75,
-          "max": 300,
-          "n": 3,
-          "example": {
-            "title": "Keskinoğlu Dondurulmuş Poşetli Bütün Piliç 1 Kg",
-            "store": "Ethem Ekin Seyhan Adana",
-            "packPrice": 129.5
           }
         },
         "tarim_kredi": {
@@ -1145,6 +1262,45 @@
             "packPrice": 129
           }
         },
+        "a101": {
+          "min": 129.5,
+          "p25": 129.5,
+          "median": 129.5,
+          "p75": 129.5,
+          "max": 129.5,
+          "n": 2,
+          "example": {
+            "title": "Keskinoğlu Dondurulmuş Poşetli Bütün Piliç 1 Kg",
+            "store": "Ethem Ekin Seyhan Adana",
+            "packPrice": 129.5
+          }
+        },
+        "migros": {
+          "min": 119.95,
+          "p25": 127.45,
+          "median": 134.95,
+          "p75": 142.45,
+          "max": 149.95,
+          "n": 3,
+          "example": {
+            "title": "Banvit Fırınlık İri Piliç 1 Kg",
+            "store": "Sular Adana M",
+            "packPrice": 119.95
+          }
+        },
+        "sok": {
+          "min": 135,
+          "p25": 135,
+          "median": 135,
+          "p75": 135,
+          "max": 135,
+          "n": 1,
+          "example": {
+            "title": "Tadpi Poşet Bütün Piliç 1 Kg",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 135
+          }
+        },
         "carrefour": {
           "min": 119.95,
           "p25": 119.95,
@@ -1154,44 +1310,57 @@
           "n": 1,
           "example": {
             "title": "Banvit Bütün Piliç XL 1 Kg",
-            "store": "Adana Seyhan Çınarlı",
+            "store": "Adana Türkmenbaşı Süper",
             "packPrice": 119.95
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "beef_mince": {
       "unit": "kg",
       "all": {
         "min": 587.5,
-        "p25": 619,
-        "median": 645,
-        "p75": 697.5,
-        "max": 825,
-        "n": 11
+        "p25": 645,
+        "median": 697.5,
+        "p75": 825,
+        "max": 939.88,
+        "n": 13
       },
       "chains": {
         "a101": {
-          "min": 597.5,
-          "p25": 609.38,
-          "median": 621.25,
-          "p75": 633.13,
-          "max": 645,
+          "min": 645,
+          "p25": 690,
+          "median": 735,
+          "p75": 780,
+          "max": 825,
           "n": 2,
           "example": {
-            "title": "Kombinet Dana Kıyma 400 Gr",
-            "store": "Ethem Ekin Seyhan Adana",
-            "packPrice": 239
+            "title": "Ettat Dondurulmuş Dana Kıyma 1 Kg",
+            "store": "Çifteminare Seyhan Adana",
+            "packPrice": 645
+          }
+        },
+        "sok": {
+          "min": 825,
+          "p25": 825,
+          "median": 825,
+          "p75": 825,
+          "max": 825,
+          "n": 1,
+          "example": {
+            "title": "Lezzetlim Dana Kıyma 400 Gr",
+            "store": "Adana Reşatbey Merkez",
+            "packPrice": 330
           }
         },
         "migros": {
           "min": 697.5,
-          "p25": 723.13,
-          "median": 748.75,
-          "p75": 774.38,
-          "max": 800,
-          "n": 2,
+          "p25": 748.75,
+          "median": 800,
+          "p75": 869.94,
+          "max": 939.88,
+          "n": 3,
           "example": {
             "title": "Uzman Kasap Dana Kıyma 400 Gr",
             "store": "Sular Adana M",
@@ -1225,56 +1394,69 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "sunflower_oil": {
       "unit": "l",
       "all": {
         "min": 85.8,
-        "p25": 99.99,
+        "p25": 95.8,
         "median": 117.97,
-        "p75": 139.96,
+        "p75": 132.48,
         "max": 253.27,
-        "n": 31
+        "n": 30
       },
       "chains": {
         "carrefour": {
-          "min": 99.99,
+          "min": 93.99,
           "p25": 113.48,
           "median": 118.87,
           "p75": 137.47,
           "max": 253.27,
           "n": 8,
           "example": {
-            "title": "Yudum Ayçiçek Yağı Köşeli Pet 5 Lt",
-            "store": "Adana Seyhan Çınarlı",
-            "packPrice": 499.95
+            "title": "Orkide Ayçiçek Yağı Pet 5 Lt",
+            "store": "Adana Gazıpaşa Mını",
+            "packPrice": 469.95
           }
         },
         "bim": {
           "min": 85.8,
-          "p25": 89.2,
+          "p25": 89,
           "median": 89.8,
-          "p75": 94.3,
+          "p75": 89.8,
           "max": 109.5,
-          "n": 6,
+          "n": 5,
           "example": {
             "title": "Turna Ayçiçek Yağı Pet Şişe 5 Lt",
             "store": "Çifte Minareseyhanadana",
             "packPrice": 429
           }
         },
-        "migros": {
-          "min": 99.99,
-          "p25": 117.98,
-          "median": 122.49,
-          "p75": 171.23,
-          "max": 253.27,
-          "n": 10,
+        "sok": {
+          "min": 95.8,
+          "p25": 103.1,
+          "median": 110.4,
+          "p75": 117.7,
+          "max": 125,
+          "n": 2,
           "example": {
-            "title": "Komili Ayçiçek Yağı Pet 5 Lt",
-            "store": "Sular Adana M",
-            "packPrice": 499.95
+            "title": "Evin Ayçiçek Yağı Pet 5 Lt",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 479
+          }
+        },
+        "migros": {
+          "min": 101.99,
+          "p25": 117.98,
+          "median": 119.99,
+          "p75": 192.46,
+          "max": 253.27,
+          "n": 7,
+          "example": {
+            "title": "Abalı Ayçiçek Yağı 5 Lt",
+            "store": "Adana 01 Burda Mmm Migros",
+            "packPrice": 509.95
           }
         },
         "tarim_kredi": {
@@ -1292,11 +1474,11 @@
         },
         "a101": {
           "min": 85.8,
-          "p25": 109.43,
-          "median": 146.03,
-          "p75": 176.06,
+          "p25": 95.8,
+          "median": 95.8,
+          "p75": 174.75,
           "max": 180,
-          "n": 4,
+          "n": 5,
           "example": {
             "title": "Safya Ayçiçek Yağı Pet 5 Lt",
             "store": "Ethem Ekin Seyhan Adana",
@@ -1304,26 +1486,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "olive_oil": {
       "unit": "l",
       "all": {
         "min": 179.8,
-        "p25": 247.44,
-        "median": 304.98,
-        "p75": 369.96,
+        "p25": 239.7,
+        "median": 275.95,
+        "p75": 369.97,
         "max": 639.95,
-        "n": 32
+        "n": 31
       },
       "chains": {
         "carrefour": {
           "min": 225,
-          "p25": 249.98,
-          "median": 275.95,
-          "p75": 342.49,
+          "p25": 249.96,
+          "median": 275.48,
+          "p75": 358.75,
           "max": 400,
-          "n": 11,
+          "n": 10,
           "example": {
             "title": "Carrefour Riviera Zeytinyağı 2 Lt",
             "store": "Adana Gazıpaşa Mını",
@@ -1345,11 +1527,11 @@
         },
         "migros": {
           "min": 232.98,
-          "p25": 322.48,
-          "median": 364.98,
+          "p25": 321.23,
+          "median": 369.95,
           "p75": 409.95,
           "max": 639.95,
-          "n": 13,
+          "n": 11,
           "example": {
             "title": "Migros Riviera Zeytinyağı 2 Lt",
             "store": "Sular Adana M",
@@ -1369,40 +1551,40 @@
             "packPrice": 269
           }
         },
-        "tarim_kredi": {
-          "min": 310,
-          "p25": 310,
-          "median": 310,
-          "p75": 310,
+        "sok": {
+          "min": 224.5,
+          "p25": 236.75,
+          "median": 249,
+          "p75": 279.5,
           "max": 310,
-          "n": 1,
+          "n": 3,
           "example": {
-            "title": "Tarım Kredi Anadolu Sızma Zeytinyağı 1 Lt",
-            "store": "Adana Seyhan Ibo Osman",
-            "packPrice": 310
+            "title": "Lio Riviera Zeytinyağı 2 Lt",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 449
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "sugar": {
       "unit": "kg",
       "all": {
         "min": 45,
-        "p25": 49.74,
-        "median": 54.95,
-        "p75": 58.97,
+        "p25": 49.63,
+        "median": 54.97,
+        "p75": 58.48,
         "max": 65,
-        "n": 31
+        "n": 28
       },
       "chains": {
         "bim": {
           "min": 45,
-          "p25": 47.9,
-          "median": 49.5,
-          "p75": 52.5,
+          "p25": 47.85,
+          "median": 48.75,
+          "p75": 51.75,
           "max": 60,
-          "n": 7,
+          "n": 6,
           "example": {
             "title": "Türkşeker Kristal Toz Şeker 5 Kg",
             "store": "Çifte Minareseyhanadana",
@@ -1418,7 +1600,7 @@
           "n": 7,
           "example": {
             "title": "Türkşeker Kristal Toz Şeker 5 Kg",
-            "store": "Ismet Inönü Seyhan Adana",
+            "store": "Kurtuluş Seyhan Adana",
             "packPrice": 239
           }
         },
@@ -1437,11 +1619,11 @@
         },
         "migros": {
           "min": 49.99,
-          "p25": 54.99,
-          "median": 57.99,
-          "p75": 63.32,
+          "p25": 54.74,
+          "median": 56.49,
+          "p75": 60.79,
           "max": 64.95,
-          "n": 9,
+          "n": 8,
           "example": {
             "title": "Türkşeker Kristal Toz Şeker 5 Kg",
             "store": "Sular Adana M",
@@ -1449,52 +1631,52 @@
           }
         },
         "carrefour": {
-          "min": 49.98,
-          "p25": 49.99,
-          "median": 52.47,
-          "p75": 55.59,
+          "min": 49.99,
+          "p25": 52.47,
+          "median": 54.95,
+          "p75": 56.23,
           "max": 57.5,
-          "n": 4,
+          "n": 3,
           "example": {
-            "title": "Carrefour Toz Şeker 3 Kg",
+            "title": "Carrefour Toz Şeker 5 Kg",
             "store": "Adana Gazıpaşa Mını",
-            "packPrice": 149.95
+            "packPrice": 249.95
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "salt": {
       "unit": "kg",
       "all": {
-        "min": 42.63,
-        "p25": 59.28,
-        "median": 135.9,
-        "p75": 217.88,
+        "min": 43.93,
+        "p25": 125,
+        "median": 149.9,
+        "p75": 225,
         "max": 338.25,
-        "n": 19
+        "n": 16
       },
       "chains": {
         "migros": {
-          "min": 42.63,
-          "p25": 59.61,
-          "median": 149.9,
-          "p75": 225,
+          "min": 43.93,
+          "p25": 132.4,
+          "median": 185.85,
+          "p75": 227.09,
           "max": 325.9,
-          "n": 12,
+          "n": 10,
           "example": {
-            "title": "Salina İyotlu Sofra Tuzu 1.5 Kg",
-            "store": "Yeni Vilayet M Migros",
-            "packPrice": 63.95
+            "title": "Salina İyotlu Sofra Tuzu 750 Gr",
+            "store": "Sular Adana M",
+            "packPrice": 32.95
           }
         },
         "carrefour": {
           "min": 58.63,
-          "p25": 62.6,
-          "median": 135.9,
-          "p75": 211.8,
+          "p25": 116.58,
+          "median": 173.85,
+          "p75": 243.41,
           "max": 338.25,
-          "n": 5,
+          "n": 4,
           "example": {
             "title": "Billur İyotlu Sofra Tuzu 1.5 Kg",
             "store": "Adana Bulvar Süper",
@@ -1502,20 +1684,33 @@
           }
         },
         "a101": {
-          "min": 56.67,
-          "p25": 73.75,
-          "median": 90.84,
-          "p75": 107.92,
+          "min": 125,
+          "p25": 125,
+          "median": 125,
+          "p75": 125,
           "max": 125,
-          "n": 2,
+          "n": 1,
           "example": {
-            "title": "Billur Tuz İyotlu 750 Gr",
+            "title": "Billur Tuz İyotlu Sofra Tuzu Pet 500 Gr",
             "store": "Ethem Ekin Seyhan Adana",
-            "packPrice": 42.5
+            "packPrice": 62.5
+          }
+        },
+        "sok": {
+          "min": 125,
+          "p25": 125,
+          "median": 125,
+          "p75": 125,
+          "max": 125,
+          "n": 1,
+          "example": {
+            "title": "Billur Tuz İyotlu Sofra Tuzu Pet 500 Gr",
+            "store": "Seyhan Ziyapaşa Bul",
+            "packPrice": 62.5
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "tea": {
       "unit": "kg",
@@ -1568,17 +1763,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "tomato_paste": {
       "unit": "kg",
       "all": {
         "min": 59.64,
-        "p25": 91.47,
-        "median": 107.07,
-        "p75": 143.92,
+        "p25": 88.8,
+        "median": 106.7,
+        "p75": 143.17,
         "max": 267.77,
-        "n": 35
+        "n": 36
       },
       "chains": {
         "migros": {
@@ -1632,45 +1827,71 @@
             "store": "Çifte Minareseyhanadana",
             "packPrice": 49.5
           }
+        },
+        "sok": {
+          "min": 84.22,
+          "p25": 84.22,
+          "median": 84.22,
+          "p75": 84.22,
+          "max": 84.22,
+          "n": 1,
+          "example": {
+            "title": "Tat Domates Salçası 830 Gr",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 69.9
+          }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "olives": {
       "unit": "kg",
       "all": {
         "min": 124.5,
-        "p25": 198,
-        "median": 299,
+        "p25": 199.29,
+        "median": 298.57,
         "p75": 449,
-        "max": 650,
+        "max": 686.25,
         "n": 25
       },
       "chains": {
         "migros": {
-          "min": 298.57,
-          "p25": 350,
-          "median": 449,
-          "p75": 614.29,
-          "max": 650,
-          "n": 9,
+          "min": 229,
+          "p25": 318.13,
+          "median": 432,
+          "p75": 617.82,
+          "max": 686.25,
+          "n": 10,
           "example": {
-            "title": "Gemlik Nazlısı Doğal Salamura Siyah Zeytin 351-380 700 Gr",
-            "store": "Galleria Adana Mm Migros",
-            "packPrice": 209
+            "title": "Gürağaç Doğal Salamura Yağlı Siyah Zeytin 1 Kg",
+            "store": "Sular Adana M",
+            "packPrice": 229
           }
         },
         "a101": {
           "min": 124.5,
-          "p25": 165.56,
-          "median": 230,
-          "p75": 299,
+          "p25": 225.79,
+          "median": 248,
+          "p75": 328.54,
           "max": 477.78,
-          "n": 9,
+          "n": 6,
           "example": {
             "title": "Zeo 2XS-3XS Salamura Siyah Zeytin 2 Kg",
             "store": "Ethem Ekin Seyhan Adana",
             "packPrice": 249
+          }
+        },
+        "sok": {
+          "min": 149.5,
+          "p25": 176.63,
+          "median": 203.75,
+          "p75": 230.88,
+          "max": 258,
+          "n": 2,
+          "example": {
+            "title": "Lio Salamura Siyah Zeytin 381-460 2 Kg",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 299
           }
         },
         "bim": {
@@ -1700,7 +1921,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "tomatoes": {
       "unit": "kg",
@@ -1708,9 +1929,9 @@
         "min": 89,
         "p25": 99,
         "median": 104.95,
-        "p75": 136.2,
+        "p75": 134.95,
         "max": 191.8,
-        "n": 12
+        "n": 14
       },
       "chains": {
         "bim": {
@@ -1728,15 +1949,28 @@
         },
         "carrefour": {
           "min": 109.95,
-          "p25": 117.45,
-          "median": 127.45,
-          "p75": 136.2,
+          "p25": 114.95,
+          "median": 119.95,
+          "p75": 129.95,
           "max": 139.95,
-          "n": 4,
+          "n": 3,
           "example": {
             "title": "Salkım Domates 1 Kg",
             "store": "Adana Gazıpaşa Mını",
             "packPrice": 109.95
+          }
+        },
+        "sok": {
+          "min": 99,
+          "p25": 109,
+          "median": 119,
+          "p75": 134,
+          "max": 149,
+          "n": 3,
+          "example": {
+            "title": "Domates 1 Kg",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 99
           }
         },
         "tarim_kredi": {
@@ -1779,17 +2013,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "potatoes": {
       "unit": "kg",
       "all": {
         "min": 34.5,
-        "p25": 37,
+        "p25": 38.25,
         "median": 39.5,
-        "p75": 39.7,
+        "p75": 39.6,
         "max": 39.9,
-        "n": 3
+        "n": 4
       },
       "chains": {
         "tarim_kredi": {
@@ -1803,6 +2037,19 @@
             "title": "Patates 1 Kg",
             "store": "Adana Seyhan Döşeme",
             "packPrice": 34.5
+          }
+        },
+        "sok": {
+          "min": 39.5,
+          "p25": 39.5,
+          "median": 39.5,
+          "p75": 39.5,
+          "max": 39.5,
+          "n": 1,
+          "example": {
+            "title": "Patates 1 Kg",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 39.5
           }
         },
         "bim": {
@@ -1832,17 +2079,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "onions": {
       "unit": "kg",
       "all": {
         "min": 29.5,
-        "p25": 34.7,
-        "median": 39.9,
-        "p75": 40.92,
+        "p25": 37,
+        "median": 39.7,
+        "p75": 40.41,
         "max": 41.95,
-        "n": 3
+        "n": 4
       },
       "chains": {
         "tarim_kredi": {
@@ -1856,6 +2103,19 @@
             "title": "Kuru Soğan Dökme 1 Kg",
             "store": "Adana Seyhan Döşeme",
             "packPrice": 29.5
+          }
+        },
+        "sok": {
+          "min": 39.5,
+          "p25": 39.5,
+          "median": 39.5,
+          "p75": 39.5,
+          "max": 39.5,
+          "n": 1,
+          "example": {
+            "title": "Kuru Soğan Dökme 1 Kg",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 39.5
           }
         },
         "migros": {
@@ -1885,26 +2145,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "cucumbers": {
       "unit": "kg",
       "all": {
-        "min": 99,
-        "p25": 114.13,
-        "median": 134.93,
+        "min": 129.95,
+        "p25": 137.41,
+        "median": 154.45,
         "p75": 171.5,
-        "max": 189.95,
-        "n": 8
+        "max": 179,
+        "n": 4
       },
       "chains": {
         "carrefour": {
           "min": 129.95,
-          "p25": 134.93,
-          "median": 139.9,
-          "p75": 164.93,
-          "max": 189.95,
-          "n": 3,
+          "p25": 132.44,
+          "median": 134.93,
+          "p75": 137.41,
+          "max": 139.9,
+          "n": 2,
           "example": {
             "title": "Çengelköy Salatalık 1 Kg",
             "store": "Adana Bulvar Süper",
@@ -1912,58 +2172,58 @@
           }
         },
         "bim": {
-          "min": 99,
-          "p25": 116.5,
-          "median": 134,
-          "p75": 151.5,
+          "min": 169,
+          "p25": 169,
+          "median": 169,
+          "p75": 169,
           "max": 169,
-          "n": 2,
+          "n": 1,
           "example": {
-            "title": "Salatalık 1 Kg",
+            "title": "Çengelköy Salatalık 1 Kg",
             "store": "Çifte Minareseyhanadana",
-            "packPrice": 99
+            "packPrice": 169
           }
         },
         "a101": {
-          "min": 99.5,
-          "p25": 119.38,
-          "median": 139.25,
-          "p75": 159.13,
+          "min": 179,
+          "p25": 179,
+          "median": 179,
+          "p75": 179,
           "max": 179,
-          "n": 2,
-          "example": {
-            "title": "Salatalık 1 Kg",
-            "store": "Ethem Ekin Seyhan Adana",
-            "packPrice": 99.5
-          }
-        },
-        "tarim_kredi": {
-          "min": 119,
-          "p25": 119,
-          "median": 119,
-          "p75": 119,
-          "max": 119,
           "n": 1,
           "example": {
-            "title": "Salatalık 1 Kg",
-            "store": "Adana Seyhan Mithatpaşa",
-            "packPrice": 119
+            "title": "Çengelköy Salatalık 500 Gr",
+            "store": "Ethem Ekin Seyhan Adana",
+            "packPrice": 89.5
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "peppers": {
       "unit": "kg",
       "all": {
-        "min": 114.95,
-        "p25": 117.45,
-        "median": 119.95,
-        "p75": 151.48,
+        "min": 109,
+        "p25": 113.46,
+        "median": 117.45,
+        "p75": 135.71,
         "max": 183,
-        "n": 3
+        "n": 4
       },
       "chains": {
+        "sok": {
+          "min": 109,
+          "p25": 109,
+          "median": 109,
+          "p75": 109,
+          "max": 109,
+          "n": 1,
+          "example": {
+            "title": "Sivri Biber 1 Kg",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 109
+          }
+        },
         "migros": {
           "min": 114.95,
           "p25": 114.95,
@@ -2004,17 +2264,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "apples": {
       "unit": "kg",
       "all": {
         "min": 35,
-        "p25": 59.25,
-        "median": 69,
-        "p75": 69.72,
+        "p25": 59,
+        "median": 61.93,
+        "p75": 69.5,
         "max": 99.95,
-        "n": 15
+        "n": 18
       },
       "chains": {
         "bim": {
@@ -2028,6 +2288,19 @@
             "title": "Ekonomik Elma 1 Kg",
             "store": "Çifte Minareseyhanadana",
             "packPrice": 35
+          }
+        },
+        "sok": {
+          "min": 55.9,
+          "p25": 55.9,
+          "median": 55.9,
+          "p75": 59.9,
+          "max": 63.9,
+          "n": 3,
+          "example": {
+            "title": "Golden Elma 1 Kg",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 55.9
           }
         },
         "tarim_kredi": {
@@ -2083,13 +2356,13 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "bananas": {
       "unit": "kg",
       "all": {
         "min": 79.9,
-        "p25": 99.5,
+        "p25": 87,
         "median": 109.5,
         "p75": 124,
         "max": 149.95,
@@ -2109,6 +2382,19 @@
             "packPrice": 79.9
           }
         },
+        "sok": {
+          "min": 87,
+          "p25": 87,
+          "median": 87,
+          "p75": 87,
+          "max": 87,
+          "n": 1,
+          "example": {
+            "title": "Yerli Muz 1 Kg",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 87
+          }
+        },
         "bim": {
           "min": 87,
           "p25": 96.25,
@@ -2120,19 +2406,6 @@
             "title": "Yerli Muz 1 Kg",
             "store": "Çifte Minareseyhanadana",
             "packPrice": 87
-          }
-        },
-        "a101": {
-          "min": 99.5,
-          "p25": 102,
-          "median": 104.5,
-          "p75": 107,
-          "max": 109.5,
-          "n": 2,
-          "example": {
-            "title": "Yerli Muz 1 Kg",
-            "store": "Cevat Yurdakul Seyhan Adana",
-            "packPrice": 99.5
           }
         },
         "migros": {
@@ -2160,19 +2433,32 @@
             "store": "Adana Gazıpaşa Mını",
             "packPrice": 119.9
           }
+        },
+        "a101": {
+          "min": 109.5,
+          "p25": 109.5,
+          "median": 109.5,
+          "p75": 109.5,
+          "max": 109.5,
+          "n": 1,
+          "example": {
+            "title": "İthal Muz 1 Kg",
+            "store": "Ethem Ekin Seyhan Adana",
+            "packPrice": 109.5
+          }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "oranges": {
       "unit": "kg",
       "all": {
         "min": 29,
-        "p25": 29,
-        "median": 29.5,
-        "p75": 32.45,
+        "p25": 29.13,
+        "median": 29.73,
+        "p75": 34.9,
         "max": 49.95,
-        "n": 8
+        "n": 10
       },
       "chains": {
         "bim": {
@@ -2214,6 +2500,19 @@
             "packPrice": 29.5
           }
         },
+        "sok": {
+          "min": 31.9,
+          "p25": 32.9,
+          "median": 33.9,
+          "p75": 34.9,
+          "max": 35.9,
+          "n": 2,
+          "example": {
+            "title": "Portakal Sıkmalık 1 Kg",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 31.9
+          }
+        },
         "migros": {
           "min": 39.95,
           "p25": 39.95,
@@ -2241,17 +2540,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "water": {
       "unit": "l",
       "all": {
         "min": 7.2,
-        "p25": 7.2,
-        "median": 8.98,
-        "p75": 10.98,
+        "p25": 7.23,
+        "median": 8.94,
+        "p75": 10.88,
         "max": 14.99,
-        "n": 13
+        "n": 14
       },
       "chains": {
         "a101": {
@@ -2280,19 +2579,6 @@
             "packPrice": 36
           }
         },
-        "tarim_kredi": {
-          "min": 7.2,
-          "p25": 7.2,
-          "median": 7.2,
-          "p75": 8.09,
-          "max": 8.98,
-          "n": 3,
-          "example": {
-            "title": "İdeal Su 5 Lt",
-            "store": "Adana Seyhan Döşeme",
-            "packPrice": 36
-          }
-        },
         "migros": {
           "min": 7.3,
           "p25": 8.57,
@@ -2318,19 +2604,45 @@
             "store": "Adana Gazıpaşa Mını",
             "packPrice": 36.5
           }
+        },
+        "tarim_kredi": {
+          "min": 7.2,
+          "p25": 7.2,
+          "median": 7.2,
+          "p75": 8.09,
+          "max": 8.98,
+          "n": 3,
+          "example": {
+            "title": "İdeal Su 5 Lt",
+            "store": "Adana Seyhan Döşeme",
+            "packPrice": 36
+          }
+        },
+        "sok": {
+          "min": 8.9,
+          "p25": 8.9,
+          "median": 8.9,
+          "p75": 8.9,
+          "max": 8.9,
+          "n": 1,
+          "example": {
+            "title": "Saka Doğal Mineralli Su 5 Lt",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 44.5
+          }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "toilet_paper": {
       "unit": "pcs",
       "all": {
         "min": 6.62,
-        "p25": 7.74,
+        "p25": 7.77,
         "median": 12.49,
-        "p75": 18.74,
+        "p75": 18.72,
         "max": 23.75,
-        "n": 30
+        "n": 31
       },
       "chains": {
         "migros": {
@@ -2344,6 +2656,19 @@
             "title": "Viva Tuvalet Kağıdı 16 Adet",
             "store": "Sular Adana M",
             "packPrice": 127.5
+          }
+        },
+        "sok": {
+          "min": 7.94,
+          "p25": 8.22,
+          "median": 8.5,
+          "p75": 8.78,
+          "max": 9.06,
+          "n": 2,
+          "example": {
+            "title": "Confort Tuvalet Kağıdı 16 Adet",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 127
           }
         },
         "carrefour": {
@@ -2361,11 +2686,11 @@
         },
         "bim": {
           "min": 6.62,
-          "p25": 7.32,
-          "median": 7.46,
-          "p75": 7.6,
-          "max": 12.42,
-          "n": 5,
+          "p25": 7.15,
+          "median": 7.39,
+          "p75": 7.5,
+          "max": 7.6,
+          "n": 4,
           "example": {
             "title": "Maylo Bambu 3 Katlı Tuvalet Kağıdı 40 Adet",
             "store": "Çifte Minareseyhanadana",
@@ -2399,7 +2724,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "laundry": {
       "unit": "kg",
@@ -2407,35 +2732,22 @@
         "min": 38.12,
         "p25": 44.33,
         "median": 59.67,
-        "p75": 74.99,
+        "p75": 77.16,
         "max": 94.99,
-        "n": 17
+        "n": 15
       },
       "chains": {
         "tarim_kredi": {
           "min": 38.12,
           "p25": 38.12,
           "median": 38.12,
-          "p75": 39.06,
-          "max": 39.99,
+          "p75": 38.72,
+          "max": 39.33,
           "n": 3,
           "example": {
             "title": "Elit Matik Renkliler Toz Çamaşır Deterjanı 8 Kg",
             "store": "Adana Seyhan Döşeme",
             "packPrice": 305
-          }
-        },
-        "migros": {
-          "min": 46.66,
-          "p25": 74.99,
-          "median": 74.99,
-          "p75": 79.33,
-          "max": 94.99,
-          "n": 5,
-          "example": {
-            "title": "Omo Sık Yıkananlar Toz Çamaşır Deterjanı 7.5 Kg",
-            "store": "Adana 01 Burda Mmm Migros",
-            "packPrice": 349.95
           }
         },
         "a101": {
@@ -2449,6 +2761,19 @@
             "title": "Omo Active Oxygen Beyazlar İçin Toz Çamaşır Deterjanı 9 Kg",
             "store": "Ramazanoğlu Seyhan Adana",
             "packPrice": 399
+          }
+        },
+        "migros": {
+          "min": 74.99,
+          "p25": 77.16,
+          "median": 79.33,
+          "p75": 87.16,
+          "max": 94.99,
+          "n": 3,
+          "example": {
+            "title": "Ariel Parlak Renkler Toz Çamaşır Deterjanı 4 Kg",
+            "store": "Mjet Ziyapaşa Adana",
+            "packPrice": 299.95
           }
         },
         "carrefour": {
@@ -2478,69 +2803,82 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "dish_soap": {
       "unit": "l",
       "all": {
         "min": 43.56,
-        "p25": 91.54,
-        "median": 107.62,
-        "p75": 137.75,
+        "p25": 87.79,
+        "median": 106.38,
+        "p75": 140.01,
         "max": 235.31,
-        "n": 41
+        "n": 36
       },
       "chains": {
         "bim": {
           "min": 43.56,
-          "p25": 60,
-          "median": 91.54,
-          "p75": 106.15,
+          "p25": 53.63,
+          "median": 83.33,
+          "p75": 98.85,
           "max": 152.31,
-          "n": 9,
+          "n": 7,
           "example": {
             "title": "Peros Limon Sıvı Bulaşık Deterjanı 3.88 Lt",
             "store": "Çifte Minareseyhanadana",
             "packPrice": 169
           }
         },
-        "tarim_kredi": {
-          "min": 82.67,
-          "p25": 100.73,
-          "median": 108.25,
-          "p75": 122.92,
-          "max": 191.42,
-          "n": 7,
-          "example": {
-            "title": "Elit Sıvı Bulaşık Deterjanı 750 Ml",
-            "store": "Adana Seyhan Döşeme",
-            "packPrice": 62
-          }
-        },
         "migros": {
           "min": 68.29,
-          "p25": 97.29,
+          "p25": 91.94,
           "median": 107.11,
-          "p75": 140.01,
+          "p75": 144.53,
           "max": 230.69,
-          "n": 16,
+          "n": 14,
           "example": {
             "title": "Peros Limon Sıvı Bulaşık Deterjanı 3.88 Lt",
             "store": "Cemalpaşa M Migros",
             "packPrice": 264.95
           }
         },
+        "tarim_kredi": {
+          "min": 82.67,
+          "p25": 93.2,
+          "median": 108.25,
+          "p75": 122.92,
+          "max": 191.42,
+          "n": 5,
+          "example": {
+            "title": "Elit Sıvı Bulaşık Deterjanı 750 Ml",
+            "store": "Adana Seyhan Döşeme",
+            "packPrice": 62
+          }
+        },
         "carrefour": {
           "min": 115.31,
-          "p25": 119.85,
+          "p25": 123.08,
           "median": 137.75,
-          "p75": 191.83,
+          "p75": 222.19,
           "max": 235.31,
-          "n": 7,
+          "n": 5,
           "example": {
             "title": "Fairy Sıvı Bulaşık Deterjanı Limon 650 Ml",
             "store": "Adana Gazıpaşa Mını",
             "packPrice": 74.95
+          }
+        },
+        "sok": {
+          "min": 79.87,
+          "p25": 81.6,
+          "median": 83.33,
+          "p75": 94,
+          "max": 104.67,
+          "n": 3,
+          "example": {
+            "title": "Mintax Sıvı Bulaşık Deterjanı Losyon 750 Ml",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 59.9
           }
         },
         "a101": {
@@ -2557,17 +2895,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "shampoo": {
       "unit": "l",
       "all": {
         "min": 158,
-        "p25": 228.95,
-        "median": 375.76,
-        "p75": 488.36,
-        "max": 687.38,
-        "n": 27
+        "p25": 233.48,
+        "median": 374.76,
+        "p75": 502.76,
+        "max": 754.55,
+        "n": 28
       },
       "chains": {
         "bim": {
@@ -2585,15 +2923,28 @@
         },
         "migros": {
           "min": 199.92,
-          "p25": 309.9,
+          "p25": 219.9,
           "median": 446.94,
-          "p75": 583.2,
+          "p75": 666.53,
           "max": 687.38,
-          "n": 11,
+          "n": 9,
           "example": {
             "title": "Migros 2si1 Arada Şampuan 600 Ml",
             "store": "Cemalpaşa M Migros",
             "packPrice": 119.95
+          }
+        },
+        "a101": {
+          "min": 199,
+          "p25": 276.67,
+          "median": 330,
+          "p75": 373.75,
+          "max": 580.56,
+          "n": 5,
+          "example": {
+            "title": "Blendax Yasemin Şampuan 500 Ml",
+            "store": "Ethem Ekin Seyhan Adana",
+            "packPrice": 99.5
           }
         },
         "tarim_kredi": {
@@ -2609,40 +2960,40 @@
             "packPrice": 119
           }
         },
-        "a101": {
-          "min": 199,
-          "p25": 303.34,
-          "median": 332.22,
-          "p75": 439.95,
-          "max": 580.56,
-          "n": 7,
+        "sok": {
+          "min": 247.92,
+          "p25": 362.86,
+          "median": 398,
+          "p75": 647.5,
+          "max": 754.55,
+          "n": 5,
           "example": {
-            "title": "Blendax Yasemin Şampuan 500 Ml",
-            "store": "Ethem Ekin Seyhan Adana",
-            "packPrice": 99.5
+            "title": "İpek Yağ Hazinesi Şampuan 480 Ml",
+            "store": "Adana Seyhan Sular",
+            "packPrice": 119
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     },
     "diapers": {
       "unit": "pcs",
       "all": {
-        "min": 3.29,
-        "p25": 4.37,
-        "median": 5.99,
-        "p75": 7.29,
-        "max": 18.21,
-        "n": 25
+        "min": 3.15,
+        "p25": 4.3,
+        "median": 5.47,
+        "p75": 6.46,
+        "max": 9.48,
+        "n": 23
       },
       "chains": {
         "bim": {
           "min": 4.29,
-          "p25": 5.09,
-          "median": 5.73,
-          "p75": 6.53,
+          "p25": 4.96,
+          "median": 5.99,
+          "p75": 6.79,
           "max": 8.42,
-          "n": 12,
+          "n": 11,
           "example": {
             "title": "Jenny & Willy Maxi Bebek Bezi 100 Adet",
             "store": "Çifte Minareseyhanadana",
@@ -2688,13 +3039,26 @@
             "packPrice": 329
           }
         },
+        "sok": {
+          "min": 3.15,
+          "p25": 3.15,
+          "median": 3.15,
+          "p75": 3.15,
+          "max": 3.15,
+          "n": 1,
+          "example": {
+            "title": "Sleepy Natural Jumbo Maxi Bebek Bezi 27 Adet",
+            "store": "Adana Seyhan Aski",
+            "packPrice": 85
+          }
+        },
         "migros": {
           "min": 3.5,
-          "p25": 5.65,
-          "median": 7.81,
-          "p75": 13.01,
-          "max": 18.21,
-          "n": 3,
+          "p25": 3.5,
+          "median": 3.5,
+          "p75": 3.5,
+          "max": 3.5,
+          "n": 1,
           "example": {
             "title": "Minies Bebek Bezi Mini 2 Beden 3-6 Kg 60 Adet",
             "store": "Sular Adana M",
@@ -2702,7 +3066,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-27T08:44:25.009Z"
+      "fetched_at": "2026-12-28T09:50:53.933Z"
     }
   }
 }
