@@ -5,7 +5,7 @@
   },
   "city": "sakarya",
   "label": "Sakarya (Adapazarı) (1 × 6 km)",
-  "fetched_at": "2026-12-30T09:40:00.179Z",
+  "fetched_at": "2026-12-31T09:36:37.694Z",
   "stores": {
     "bim": 10,
     "a101": 10,
@@ -20,7 +20,7 @@
       "unit": "kg",
       "all": {
         "min": 86.96,
-        "p25": 108.25,
+        "p25": 105.63,
         "median": 150,
         "p75": 217.92,
         "max": 299.29,
@@ -29,11 +29,11 @@
       "chains": {
         "a101": {
           "min": 100,
-          "p25": 136.11,
-          "median": 172.22,
-          "p75": 208.33,
+          "p25": 110,
+          "median": 120,
+          "p75": 182.22,
           "max": 244.44,
-          "n": 2,
+          "n": 3,
           "example": {
             "title": "Ekmek 1 Adet",
             "store": "Aslan Adapazarı Sakarya",
@@ -43,10 +43,10 @@
         "sok": {
           "min": 100,
           "p25": 100,
-          "median": 131.89,
-          "p75": 172.41,
+          "median": 111.25,
+          "p75": 163.79,
           "max": 198.28,
-          "n": 4,
+          "n": 5,
           "example": {
             "title": "Ekmek 1 Adet",
             "store": "Adapazarı Donatım",
@@ -68,11 +68,11 @@
         },
         "hakmar": {
           "min": 86.96,
-          "p25": 115.49,
-          "median": 137.5,
+          "p25": 118.48,
+          "median": 150,
           "p75": 150,
           "max": 150,
-          "n": 4,
+          "n": 3,
           "example": {
             "title": "Sakarya Ekmek Çeşitleri 460 Gr",
             "store": "Kentpark  Adapazarı",
@@ -91,32 +91,19 @@
             "store": "Sakarya Serdivan Market",
             "packPrice": 34.95
           }
-        },
-        "carrefour": {
-          "min": 173.17,
-          "p25": 173.17,
-          "median": 173.17,
-          "p75": 173.17,
-          "max": 173.17,
-          "n": 1,
-          "example": {
-            "title": "La Lorraine Tombul Ekmek 300 Gr",
-            "store": "Adapazarı Serdıvan Cadde 54 Sü",
-            "packPrice": 51.95
-          }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "rice": {
       "unit": "kg",
       "all": {
         "min": 77.5,
-        "p25": 89.95,
-        "median": 129.95,
-        "p75": 164.95,
-        "max": 186.48,
-        "n": 29
+        "p25": 89.84,
+        "median": 122.47,
+        "p75": 161.22,
+        "max": 184.98,
+        "n": 28
       },
       "chains": {
         "a101": {
@@ -134,11 +121,11 @@
         },
         "carrefour": {
           "min": 89.95,
-          "p25": 119.95,
-          "median": 157.46,
-          "p75": 185.36,
-          "max": 186.48,
-          "n": 4,
+          "p25": 107.46,
+          "median": 124.97,
+          "p75": 154.98,
+          "max": 184.98,
+          "n": 3,
           "example": {
             "title": "Carrefour Baldo Pirinç 1 Kg",
             "store": "Adapazarı Agora Avm",
@@ -198,7 +185,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "bulgur": {
       "unit": "kg",
@@ -211,6 +198,19 @@
         "n": 30
       },
       "chains": {
+        "migros": {
+          "min": 33.12,
+          "p25": 46.43,
+          "median": 49.98,
+          "p75": 75.95,
+          "max": 97.44,
+          "n": 15,
+          "example": {
+            "title": "Yayla Pilavlık Bulgur 25 Kg",
+            "store": "Adapazarı Sakarya Tansaş Gross",
+            "packPrice": 827.9
+          }
+        },
         "bim": {
           "min": 34,
           "p25": 36,
@@ -225,16 +225,16 @@
           }
         },
         "a101": {
-          "min": 41.4,
-          "p25": 44.45,
-          "median": 47.5,
-          "p75": 58.5,
+          "min": 47.5,
+          "p25": 53,
+          "median": 58.5,
+          "p75": 64,
           "max": 69.5,
-          "n": 3,
+          "n": 2,
           "example": {
-            "title": "Yöremce İri Pilavlık Bulgur 2.5 Kg",
+            "title": "Torku Pilavlık Bulgur 1 Kg",
             "store": "Aslan Adapazarı Sakarya",
-            "packPrice": 103.5
+            "packPrice": 47.5
           }
         },
         "sok": {
@@ -248,19 +248,6 @@
             "title": "Anadolu Mutfağı Pilavlık Bulgur 1 Kg",
             "store": "Sakarya Adapazarı Lüleci",
             "packPrice": 38
-          }
-        },
-        "migros": {
-          "min": 33.12,
-          "p25": 48.2,
-          "median": 59.97,
-          "p75": 75.95,
-          "max": 97.44,
-          "n": 14,
-          "example": {
-            "title": "Yayla Pilavlık Bulgur 25 Kg",
-            "store": "Adapazarı Sakarya Tansaş Gross",
-            "packPrice": 827.9
           }
         },
         "carrefour": {
@@ -303,7 +290,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "pasta": {
       "unit": "kg",
@@ -408,7 +395,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "flour": {
       "unit": "kg",
@@ -474,7 +461,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "lentils": {
       "unit": "kg",
@@ -579,7 +566,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "chickpeas": {
       "unit": "kg",
@@ -684,7 +671,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "beans": {
       "unit": "kg",
@@ -776,26 +763,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "milk": {
       "unit": "l",
       "all": {
         "min": 35,
-        "p25": 60.4,
-        "median": 72.95,
-        "p75": 82.73,
+        "p25": 58.5,
+        "median": 69.95,
+        "p75": 83.5,
         "max": 99.95,
-        "n": 27
+        "n": 25
       },
       "chains": {
         "a101": {
           "min": 36,
-          "p25": 52.88,
-          "median": 65.72,
-          "p75": 79.59,
+          "p25": 47.25,
+          "median": 58.5,
+          "p75": 79,
           "max": 99.5,
-          "n": 4,
+          "n": 3,
           "example": {
             "title": "Birşah Yağsız Süt 1 Lt",
             "store": "Aslan Adapazarı Sakarya",
@@ -817,11 +804,11 @@
         },
         "migros": {
           "min": 61.9,
-          "p25": 68.93,
-          "median": 74.9,
-          "p75": 82.73,
+          "p25": 67.4,
+          "median": 78.43,
+          "p75": 83.11,
           "max": 99.95,
-          "n": 7,
+          "n": 6,
           "example": {
             "title": "İçim Light Süt 1 Lt",
             "store": "Adapazarı Sakarya Tansaş Gross",
@@ -830,11 +817,11 @@
         },
         "carrefour": {
           "min": 58.9,
-          "p25": 69.95,
-          "median": 72.95,
-          "p75": 79.95,
+          "p25": 69.45,
+          "median": 72.45,
+          "p75": 84.95,
           "max": 99.95,
-          "n": 9,
+          "n": 8,
           "example": {
             "title": "Carrefour Yağlı Süt 1 Lt",
             "store": "Adapazarı Agora Avm",
@@ -843,11 +830,11 @@
         },
         "bim": {
           "min": 35,
-          "p25": 38,
-          "median": 42.5,
-          "p75": 52.5,
+          "p25": 39.13,
+          "median": 43.5,
+          "p75": 50.5,
           "max": 65,
-          "n": 5,
+          "n": 6,
           "example": {
             "title": "Aytaç %0.5 Yağlı Süt 1 Lt",
             "store": "Bosnaadapazarısakarya",
@@ -868,21 +855,21 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "yogurt": {
       "unit": "kg",
       "all": {
         "min": 43,
-        "p25": 74.94,
-        "median": 109.5,
+        "p25": 70.46,
+        "median": 99.6,
         "p75": 162.57,
         "max": 314.88,
         "n": 18
       },
       "chains": {
         "migros": {
-          "min": 119.87,
+          "min": 106.53,
           "p25": 151.93,
           "median": 183.9,
           "p75": 202.65,
@@ -890,21 +877,8 @@
           "n": 6,
           "example": {
             "title": "İçim Laktozsuz Yoğurt 750 Gr",
-            "store": "Adapazarı Erenler Mm Migros",
-            "packPrice": 89.9
-          }
-        },
-        "a101": {
-          "min": 79.75,
-          "p25": 89.44,
-          "median": 96.17,
-          "p75": 104.59,
-          "max": 119.33,
-          "n": 4,
-          "example": {
-            "title": "Yörsan Yarım Yağlı Bidon Yoğurt 2 Kg",
-            "store": "Aslan Adapazarı Sakarya",
-            "packPrice": 159.5
+            "store": "Adapazarı Sakarya Tansaş Gross",
+            "packPrice": 79.9
           }
         },
         "sok": {
@@ -918,6 +892,19 @@
             "title": "Mis Tam Yağlı Homojenize Yoğurt 750 Gr",
             "store": "Sakarya Adapazarı Lüleci",
             "packPrice": 66.9
+          }
+        },
+        "a101": {
+          "min": 79.75,
+          "p25": 86.21,
+          "median": 92.67,
+          "p75": 106,
+          "max": 119.33,
+          "n": 3,
+          "example": {
+            "title": "Yörsan Yarım Yağlı Bidon Yoğurt 2 Kg",
+            "store": "Aslan Adapazarı Sakarya",
+            "packPrice": 159.5
           }
         },
         "bim": {
@@ -947,16 +934,16 @@
           }
         },
         "hakmar": {
-          "min": 73.33,
-          "p25": 73.33,
-          "median": 73.33,
-          "p75": 73.33,
+          "min": 69.5,
+          "p25": 70.46,
+          "median": 71.41,
+          "p75": 72.37,
           "max": 73.33,
-          "n": 1,
+          "n": 2,
           "example": {
-            "title": "Göynük Tam Yağlı Yoğurt 3 Kg",
+            "title": "Güneşoğlu Yarım Yağlı Yoğurt 2 Kg",
             "store": "Kentpark  Adapazarı",
-            "packPrice": 220
+            "packPrice": 139
           }
         },
         "tarim_kredi": {
@@ -973,7 +960,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "white_cheese": {
       "unit": "kg",
@@ -1052,7 +1039,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "kashar": {
       "unit": "kg",
@@ -1144,7 +1131,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "butter": {
       "unit": "kg",
@@ -1236,7 +1223,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "eggs": {
       "unit": "pcs",
@@ -1315,17 +1302,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "chicken": {
       "unit": "kg",
       "all": {
         "min": 79,
-        "p25": 122.18,
-        "median": 134.98,
+        "p25": 119.9,
+        "median": 139,
         "p75": 149.95,
         "max": 349,
-        "n": 18
+        "n": 17
       },
       "chains": {
         "bim": {
@@ -1368,16 +1355,16 @@
           }
         },
         "migros": {
-          "min": 109.95,
-          "p25": 119.9,
-          "median": 134.95,
-          "p75": 149.95,
-          "max": 159.95,
-          "n": 5,
+          "min": 99.95,
+          "p25": 114.91,
+          "median": 127.43,
+          "p75": 138.7,
+          "max": 149.95,
+          "n": 4,
           "example": {
             "title": "Banvit Fırınlık İri Piliç 1 Kg",
             "store": "Adapazarı Mm Migros",
-            "packPrice": 109.95
+            "packPrice": 99.95
           }
         },
         "sok": {
@@ -1394,16 +1381,16 @@
           }
         },
         "tarim_kredi": {
-          "min": 129,
-          "p25": 130.5,
-          "median": 132,
-          "p75": 133.5,
-          "max": 135,
+          "min": 139,
+          "p25": 140.5,
+          "median": 142,
+          "p75": 143.5,
+          "max": 145,
           "n": 2,
           "example": {
             "title": "Bakpiliç Donuk Poşetli Bütün Piliç 1 Kg",
-            "store": "Sakarya Adnan Menderes",
-            "packPrice": 129
+            "store": "Sakarya Milli Egemenlik",
+            "packPrice": 139
           }
         },
         "carrefour": {
@@ -1420,17 +1407,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "beef_mince": {
       "unit": "kg",
       "all": {
         "min": 549,
-        "p25": 643.25,
+        "p25": 645,
         "median": 697.5,
-        "p75": 833.75,
+        "p75": 825,
         "max": 939.88,
-        "n": 16
+        "n": 17
       },
       "chains": {
         "a101": {
@@ -1455,20 +1442,20 @@
           "n": 1,
           "example": {
             "title": "Lezzetlim Dana Kıyma 400 Gr",
-            "store": "Sakarya Adapazarı Lüleci",
+            "store": "Adapazarı Donatım",
             "packPrice": 330
           }
         },
         "migros": {
           "min": 697.5,
-          "p25": 758.1,
-          "median": 818.69,
-          "p75": 879.29,
+          "p25": 748.75,
+          "median": 800,
+          "p75": 869.94,
           "max": 939.88,
-          "n": 2,
+          "n": 3,
           "example": {
             "title": "Uzman Kasap Dana Kıyma 400 Gr",
-            "store": "Sakarya Hastane M Migros",
+            "store": "Adapazarı Erenler Mm Migros",
             "packPrice": 279
           }
         },
@@ -1525,17 +1512,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "sunflower_oil": {
       "unit": "l",
       "all": {
         "min": 85.8,
-        "p25": 102.5,
-        "median": 117.5,
-        "p75": 125,
+        "p25": 102.24,
+        "median": 117,
+        "p75": 124.75,
         "max": 209.95,
-        "n": 31
+        "n": 30
       },
       "chains": {
         "migros": {
@@ -1566,11 +1553,11 @@
         },
         "carrefour": {
           "min": 117.97,
-          "p25": 118.55,
-          "median": 131.85,
-          "p75": 147.45,
+          "p25": 118.35,
+          "median": 118.74,
+          "p75": 136.85,
           "max": 154.95,
-          "n": 4,
+          "n": 3,
           "example": {
             "title": "Carrefour Ayçiçek Yağı 2 Lt",
             "store": "Adapazarı Serdıvan Cadde 54 Sü",
@@ -1630,7 +1617,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "olive_oil": {
       "unit": "l",
@@ -1722,7 +1709,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "sugar": {
       "unit": "kg",
@@ -1814,7 +1801,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "salt": {
       "unit": "kg",
@@ -1880,7 +1867,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "tea": {
       "unit": "kg",
@@ -1946,7 +1933,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "tomato_paste": {
       "unit": "kg",
@@ -1981,7 +1968,7 @@
           "n": 5,
           "example": {
             "title": "Çokça Domates Salçası 28-30 Brix 830 Gr",
-            "store": "Milli Egemenlik Merkez Sakarya",
+            "store": "Aslan Adapazarı Sakarya",
             "packPrice": 67.5
           }
         },
@@ -2038,14 +2025,14 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "olives": {
       "unit": "kg",
       "all": {
         "min": 124.5,
         "p25": 214.14,
-        "median": 249.5,
+        "median": 230,
         "p75": 439.9,
         "max": 650,
         "n": 25
@@ -2066,11 +2053,11 @@
         },
         "a101": {
           "min": 124.5,
-          "p25": 225.79,
-          "median": 248,
-          "p75": 328.54,
+          "p25": 224.38,
+          "median": 230,
+          "p75": 349.38,
           "max": 477.78,
-          "n": 6,
+          "n": 5,
           "example": {
             "title": "Zeo 2XS-3XS Salamura Siyah Zeytin 2 Kg",
             "store": "Aslan Adapazarı Sakarya",
@@ -2105,11 +2092,11 @@
         },
         "tarim_kredi": {
           "min": 199.29,
-          "p25": 264.15,
-          "median": 329,
-          "p75": 445.75,
+          "p25": 221.57,
+          "median": 279,
+          "p75": 387.38,
           "max": 562.5,
-          "n": 3,
+          "n": 4,
           "example": {
             "title": "Marmarabirlik Siyah Zeytin 4XS 1.4 Kg",
             "store": "Sakarya Milli Egemenlik",
@@ -2130,15 +2117,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "tomatoes": {
       "unit": "kg",
       "all": {
-        "min": 99,
-        "p25": 99.38,
+        "min": 69.9,
+        "p25": 99,
         "median": 119,
-        "p75": 134.71,
+        "p75": 132.41,
         "max": 199,
         "n": 16
       },
@@ -2158,11 +2145,11 @@
         },
         "hakmar": {
           "min": 99.95,
-          "p25": 114.95,
-          "median": 129.95,
-          "p75": 139.95,
-          "max": 149.95,
-          "n": 3,
+          "p25": 107.45,
+          "median": 114.95,
+          "p75": 122.45,
+          "max": 129.95,
+          "n": 2,
           "example": {
             "title": "Domates Pembe 1 Kg",
             "store": "Kentpark  Adapazarı",
@@ -2184,15 +2171,28 @@
         },
         "carrefour": {
           "min": 119.95,
-          "p25": 122.45,
-          "median": 124.95,
-          "p75": 127.45,
-          "max": 129.95,
-          "n": 2,
+          "p25": 124.95,
+          "median": 129.95,
+          "p75": 149.95,
+          "max": 169.95,
+          "n": 3,
           "example": {
             "title": "Eko Domates 1 Kg",
             "store": "Adapazarı Agora Avm",
             "packPrice": 119.95
+          }
+        },
+        "a101": {
+          "min": 69.9,
+          "p25": 104.85,
+          "median": 139.8,
+          "p75": 169.4,
+          "max": 199,
+          "n": 3,
+          "example": {
+            "title": "Domates 1 Kg",
+            "store": "Aslan Adapazarı Sakarya",
+            "packPrice": 69.9
           }
         },
         "tarim_kredi": {
@@ -2206,19 +2206,6 @@
             "title": "Domates 1 Kg",
             "store": "Sakarya Milli Egemenlik",
             "packPrice": 99
-          }
-        },
-        "a101": {
-          "min": 99.5,
-          "p25": 149.25,
-          "median": 199,
-          "p75": 199,
-          "max": 199,
-          "n": 3,
-          "example": {
-            "title": "Domates 1 Kg",
-            "store": "Aslan Adapazarı Sakarya",
-            "packPrice": 99.5
           }
         },
         "migros": {
@@ -2235,19 +2222,32 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "potatoes": {
       "unit": "kg",
       "all": {
-        "min": 34.5,
-        "p25": 39.5,
+        "min": 28.9,
+        "p25": 34.5,
         "median": 39.5,
-        "p75": 39.9,
+        "p75": 39.5,
         "max": 49.95,
         "n": 5
       },
       "chains": {
+        "a101": {
+          "min": 28.9,
+          "p25": 28.9,
+          "median": 28.9,
+          "p75": 28.9,
+          "max": 28.9,
+          "n": 1,
+          "example": {
+            "title": "Patates 1 Kg",
+            "store": "Aslan Adapazarı Sakarya",
+            "packPrice": 28.9
+          }
+        },
         "tarim_kredi": {
           "min": 34.5,
           "p25": 34.5,
@@ -2287,19 +2287,6 @@
             "packPrice": 39.5
           }
         },
-        "a101": {
-          "min": 39.9,
-          "p25": 39.9,
-          "median": 39.9,
-          "p75": 39.9,
-          "max": 39.9,
-          "n": 1,
-          "example": {
-            "title": "Patates 1 Kg",
-            "store": "Aslan Adapazarı Sakarya",
-            "packPrice": 39.9
-          }
-        },
         "hakmar": {
           "min": 49.95,
           "p25": 49.95,
@@ -2314,7 +2301,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "onions": {
       "unit": "kg",
@@ -2380,7 +2367,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "cucumbers": {
       "unit": "kg",
@@ -2474,15 +2461,15 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "apples": {
       "unit": "kg",
       "all": {
         "min": 35,
-        "p25": 59,
-        "median": 59.95,
-        "p75": 69.38,
+        "p25": 49.95,
+        "median": 59.48,
+        "p75": 69,
         "max": 79.95,
         "n": 22
       },
@@ -2501,16 +2488,16 @@
           }
         },
         "hakmar": {
-          "min": 59.95,
-          "p25": 59.95,
-          "median": 59.95,
-          "p75": 59.95,
+          "min": 49.95,
+          "p25": 49.95,
+          "median": 49.95,
+          "p75": 54.95,
           "max": 59.95,
           "n": 3,
           "example": {
             "title": "Elma Kırmızı 1 Kg",
             "store": "Kentpark  Adapazarı",
-            "packPrice": 59.95
+            "packPrice": 49.95
           }
         },
         "sok": {
@@ -2527,16 +2514,16 @@
           }
         },
         "a101": {
-          "min": 59.5,
-          "p25": 64.5,
-          "median": 69.5,
-          "p75": 69.5,
+          "min": 41.9,
+          "p25": 45.4,
+          "median": 48.9,
+          "p75": 59.2,
           "max": 69.5,
           "n": 3,
           "example": {
             "title": "Starking Elma 1 Kg",
             "store": "Aslan Adapazarı Sakarya",
-            "packPrice": 59.5
+            "packPrice": 41.9
           }
         },
         "carrefour": {
@@ -2579,17 +2566,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "bananas": {
       "unit": "kg",
       "all": {
         "min": 79.9,
-        "p25": 90.13,
-        "median": 104.73,
-        "p75": 117.71,
+        "p25": 87,
+        "median": 99.95,
+        "p75": 119.95,
         "max": 139.95,
-        "n": 10
+        "n": 9
       },
       "chains": {
         "tarim_kredi": {
@@ -2631,19 +2618,6 @@
             "packPrice": 87
           }
         },
-        "a101": {
-          "min": 99.5,
-          "p25": 102,
-          "median": 104.5,
-          "p75": 107,
-          "max": 109.5,
-          "n": 2,
-          "example": {
-            "title": "Yerli Muz 1 Kg",
-            "store": "Pabuççular Adapazarı Sakarya",
-            "packPrice": 99.5
-          }
-        },
         "migros": {
           "min": 99.95,
           "p25": 109.95,
@@ -2653,8 +2627,21 @@
           "n": 2,
           "example": {
             "title": "Yerli Muz 1 Kg",
-            "store": "Adapazarı Erenler Mm Migros",
+            "store": "Adapazarı Mm Migros",
             "packPrice": 99.95
+          }
+        },
+        "a101": {
+          "min": 79.9,
+          "p25": 79.9,
+          "median": 79.9,
+          "p75": 79.9,
+          "max": 79.9,
+          "n": 1,
+          "example": {
+            "title": "İthal Muz 1 Kg",
+            "store": "Aslan Adapazarı Sakarya",
+            "packPrice": 79.9
           }
         },
         "carrefour": {
@@ -2671,19 +2658,32 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "oranges": {
       "unit": "kg",
       "all": {
-        "min": 29,
-        "p25": 29.5,
-        "median": 29.95,
-        "p75": 35.9,
-        "max": 42.95,
-        "n": 13
+        "min": 20.9,
+        "p25": 29,
+        "median": 29.73,
+        "p75": 35.19,
+        "max": 39.95,
+        "n": 12
       },
       "chains": {
+        "a101": {
+          "min": 20.9,
+          "p25": 23.05,
+          "median": 25.2,
+          "p75": 27.35,
+          "max": 29.5,
+          "n": 2,
+          "example": {
+            "title": "Portakal 1 Kg",
+            "store": "Aslan Adapazarı Sakarya",
+            "packPrice": 20.9
+          }
+        },
         "bim": {
           "min": 29,
           "p25": 29,
@@ -2708,19 +2708,6 @@
             "title": "Portakal 1 Kg",
             "store": "Sakarya Milli Egemenlik",
             "packPrice": 29
-          }
-        },
-        "a101": {
-          "min": 29.5,
-          "p25": 29.5,
-          "median": 29.5,
-          "p75": 29.5,
-          "max": 29.5,
-          "n": 2,
-          "example": {
-            "title": "Portakal 1 Kg",
-            "store": "Aslan Adapazarı Sakarya",
-            "packPrice": 29.5
           }
         },
         "migros": {
@@ -2750,8 +2737,8 @@
           }
         },
         "hakmar": {
-          "min": 29.95,
-          "p25": 34.95,
+          "min": 27.95,
+          "p25": 33.95,
           "median": 39.95,
           "p75": 39.95,
           "max": 39.95,
@@ -2759,16 +2746,16 @@
           "example": {
             "title": "Yapraklı Portakal 1 Kg",
             "store": "Kentpark  Adapazarı",
-            "packPrice": 29.95
+            "packPrice": 27.95
           }
         },
         "carrefour": {
           "min": 29.95,
-          "p25": 33.2,
-          "median": 36.45,
-          "p75": 39.7,
-          "max": 42.95,
-          "n": 2,
+          "p25": 29.95,
+          "median": 29.95,
+          "p75": 29.95,
+          "max": 29.95,
+          "n": 1,
           "example": {
             "title": "Portakal Washington 1 Kg",
             "store": "Adapazarı Agora Avm",
@@ -2776,7 +2763,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "water": {
       "unit": "l",
@@ -2881,32 +2868,19 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "toilet_paper": {
       "unit": "pcs",
       "all": {
         "min": 5,
-        "p25": 7.94,
-        "median": 9.06,
+        "p25": 7.84,
+        "median": 8.91,
         "p75": 16.54,
         "max": 23.75,
         "n": 30
       },
       "chains": {
-        "migros": {
-          "min": 5,
-          "p25": 8.75,
-          "median": 16.56,
-          "p75": 20,
-          "max": 23.75,
-          "n": 13,
-          "example": {
-            "title": "Only 2 Katlı Tuvalet Kağıdı 40 Adet",
-            "store": "Adapazarı Sakarya Tansaş Gross",
-            "packPrice": 199.9
-          }
-        },
         "sok": {
           "min": 7.94,
           "p25": 7.94,
@@ -2918,6 +2892,19 @@
             "title": "Confort Tuvalet Kağıdı 16 Adet",
             "store": "Sakarya Adapazarı Lüleci",
             "packPrice": 127
+          }
+        },
+        "migros": {
+          "min": 5,
+          "p25": 8.25,
+          "median": 16.56,
+          "p75": 20,
+          "max": 23.75,
+          "n": 13,
+          "example": {
+            "title": "Only 2 Katlı Tuvalet Kağıdı 40 Adet",
+            "store": "Adapazarı Sakarya Tansaş Gross",
+            "packPrice": 199.9
           }
         },
         "bim": {
@@ -2973,17 +2960,17 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "laundry": {
       "unit": "kg",
       "all": {
         "min": 27.99,
-        "p25": 40.41,
-        "median": 45.5,
-        "p75": 73.89,
-        "max": 88.12,
-        "n": 18
+        "p25": 41.24,
+        "median": 50.83,
+        "p75": 76.49,
+        "max": 99.98,
+        "n": 20
       },
       "chains": {
         "tarim_kredi": {
@@ -3001,11 +2988,11 @@
         },
         "migros": {
           "min": 27.99,
-          "p25": 38.24,
-          "median": 41.82,
-          "p75": 49.06,
-          "max": 74.99,
-          "n": 8,
+          "p25": 41.65,
+          "median": 44.33,
+          "p75": 70.3,
+          "max": 99.98,
+          "n": 10,
           "example": {
             "title": "Hes Matik Sık Yıkananlar Toz Çamaşır Deterjanı 10 Kg",
             "store": "Adapazarı Sakarya Tansaş Gross",
@@ -3065,7 +3052,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "dish_soap": {
       "unit": "l",
@@ -3081,7 +3068,7 @@
         "migros": {
           "min": 68.29,
           "p25": 89.27,
-          "median": 135.86,
+          "median": 142.18,
           "p75": 154.07,
           "max": 230.69,
           "n": 12,
@@ -3170,7 +3157,7 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "shampoo": {
       "unit": "l",
@@ -3178,7 +3165,7 @@
         "min": 149.9,
         "p25": 238,
         "median": 330,
-        "p75": 511.43,
+        "p75": 451.52,
         "max": 754.55,
         "n": 29
       },
@@ -3212,8 +3199,8 @@
         "migros": {
           "min": 149.9,
           "p25": 214.91,
-          "median": 348.42,
-          "p75": 669.87,
+          "median": 304.9,
+          "p75": 501.84,
           "max": 687.38,
           "n": 8,
           "example": {
@@ -3262,26 +3249,26 @@
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     },
     "diapers": {
       "unit": "pcs",
       "all": {
         "min": 3.08,
         "p25": 4.37,
-        "median": 5.81,
-        "p75": 6.19,
+        "median": 5.47,
+        "p75": 6.16,
         "max": 8.42,
-        "n": 19
+        "n": 21
       },
       "chains": {
         "bim": {
           "min": 4.29,
-          "p25": 5.23,
-          "median": 5.99,
-          "p75": 7.3,
+          "p25": 4.82,
+          "median": 5.73,
+          "p75": 7.01,
           "max": 8.42,
-          "n": 9,
+          "n": 10,
           "example": {
             "title": "Jenny & Willy Maxi Bebek Bezi 100 Adet",
             "store": "Bosnaadapazarısakarya",
@@ -3341,20 +3328,20 @@
           }
         },
         "a101": {
-          "min": 6.15,
-          "p25": 6.15,
-          "median": 6.15,
-          "p75": 6.15,
+          "min": 3.43,
+          "p25": 4.11,
+          "median": 4.79,
+          "p75": 5.47,
           "max": 6.15,
-          "n": 1,
+          "n": 2,
           "example": {
-            "title": "Sleepy Natural Double Soft Ultra Junior Bebek Bezi 78 Adet",
-            "store": "Bosna Sakarya",
-            "packPrice": 480
+            "title": "Molfix Maxi Fırsat Paketi Bebek Bezi 128 Adet",
+            "store": "Aslan Adapazarı Sakarya",
+            "packPrice": 439
           }
         }
       },
-      "fetched_at": "2026-12-30T09:40:00.179Z"
+      "fetched_at": "2026-12-31T09:36:37.694Z"
     }
   }
 }
